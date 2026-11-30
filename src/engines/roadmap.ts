@@ -392,6 +392,20 @@ export function getMilestoneProgress(
   };
 }
 
+export function isMilestoneUnlocked(
+  unit: RoadmapUnit,
+  milestoneIndex: number,
+  cards: Record<string, SrsCard>,
+  unitProgress: Record<string, UnitProgress> = {},
+): boolean {
+  if (milestoneIndex <= 0) return true;
+  const self = unit.milestones[milestoneIndex];
+  if (self && getMilestoneProgress(self, cards, unitProgress).completed) return true;
+  const prev = unit.milestones[milestoneIndex - 1];
+  if (!prev) return true;
+  return getMilestoneProgress(prev, cards, unitProgress).completed;
+}
+
 export function findActiveMilestoneId(
   units: RoadmapUnit[],
   cards: Record<string, SrsCard>,

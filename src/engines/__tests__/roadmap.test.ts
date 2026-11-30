@@ -5,6 +5,7 @@ import {
   buildRoadmap,
   findActiveMilestoneId,
   getMilestoneProgress,
+  isMilestoneUnlocked,
   isUnitUnlocked,
   UNLOCK_PASS_THRESHOLD,
 } from '../roadmap';
@@ -69,9 +70,13 @@ describe('Unified Learning Roadmap engine', () => {
     expect(findActiveMilestoneId(units, {}, progress)).toBe(units[0].milestones[1].id);
 
     const lesson1 = units[0].milestones[1];
+    expect(isMilestoneUnlocked(units[0], 1, {}, progress)).toBe(true);
+    expect(isMilestoneUnlocked(units[0], 2, {}, progress)).toBe(false);
+
     const cards = Object.fromEntries(
       lesson1.wordIds.map((id) => [id, reviewCard(createNewCard(id, 0), 2, 0)]),
     );
     expect(getMilestoneProgress(lesson1, cards, progress).completed).toBe(true);
+    expect(isMilestoneUnlocked(units[0], 2, cards, progress)).toBe(true);
   });
 });

@@ -16,6 +16,7 @@ import {
   buildRoadmap,
   findActiveMilestoneId,
   getMilestoneProgress,
+  isMilestoneUnlocked,
   isUnitUnlocked,
   type Milestone,
   type RoadmapUnit,
@@ -150,7 +151,8 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                 <div className="milestone-path">
                   {unit.milestones.map((m, idx) => {
                     const prog = getMilestoneProgress(m, cards, unitProgress);
-                    const isCurrent = m.id === activeMilestoneId;
+                    const nodeUnlocked = isMilestoneUnlocked(unit, idx, cards, unitProgress);
+                    const isCurrent = nodeUnlocked && m.id === activeMilestoneId;
                     const offsetClass =
                       idx % 4 === 1 ? 'offset-start' : idx % 4 === 3 ? 'offset-end' : 'offset-center';
 
@@ -158,8 +160,10 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                       <div key={m.id} className={`milestone-row ${offsetClass}`}>
                         <button
                           type="button"
+                          disabled={!nodeUnlocked}
                           className={`milestone-node ${prog.completed ? 'completed' : isCurrent ? 'current' : ''}`}
-                          onClick={() => onLaunchMilestone(m, nextUnitId)}
+                          style={!nodeUnlocked ? { opacity: 0.55 } : undefined}
+                          onClick={() => nodeUnlocked && onLaunchMilestone(m, nextUnitId)}
                         >
                           <div
                             className="milestone-circle"
@@ -169,7 +173,11 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                                 : undefined
                             }
                           >
-                            {renderNodeIcon(m, prog.completed, isCurrent, prog.goldCrown)}
+                            {!nodeUnlocked ? (
+                              <Lock size={18} />
+                            ) : (
+                              renderNodeIcon(m, prog.completed, isCurrent, prog.goldCrown)
+                            )}
                           </div>
                           <div className="milestone-label">
                             <div style={{ fontWeight: 700, fontSize: '0.86rem' }}>
