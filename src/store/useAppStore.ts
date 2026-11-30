@@ -63,6 +63,8 @@ interface AppState {
     knownWordIds?: string[];
   }) => Promise<void>;
   awardMilestoneCrown: (milestoneId: string) => Promise<void>;
+  recordLessonCompletion: (milestoneId: string, scorePct: number, perfectNoReturns: boolean) => Promise<void>;
+  resetUnitProgress: (unitId: string, milestoneIds: string[]) => Promise<void>;
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
   triggerSync: () => Promise<void>;
@@ -305,25 +307,26 @@ export const useAppStore = create<AppState>((set, get) => ({
     };
 
     const nextUnitProg = { ...existing, updatedAt: now };
+    // Retaking a quiz resets its previous score and rescored with the new attempt
     if (kind === 'pretest') {
-      nextUnitProg.preTestScore = Math.max(existing.preTestScore ?? 0, scorePct);
+      nextUnitProg.preTestScore = scorePct;
     } else if (kind === 'midtest') {
-      nextUnitProg.midTestScore = Math.max(existing.midTestScore ?? 0, scorePct);
+      nextUnitProg.midTestScore = scorePct;
     } else if (kind === 'sc_practice') {
-      nextUnitProg.scPracticeScore = Math.max(existing.scPracticeScore ?? 0, scorePct);
+      nextUnitProg.scPracticeScore = scorePct;
     } else if (kind === 'rs_practice') {
-      nextUnitProg.rsPracticeScore = Math.max(existing.rsPracticeScore ?? 0, scorePct);
+      nextUnitProg.rsPracticeScore = scorePct;
     } else if (kind === 'unlock_exam') {
-      nextUnitProg.unlockExamScore = Math.max(existing.unlockExamScore ?? 0, scorePct);
-      if (scorePct >= 100) nextUnitProg.goldCrown = true;
-    } else if (kind === 'test_out' && scorePct >= 85) {
+      nextUnitProg.unlockExamScore = scorePct;
+      nextUnitProg.goldCrown = scorePct >= 100;
+    } else if (kind === 'test_out' && scorePct >= 90) {
       nextUnitProg.unlocked = true;
-      nextUnitProg.preTestScore = Math.max(existing.preTestScore ?? 0, scorePct);
+      nextUnitProg.preTestScore = scorePct;
     }
 
     prevMap[unitId] = nextUnitProg;
 
-    if (nextUnitId && scorePct >= 85 && (kind === 'unlock_exam' || kind === 'pretest')) {
+    if (nextUnitId && scorePct >= 90 && (kind === 'unlock_exam' || kind === 'pretest')) {
       const nextExisting = prevMap[nextUnitId] ?? {
         unitId: nextUnitId,
         preTestScore: null,
@@ -337,8 +340,9 @@ export const useAppStore = create<AppState>((set, get) => ({
     }
 
     const crowned = new Set(prevProfile.crownedMilestones ?? []);
-    if (milestoneId && scorePct >= 100) {
-      crowned.add(milestoneId);
+    if (milestoneId) {
+      if (scorePct >= 100) crowned.add(milestoneId);
+      else crowned.delete(milestoneId);
     }
 
     const masteredCards = knownWordIds.map((id) => createMasteredCard(id, now));
@@ -367,6 +371,41 @@ export const useAppStore = create<AppState>((set, get) => ({
     const existing = prev.crownedMilestones ?? [];
     if (existing.includes(milestoneId)) return;
     await get().updateProfile({ crownedMilestones: [...existing, milestoneId] });
+  },
+
+  recordLessonCompletion: async (milestoneId, scorePct, perfectNoReturns) => {
+    const prev = get().profile;
+    const lp = { ...(prev.lessonProgress ?? {}) };
+    // Replaying an already completed lesson does NOT overwrite its score or crown
+    if (lp[milestoneId]?.completed) return;
+
+    const crowned = new Set(prev.crownedMilestones ?? []);
+    if (perfectNoReturns) crowned.add(milestoneId);
+
+    lp[milestoneId] = {
+      completed: true,
+      score: scorePct,
+      crowned: perfectNoReturns,
+      updatedAt: Date.now(),
+    };
+    await get().updateProfile({
+      lessonProgress: lp,
+      crownedMilestones: Array.from(crowned),
+    });
+  },
+
+  resetUnitProgress: async (unitId, milestoneIds) => {
+    const prev = get().profile;
+    const up = { ...(prev.unitProgress ?? {}) };
+    delete up[unitId];
+    const lp = { ...(prev.lessonProgress ?? {}) };
+    for (const id of milestoneIds) delete lp[id];
+    const crowned = (prev.crownedMilestones ?? []).filter((id) => !milestoneIds.includes(id));
+    await get().updateProfile({
+      unitProgress: up,
+      lessonProgress: lp,
+      crownedMilestones: crowned,
+    });
   },
 
   signIn: async () => {

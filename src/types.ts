@@ -61,6 +61,13 @@ export interface UnitProgress {
   updatedAt: number;
 }
 
+export interface LessonRecord {
+  completed: boolean;
+  score: number;
+  crowned: boolean;
+  updatedAt: number;
+}
+
 export interface UserProfile {
   id: 'default';
   lang: AppLang;
@@ -74,6 +81,7 @@ export interface UserProfile {
   placementDone: boolean;
   placementLevel: number | null;
   unitProgress?: Record<string, UnitProgress>;
+  lessonProgress?: Record<string, LessonRecord>;
   crownedMilestones?: string[];
   updatedAt: number;
 }

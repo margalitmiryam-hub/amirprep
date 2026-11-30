@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { BUILTIN_WORDS } from '../../data/wordBank';
 import { createMasteredCard, createNewCard, reviewCard } from '../srs';
 import {
+  batchSizeForWords,
   buildRoadmap,
   findActiveMilestoneId,
   getMilestoneProgress,
@@ -11,6 +12,15 @@ import {
 } from '../roadmap';
 
 describe('Unified Learning Roadmap engine', () => {
+  it('picks dynamic batch sizes based on word difficulty level (L1=5, L2=4, L3=3)', () => {
+    const l1 = BUILTIN_WORDS.filter((w) => w.level === 1).slice(0, 10);
+    const l2 = BUILTIN_WORDS.filter((w) => w.level === 2).slice(0, 10);
+    const l3 = BUILTIN_WORDS.filter((w) => w.level === 3).slice(0, 10);
+    expect(batchSizeForWords(l1)).toBe(5);
+    expect(batchSizeForWords(l2)).toBe(4);
+    expect(batchSizeForWords(l3)).toBe(3);
+    expect(UNLOCK_PASS_THRESHOLD).toBe(90);
+  });
   it('organizes all built-in words into 4 units each with Pre-Test, Lessons, Mid-Test, and Unlock Exam', () => {
     const units = buildRoadmap(BUILTIN_WORDS);
     expect(units).toHaveLength(4);

@@ -1,5 +1,5 @@
 import { cardStatus } from './srs';
-import type { SrsCard, UnitProgress, Word } from '../types';
+import type { LessonRecord, SrsCard, UnitProgress, Word } from '../types';
 
 export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'rs_practice' | 'unlock_exam';
 
@@ -10,6 +10,8 @@ export interface Milestone {
   index: number;
   titleHe: string;
   titleEn: string;
+  introHe?: string;
+  introEn?: string;
   wordIds: string[];
 }
 
@@ -35,7 +37,19 @@ export interface MilestoneProgress {
   goldCrown?: boolean;
 }
 
-export const UNLOCK_PASS_THRESHOLD = 85;
+export const UNLOCK_PASS_THRESHOLD = 90;
+
+/**
+ * Dynamic batch size per learn round based on word difficulty level:
+ * Level 1 / connectors = 5 words, Level 2 = 4 words, Level 3 (exemption) = 3 words.
+ */
+export function batchSizeForWords(words: Word[]): number {
+  if (words.length === 0) return 4;
+  const avgLevel = words.reduce((s, w) => s + w.level, 0) / words.length;
+  if (avgLevel <= 1.35) return 5;
+  if (avgLevel <= 2.35) return 4;
+  return 3;
+}
 
 function chunkWords(words: Word[], size: number): Word[][] {
   const chunks: Word[][] = [];
@@ -309,6 +323,7 @@ export function getMilestoneProgress(
   cards: Record<string, SrsCard>,
   unitProgress: Record<string, UnitProgress> = {},
   crownedMilestones: string[] = [],
+  lessonProgress: Record<string, LessonRecord> = {},
 ): MilestoneProgress {
   const up = unitProgress[milestone.unitId];
   const hasCrown = crownedMilestones.includes(milestone.id);
@@ -322,7 +337,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null,
       score,
-      goldCrown: hasCrown || score === 100,
+      goldCrown: score === 100,
     };
   }
 
@@ -333,9 +348,9 @@ export function getMilestoneProgress(
       mastered: 0,
       total: milestone.wordIds.length,
       pct: score ?? 0,
-      completed: score !== null,
+      completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,
-      goldCrown: hasCrown || score === 100,
+      goldCrown: score === 100,
     };
   }
 
@@ -346,9 +361,9 @@ export function getMilestoneProgress(
       mastered: 0,
       total: 8,
       pct: score ?? 0,
-      completed: score !== null,
+      completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,
-      goldCrown: hasCrown || score === 100,
+      goldCrown: score === 100,
     };
   }
 
@@ -359,9 +374,9 @@ export function getMilestoneProgress(
       mastered: 0,
       total: 6,
       pct: score ?? 0,
-      completed: score !== null,
+      completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,
-      goldCrown: hasCrown || score === 100,
+      goldCrown: score === 100,
     };
   }
 
@@ -374,11 +389,12 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,
-      goldCrown: hasCrown || Boolean(up?.goldCrown) || score === 100,
+      goldCrown: score === 100,
     };
   }
 
   // Regular blended lesson milestone
+  const lr = lessonProgress[milestone.id];
   const total = milestone.wordIds.length;
   let seen = 0;
   let mastered = 0;
@@ -388,14 +404,15 @@ export function getMilestoneProgress(
     if (c.reps > 0 || c.known) seen++;
     if (cardStatus(c) === 'mastered') mastered++;
   }
-  const pct = total > 0 ? Math.round((seen / total) * 100) : 0;
+  const pct = lr?.completed ? 100 : total > 0 ? Math.round((seen / total) * 100) : 0;
   return {
-    seen,
+    seen: lr?.completed ? total : seen,
     mastered,
     total,
     pct,
-    completed: total > 0 && seen >= total,
-    goldCrown: hasCrown,
+    completed: Boolean(lr?.completed) || (total > 0 && seen >= total),
+    score: lr?.score ?? null,
+    goldCrown: Boolean(lr?.crowned) || hasCrown,
   };
 }
 
@@ -404,24 +421,26 @@ export function isMilestoneUnlocked(
   milestoneIndex: number,
   cards: Record<string, SrsCard>,
   unitProgress: Record<string, UnitProgress> = {},
+  lessonProgress: Record<string, LessonRecord> = {},
 ): boolean {
   if (milestoneIndex <= 0) return true;
   const self = unit.milestones[milestoneIndex];
-  if (self && getMilestoneProgress(self, cards, unitProgress).completed) return true;
+  if (self && getMilestoneProgress(self, cards, unitProgress, [], lessonProgress).completed) return true;
   const prev = unit.milestones[milestoneIndex - 1];
   if (!prev) return true;
-  return getMilestoneProgress(prev, cards, unitProgress).completed;
+  return getMilestoneProgress(prev, cards, unitProgress, [], lessonProgress).completed;
 }
 
 export function findActiveMilestoneId(
   units: RoadmapUnit[],
   cards: Record<string, SrsCard>,
   unitProgress: Record<string, UnitProgress> = {},
+  lessonProgress: Record<string, LessonRecord> = {},
 ): string | null {
   for (const u of units) {
     if (!isUnitUnlocked(u, units, unitProgress, cards)) continue;
     for (const m of u.milestones) {
-      const p = getMilestoneProgress(m, cards, unitProgress);
+      const p = getMilestoneProgress(m, cards, unitProgress, [], lessonProgress);
       if (!p.completed) return m.id;
     }
   }

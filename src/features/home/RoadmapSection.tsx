@@ -30,14 +30,15 @@ interface RoadmapSectionProps {
 }
 
 export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSectionProps) {
-  const { profile, cards, allWords } = useAppStore();
+  const { profile, cards, allWords, resetUnitProgress } = useAppStore();
   const lang = profile.lang;
   const unitProgress = profile.unitProgress ?? {};
+  const lessonProgress = profile.lessonProgress ?? {};
 
   const units = useMemo(() => buildRoadmap(allWords), [allWords]);
   const activeMilestoneId = useMemo(
-    () => findActiveMilestoneId(units, cards, unitProgress),
-    [units, cards, unitProgress],
+    () => findActiveMilestoneId(units, cards, unitProgress, lessonProgress),
+    [units, cards, unitProgress, lessonProgress],
   );
   const activeUnitId = useMemo(
     () => units.find((u) => u.milestones.some((m) => m.id === activeMilestoneId))?.id ?? units[0]?.id,
@@ -150,8 +151,14 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
               {isOpen && (
                 <div className="milestone-path">
                   {unit.milestones.map((m, idx) => {
-                    const prog = getMilestoneProgress(m, cards, unitProgress, profile.crownedMilestones ?? []);
-                    const nodeUnlocked = isMilestoneUnlocked(unit, idx, cards, unitProgress);
+                    const prog = getMilestoneProgress(
+                      m,
+                      cards,
+                      unitProgress,
+                      profile.crownedMilestones ?? [],
+                      lessonProgress,
+                    );
+                    const nodeUnlocked = isMilestoneUnlocked(unit, idx, cards, unitProgress, lessonProgress);
                     const isCurrent = nodeUnlocked && m.id === activeMilestoneId;
                     const offsetClass =
                       idx % 4 === 1 ? 'offset-start' : idx % 4 === 3 ? 'offset-end' : 'offset-center';
@@ -187,6 +194,7 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                               {m.kind === 'lesson' ? (
                                 <span className="en-text">
                                   {prog.seen}/{prog.total}
+                                  {prog.score !== null && prog.score !== undefined ? ` (${prog.score}%)` : ''}
                                 </span>
                               ) : prog.score !== null && prog.score !== undefined ? (
                                 <span className="en-text" style={{ fontWeight: 700 }}>
@@ -210,6 +218,21 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                       </div>
                     );
                   })}
+
+                  <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: 4 }}>
+                    <button
+                      type="button"
+                      className="chip-btn"
+                      style={{ fontSize: '0.75rem', opacity: 0.8 }}
+                      onClick={() => {
+                        if (window.confirm(t(lang, 'resetUnitConfirm'))) {
+                          void resetUnitProgress(unit.id, unit.milestones.map((m) => m.id));
+                        }
+                      }}
+                    >
+                      {t(lang, 'resetUnitBtn')}
+                    </button>
+                  </div>
                 </div>
               )}
             </div>
