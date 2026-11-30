@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import { ClipboardCheck, Gamepad2, Globe, Moon, Sun } from 'lucide-react';
 import { BottomNav, type MainTab } from './components/BottomNav';
-import type { Milestone } from './engines/roadmap';
+import type { Milestone, RoadmapUnit } from './engines/roadmap';
 import { HomeView, type StudyStartMode } from './features/home/HomeView';
 import { ProfileView } from './features/settings/ProfileView';
 import type { FlashcardMode } from './features/vocab/FlashcardSession';
-import { VocabHub, type StudyFormat, type VocabSubTab } from './features/vocab/VocabHub';
+import { VocabHub, type ActiveRoadmapTask, type StudyFormat, type VocabSubTab } from './features/vocab/VocabHub';
 import { t } from './i18n/translations';
 import { useAppStore } from './store/useAppStore';
 
@@ -20,7 +20,7 @@ export function App() {
   const [vocabSubTab, setVocabSubTab] = useState<VocabSubTab>('study');
   const [studyMode, setStudyMode] = useState<FlashcardMode>('new');
   const [studyFormat, setStudyFormat] = useState<StudyFormat>('flashcards');
-  const [activeMilestone, setActiveMilestone] = useState<Milestone | null>(null);
+  const [activeTask, setActiveTask] = useState<ActiveRoadmapTask | null>(null);
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
   const [installDismissed, setInstallDismissed] = useState(false);
 
@@ -44,7 +44,7 @@ export function App() {
   }, []);
 
   const handleStartStudy = (mode: StudyStartMode) => {
-    setActiveMilestone(null);
+    setActiveTask(null);
     if (mode === 'placement') {
       setVocabSubTab('placement');
     } else {
@@ -54,9 +54,25 @@ export function App() {
     setTab('learn');
   };
 
-  const handleLaunchMilestone = (milestone: Milestone, kind: StudyFormat) => {
-    setActiveMilestone(milestone);
-    setStudyFormat(kind);
+  const handleLaunchMilestone = (milestone: Milestone, nextUnitId?: string) => {
+    setActiveTask({ milestone, nextUnitId });
+    setVocabSubTab('study');
+    setTab('learn');
+  };
+
+  const handleTestOutUnit = (unit: RoadmapUnit) => {
+    const step = Math.max(1, Math.floor(unit.allWordIds.length / 14));
+    const sampled: string[] = [];
+    for (let i = 0; i < unit.allWordIds.length && sampled.length < 14; i += step) {
+      sampled.push(unit.allWordIds[i]);
+    }
+    setActiveTask({
+      testOut: {
+        unitId: unit.id,
+        title: profile.lang === 'he' ? `מבחן קפיצה · ${unit.titleHe}` : `Test Out · ${unit.titleEn}`,
+        wordIds: sampled,
+      },
+    });
     setVocabSubTab('study');
     setTab('learn');
   };
@@ -84,7 +100,10 @@ export function App() {
           id="btn-brand-home"
           type="button"
           className="brand"
-          onClick={() => setTab('home')}
+          onClick={() => {
+            setActiveTask(null);
+            setTab('home');
+          }}
           aria-label={t(lang, 'backToHome')}
         >
           <span className="brand-mark">A</span>
@@ -118,6 +137,7 @@ export function App() {
           <HomeView
             onStartStudy={handleStartStudy}
             onLaunchMilestone={handleLaunchMilestone}
+            onTestOutUnit={handleTestOutUnit}
             installPromptAvailable={Boolean(installEvent) && !installDismissed}
             onInstallApp={() => void handleInstall()}
             onDismissInstall={() => setInstallDismissed(true)}
@@ -129,12 +149,18 @@ export function App() {
             subTab={vocabSubTab}
             studyMode={studyMode}
             studyFormat={studyFormat}
-            activeMilestone={activeMilestone}
-            onChangeSubTab={setVocabSubTab}
+            activeTask={activeTask}
+            onChangeSubTab={(sub) => {
+              setActiveTask(null);
+              setVocabSubTab(sub);
+            }}
             onChangeStudyMode={setStudyMode}
             onChangeStudyFormat={setStudyFormat}
-            onClearMilestone={() => setActiveMilestone(null)}
-            onBackHome={() => setTab('home')}
+            onClearTask={() => setActiveTask(null)}
+            onBackHome={() => {
+              setActiveTask(null);
+              setTab('home');
+            }}
           />
         )}
 
@@ -157,7 +183,14 @@ export function App() {
         {tab === 'me' && <ProfileView />}
       </main>
 
-      <BottomNav active={tab} lang={lang} onChange={setTab} />
+      <BottomNav
+        active={tab}
+        lang={lang}
+        onChange={(next) => {
+          setActiveTask(null);
+          setTab(next);
+        }}
+      />
     </div>
   );
 }

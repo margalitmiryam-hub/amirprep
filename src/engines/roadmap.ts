@@ -1,9 +1,12 @@
 import { cardStatus } from './srs';
-import type { SrsCard, Word } from '../types';
+import type { SrsCard, UnitProgress, Word } from '../types';
+
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
   unitId: string;
+  kind: MilestoneKind;
   index: number;
   titleHe: string;
   titleEn: string;
@@ -18,6 +21,7 @@ export interface RoadmapUnit {
   subtitleHe: string;
   subtitleEn: string;
   accent: 'teal' | 'blue' | 'amber' | 'green';
+  allWordIds: string[];
   milestones: Milestone[];
 }
 
@@ -27,7 +31,11 @@ export interface MilestoneProgress {
   total: number;
   pct: number;
   completed: boolean;
+  score?: number | null;
+  goldCrown?: boolean;
 }
+
+export const UNLOCK_PASS_THRESHOLD = 85;
 
 function chunkWords(words: Word[], size: number): Word[][] {
   const chunks: Word[][] = [];
@@ -37,14 +45,80 @@ function chunkWords(words: Word[], size: number): Word[][] {
   return chunks;
 }
 
+function sampleEvenly(wordIds: string[], count: number): string[] {
+  if (wordIds.length <= count) return [...wordIds];
+  const out: string[] = [];
+  const step = wordIds.length / count;
+  for (let i = 0; i < count; i++) {
+    out.push(wordIds[Math.floor(i * step)]);
+  }
+  return out;
+}
+
+function wrapUnitWithTests(
+  unitId: string,
+  lessonMilestones: Omit<Milestone, 'index' | 'kind'>[],
+  allWordIds: string[],
+): Milestone[] {
+  const result: Milestone[] = [];
+  let idx = 1;
+
+  // 1. Unit Pre-Test
+  result.push({
+    id: `${unitId}_pretest`,
+    unitId,
+    kind: 'pretest',
+    index: idx++,
+    titleHe: 'מבחן פתיחה ליחידה',
+    titleEn: 'Unit Pre-Test',
+    wordIds: sampleEvenly(allWordIds, 12),
+  });
+
+  // 2. Blended Lessons with a Mid-Unit Re-Test halfway through
+  const midPoint = Math.max(1, Math.floor(lessonMilestones.length / 2));
+  const firstHalfWordIds: string[] = [];
+
+  lessonMilestones.forEach((m, i) => {
+    if (i < midPoint) firstHalfWordIds.push(...m.wordIds);
+    result.push({
+      ...m,
+      kind: 'lesson',
+      index: idx++,
+    });
+    if (i === midPoint - 1 && lessonMilestones.length >= 2) {
+      result.push({
+        id: `${unitId}_midtest`,
+        unitId,
+        kind: 'midtest',
+        index: idx++,
+        titleHe: 'מבחן ביניים — בדיקת התקדמות',
+        titleEn: 'Mid-Unit Re-Test',
+        wordIds: sampleEvenly(firstHalfWordIds, 12),
+      });
+    }
+  });
+
+  // 3. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
+  result.push({
+    id: `${unitId}_exam`,
+    unitId,
+    kind: 'unlock_exam',
+    index: idx++,
+    titleHe: 'מבחן סיום יחידה 🏆',
+    titleEn: 'Unit Unlock Exam 🏆',
+    wordIds: sampleEvenly(allWordIds, 16),
+  });
+
+  return result;
+}
+
 /**
- * Builds the 4-unit ordered Amirnet vocabulary roadmap from built-in words.
- * Order: Connectors & Phrasal Verbs -> Level 1 -> Level 2 -> Level 3 (Exemption 134+).
+ * Builds the 4-unit ordered Amirnet vocabulary roadmap with integrated
+ * Pre-Test -> Blended Lessons -> Mid-Unit Re-Test -> Unit Unlock Exam.
  */
 export function buildRoadmap(words: Word[]): RoadmapUnit[] {
   const builtin = words.filter((w) => !w.isCustom);
 
-  // Unit 1: Connectors & Phrasal Verbs (IDs w_0001..w_0120 or tagged connector/phrasal-verb)
   const unit1Words = builtin.filter(
     (w) => w.tags.includes('connector') || w.tags.includes('phrasal-verb') || w.pos === 'conn' || w.pos === 'phr',
   );
@@ -74,6 +148,7 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
     })),
   ].filter((g) => g.items.length > 0);
 
+  const u1WordIds = u1Groups.flatMap((g) => g.items.map((w) => w.id));
   const unit1: RoadmapUnit = {
     id: 'unit_1_connectors',
     order: 1,
@@ -82,14 +157,18 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
     subtitleHe: 'הבסיס המהיר ביותר להשלמת משפטים וניסוח מחדש',
     subtitleEn: 'Fastest score boost for Sentence Completion & Restatements',
     accent: 'teal',
-    milestones: u1Groups.map((g, idx) => ({
-      id: `u1_m${idx + 1}`,
-      unitId: 'unit_1_connectors',
-      index: idx + 1,
-      titleHe: g.he,
-      titleEn: g.en,
-      wordIds: g.items.map((w) => w.id),
-    })),
+    allWordIds: u1WordIds,
+    milestones: wrapUnitWithTests(
+      'unit_1_connectors',
+      u1Groups.map((g, idx) => ({
+        id: `u1_m${idx + 1}`,
+        unitId: 'unit_1_connectors',
+        titleHe: g.he,
+        titleEn: g.en,
+        wordIds: g.items.map((w) => w.id),
+      })),
+      u1WordIds,
+    ),
   };
 
   const makeLevelUnit = (
@@ -104,6 +183,7 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
   ): RoadmapUnit => {
     const lvlWords = builtin.filter((w) => !unit1Set.has(w.id) && w.level === level);
     const chunks = chunkWords(lvlWords, 20);
+    const allIds = lvlWords.map((w) => w.id);
     return {
       id,
       order,
@@ -112,20 +192,24 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
       subtitleHe,
       subtitleEn,
       accent,
-      milestones: chunks.map((chunk, idx) => {
-        const hasPsych = chunk.filter((w) => w.tags.includes('psychology')).length >= 5;
-        const hasSci = chunk.filter((w) => w.tags.includes('science')).length >= 5;
-        const topicHe = hasPsych ? 'פסיכולוגיה ואקדמיה' : hasSci ? 'מדע ומחקר' : 'אוצר מילים אקדמי';
-        const topicEn = hasPsych ? 'Psychology & Academic' : hasSci ? 'Science & Research' : 'Academic Vocabulary';
-        return {
-          id: `${id}_m${idx + 1}`,
-          unitId: id,
-          index: idx + 1,
-          titleHe: `שלב ${idx + 1} · ${topicHe}`,
-          titleEn: `Step ${idx + 1} · ${topicEn}`,
-          wordIds: chunk.map((w) => w.id),
-        };
-      }),
+      allWordIds: allIds,
+      milestones: wrapUnitWithTests(
+        id,
+        chunks.map((chunk, idx) => {
+          const hasPsych = chunk.filter((w) => w.tags.includes('psychology')).length >= 5;
+          const hasSci = chunk.filter((w) => w.tags.includes('science')).length >= 5;
+          const topicHe = hasPsych ? 'פסיכולוגיה ואקדמיה' : hasSci ? 'מדע ומחקר' : 'אוצר מילים אקדמי';
+          const topicEn = hasPsych ? 'Psychology & Academic' : hasSci ? 'Science & Research' : 'Academic Vocabulary';
+          return {
+            id: `${id}_m${idx + 1}`,
+            unitId: id,
+            titleHe: `שלב ${idx + 1} · ${topicHe}`,
+            titleEn: `Step ${idx + 1} · ${topicEn}`,
+            wordIds: chunk.map((w) => w.id),
+          };
+        }),
+        allIds,
+      ),
     };
   };
 
@@ -162,13 +246,83 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
     'green',
   );
 
-  return [unit1, unit2, unit3, unit4].filter((u) => u.milestones.length > 0);
+  return [unit1, unit2, unit3, unit4].filter((u) => u.allWordIds.length > 0);
+}
+
+/**
+ * Smart unit unlocking based on the learner's own knowledge:
+ * - Unit 1 is always unlocked.
+ * - Any subsequent unit unlocks automatically if:
+ *   1) Explicitly unlocked (passed previous Unlock Exam >=85% or Tested Out >=85%), OR
+ *   2) Previous unit's Pre-Test was >=85%, OR
+ *   3) >=85% of previous unit's words are already Mastered (e.g. via Placement Quiz).
+ */
+export function isUnitUnlocked(
+  unit: RoadmapUnit,
+  units: RoadmapUnit[],
+  unitProgress: Record<string, UnitProgress> = {},
+  cards: Record<string, SrsCard> = {},
+): boolean {
+  if (unit.order === 1) return true;
+  if (unitProgress[unit.id]?.unlocked) return true;
+
+  const prevUnit = units.find((u) => u.order === unit.order - 1);
+  if (!prevUnit) return true;
+
+  const prevProg = unitProgress[prevUnit.id];
+  if (prevProg && (prevProg.unlockExamScore ?? 0) >= UNLOCK_PASS_THRESHOLD) return true;
+  if (prevProg && (prevProg.preTestScore ?? 0) >= UNLOCK_PASS_THRESHOLD) return true;
+
+  const masteredInPrev = prevUnit.allWordIds.filter((id) => cardStatus(cards[id]) === 'mastered').length;
+  const masteredPct = prevUnit.allWordIds.length > 0 ? (masteredInPrev / prevUnit.allWordIds.length) * 100 : 0;
+  return masteredPct >= UNLOCK_PASS_THRESHOLD;
 }
 
 export function getMilestoneProgress(
   milestone: Milestone,
   cards: Record<string, SrsCard>,
+  unitProgress: Record<string, UnitProgress> = {},
 ): MilestoneProgress {
+  const up = unitProgress[milestone.unitId];
+
+  if (milestone.kind === 'pretest') {
+    const score = up?.preTestScore ?? null;
+    return {
+      seen: score !== null ? milestone.wordIds.length : 0,
+      mastered: 0,
+      total: milestone.wordIds.length,
+      pct: score ?? 0,
+      completed: score !== null,
+      score,
+    };
+  }
+
+  if (milestone.kind === 'midtest') {
+    const score = up?.midTestScore ?? null;
+    return {
+      seen: score !== null ? milestone.wordIds.length : 0,
+      mastered: 0,
+      total: milestone.wordIds.length,
+      pct: score ?? 0,
+      completed: score !== null,
+      score,
+    };
+  }
+
+  if (milestone.kind === 'unlock_exam') {
+    const score = up?.unlockExamScore ?? null;
+    return {
+      seen: score !== null ? milestone.wordIds.length : 0,
+      mastered: 0,
+      total: milestone.wordIds.length,
+      pct: score ?? 0,
+      completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
+      score,
+      goldCrown: Boolean(up?.goldCrown),
+    };
+  }
+
+  // Regular blended lesson milestone
   const total = milestone.wordIds.length;
   let seen = 0;
   let mastered = 0;
@@ -191,12 +345,14 @@ export function getMilestoneProgress(
 export function findActiveMilestoneId(
   units: RoadmapUnit[],
   cards: Record<string, SrsCard>,
+  unitProgress: Record<string, UnitProgress> = {},
 ): string | null {
   for (const u of units) {
+    if (!isUnitUnlocked(u, units, unitProgress, cards)) continue;
     for (const m of u.milestones) {
-      const p = getMilestoneProgress(m, cards);
+      const p = getMilestoneProgress(m, cards, unitProgress);
       if (!p.completed) return m.id;
     }
   }
-  return units[units.length - 1]?.milestones.slice(-1)[0]?.id ?? null;
+  return units[0]?.milestones[0]?.id ?? null;
 }

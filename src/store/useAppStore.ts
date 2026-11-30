@@ -54,6 +54,13 @@ interface AppState {
   addCustomWord: (en: string, he: string, example?: string) => Promise<Word>;
   flagItem: (itemId: string, note: string) => Promise<void>;
   completePlacement: (knownWordIds: string[], estimatedLevel: number) => Promise<void>;
+  recordUnitTestResult: (params: {
+    unitId: string;
+    nextUnitId?: string;
+    kind: 'pretest' | 'midtest' | 'unlock_exam' | 'test_out';
+    scorePct: number;
+    knownWordIds?: string[];
+  }) => Promise<void>;
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
   triggerSync: () => Promise<void>;
@@ -278,6 +285,69 @@ export const useAppStore = create<AppState>((set, get) => ({
     const updatedMap = { ...get().cards };
     for (const c of newCards) updatedMap[c.wordId] = c;
     set({ cards: updatedMap, profile: nextProfile });
+    scheduleBackgroundSync(get().user?.uid ?? null);
+  },
+
+  recordUnitTestResult: async ({ unitId, nextUnitId, kind, scorePct, knownWordIds = [] }) => {
+    const now = Date.now();
+    const prevProfile = get().profile;
+    const prevMap = { ...(prevProfile.unitProgress ?? {}) };
+    const existing = prevMap[unitId] ?? {
+      unitId,
+      preTestScore: null,
+      midTestScore: null,
+      unlockExamScore: null,
+      unlocked: true,
+      goldCrown: false,
+      updatedAt: now,
+    };
+
+    const nextUnitProg = { ...existing, updatedAt: now };
+    if (kind === 'pretest') {
+      nextUnitProg.preTestScore = Math.max(existing.preTestScore ?? 0, scorePct);
+    } else if (kind === 'midtest') {
+      nextUnitProg.midTestScore = Math.max(existing.midTestScore ?? 0, scorePct);
+    } else if (kind === 'unlock_exam') {
+      nextUnitProg.unlockExamScore = Math.max(existing.unlockExamScore ?? 0, scorePct);
+      if (scorePct >= 100) nextUnitProg.goldCrown = true;
+    } else if (kind === 'test_out' && scorePct >= 85) {
+      nextUnitProg.unlocked = true;
+      nextUnitProg.preTestScore = Math.max(existing.preTestScore ?? 0, scorePct);
+    }
+
+    prevMap[unitId] = nextUnitProg;
+
+    // Smart auto-unlock next unit when scoring >= 85% on Pre-Test or Unlock Exam
+    if (nextUnitId && scorePct >= 85 && (kind === 'unlock_exam' || kind === 'pretest')) {
+      const nextExisting = prevMap[nextUnitId] ?? {
+        unitId: nextUnitId,
+        preTestScore: null,
+        midTestScore: null,
+        unlockExamScore: null,
+        unlocked: true,
+        goldCrown: false,
+        updatedAt: now,
+      };
+      prevMap[nextUnitId] = { ...nextExisting, unlocked: true, updatedAt: now };
+    }
+
+    const masteredCards = knownWordIds.map((id) => createMasteredCard(id, now));
+    const nextProfile: UserProfile = {
+      ...prevProfile,
+      unitProgress: prevMap,
+      updatedAt: now,
+    };
+
+    await db.transaction('rw', [db.cards, db.profile, db.pendingSync], async () => {
+      if (masteredCards.length) await db.cards.bulkPut(masteredCards);
+      await db.profile.put(nextProfile);
+      for (const c of masteredCards) await queueSync('cards', c.wordId, now);
+      await queueSync('profile', 'default', now);
+    });
+
+    const updatedCards = { ...get().cards };
+    for (const c of masteredCards) updatedCards[c.wordId] = c;
+    set({ cards: updatedCards, profile: nextProfile });
     scheduleBackgroundSync(get().user?.uid ?? null);
   },
 

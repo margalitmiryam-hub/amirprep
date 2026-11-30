@@ -49,6 +49,16 @@ export interface FlaggedItem {
 export type AppLang = 'he' | 'en';
 export type AppTheme = 'light' | 'dark';
 
+export interface UnitProgress {
+  unitId: string;
+  preTestScore: number | null; // 0-100
+  midTestScore: number | null; // 0-100
+  unlockExamScore: number | null; // 0-100
+  unlocked: boolean;
+  goldCrown: boolean;
+  updatedAt: number;
+}
+
 export interface UserProfile {
   id: 'default';
   lang: AppLang;
@@ -61,6 +71,7 @@ export interface UserProfile {
   lastStudyDate: string | null;
   placementDone: boolean;
   placementLevel: number | null;
+  unitProgress?: Record<string, UnitProgress>;
   updatedAt: number;
 }
 

@@ -1,9 +1,20 @@
 import { useMemo, useState } from 'react';
-import { BookOpen, Check, ChevronDown, ChevronUp, ListChecks, Sparkles } from 'lucide-react';
+import {
+  Check,
+  ChevronDown,
+  ChevronUp,
+  Compass,
+  Crown,
+  Lock,
+  Sparkles,
+  TrendingUp,
+  Trophy,
+} from 'lucide-react';
 import {
   buildRoadmap,
   findActiveMilestoneId,
   getMilestoneProgress,
+  isUnitUnlocked,
   type Milestone,
   type RoadmapUnit,
 } from '../../engines/roadmap';
@@ -11,15 +22,20 @@ import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
 
 interface RoadmapSectionProps {
-  onLaunchMilestone: (milestone: Milestone, kind: 'flashcards' | 'quiz') => void;
+  onLaunchMilestone: (milestone: Milestone, nextUnitId?: string) => void;
+  onTestOutUnit: (unit: RoadmapUnit) => void;
 }
 
-export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
+export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSectionProps) {
   const { profile, cards, allWords } = useAppStore();
   const lang = profile.lang;
+  const unitProgress = profile.unitProgress ?? {};
 
   const units = useMemo(() => buildRoadmap(allWords), [allWords]);
-  const activeMilestoneId = useMemo(() => findActiveMilestoneId(units, cards), [units, cards]);
+  const activeMilestoneId = useMemo(
+    () => findActiveMilestoneId(units, cards, unitProgress),
+    [units, cards, unitProgress],
+  );
   const activeUnitId = useMemo(
     () => units.find((u) => u.milestones.some((m) => m.id === activeMilestoneId))?.id ?? units[0]?.id,
     [units, activeMilestoneId],
@@ -28,7 +44,6 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
   const [expandedUnits, setExpandedUnits] = useState<Record<string, boolean>>(() =>
     activeUnitId ? { [activeUnitId]: true } : {},
   );
-  const [selectedMilestone, setSelectedMilestone] = useState<Milestone | null>(null);
 
   const toggleUnit = (id: string) => {
     setExpandedUnits((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -36,13 +51,26 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
 
   const getUnitStats = (unit: RoadmapUnit) => {
     let seen = 0;
-    let total = 0;
-    for (const m of unit.milestones) {
-      const p = getMilestoneProgress(m, cards);
-      seen += p.seen;
-      total += p.total;
+    const total = unit.allWordIds.length;
+    for (const id of unit.allWordIds) {
+      const c = cards[id];
+      if (c && (c.reps > 0 || c.known)) seen++;
     }
     return { seen, total, pct: total > 0 ? Math.round((seen / total) * 100) : 0 };
+  };
+
+  const renderNodeIcon = (m: Milestone, completed: boolean, isCurrent: boolean, goldCrown?: boolean) => {
+    if (goldCrown) return <Crown size={22} />;
+    if (completed) return <Check size={22} strokeWidth={2.8} />;
+    if (m.kind === 'pretest') return <Compass size={20} />;
+    if (m.kind === 'midtest') return <TrendingUp size={20} />;
+    if (m.kind === 'unlock_exam') return <Trophy size={20} />;
+    if (isCurrent) return <Sparkles size={20} />;
+    return (
+      <span className="en-text" style={{ fontWeight: 700, fontSize: '0.95rem' }}>
+        {m.index}
+      </span>
+    );
   };
 
   return (
@@ -52,21 +80,38 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
       </div>
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-        {units.map((unit) => {
+        {units.map((unit, uIdx) => {
           const stats = getUnitStats(unit);
-          const isOpen = expandedUnits[unit.id] ?? unit.id === activeUnitId;
+          const unlocked = isUnitUnlocked(unit, units, unitProgress, cards);
+          const isOpen = unlocked && (expandedUnits[unit.id] ?? unit.id === activeUnitId);
+          const nextUnitId = units[uIdx + 1]?.id;
+          const up = unitProgress[unit.id];
 
           return (
-            <div key={unit.id} className={`unit-card unit-accent-${unit.accent}`}>
+            <div
+              key={unit.id}
+              className={`unit-card unit-accent-${unit.accent}`}
+              style={!unlocked ? { opacity: 0.78 } : undefined}
+            >
               <button
                 type="button"
                 className="unit-header"
-                onClick={() => toggleUnit(unit.id)}
+                onClick={() => unlocked && toggleUnit(unit.id)}
                 aria-expanded={isOpen}
               >
                 <div style={{ textAlign: 'start', flex: 1, minWidth: 0 }}>
-                  <div className="unit-title">{lang === 'he' ? unit.titleHe : unit.titleEn}</div>
-                  <div className="unit-subtitle">{lang === 'he' ? unit.subtitleHe : unit.subtitleEn}</div>
+                  <div className="unit-title" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                    {!unlocked && <Lock size={15} />}
+                    {up?.goldCrown && <Crown size={16} color="var(--amber)" />}
+                    <span>{lang === 'he' ? unit.titleHe : unit.titleEn}</span>
+                  </div>
+                  <div className="unit-subtitle">
+                    {unlocked
+                      ? lang === 'he'
+                        ? unit.subtitleHe
+                        : unit.subtitleEn
+                      : t(lang, 'unitLockedLabel')}
+                  </div>
                   <div className="unit-progress-row">
                     <div className="unit-progress-track">
                       <div className="unit-progress-fill" style={{ width: `${stats.pct}%` }} />
@@ -76,15 +121,31 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
                     </span>
                   </div>
                 </div>
-                <span className="unit-chevron">
-                  {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
-                </span>
+                {unlocked && (
+                  <span className="unit-chevron">
+                    {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
+                  </span>
+                )}
               </button>
+
+              {!unlocked && (
+                <div style={{ padding: '10px 16px 14px', display: 'flex', justifyContent: 'flex-end' }}>
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
+                    style={{ fontSize: '0.84rem', padding: '8px 14px' }}
+                    onClick={() => onTestOutUnit(unit)}
+                  >
+                    <Compass size={15} />
+                    {t(lang, 'proveKnowledgeBtn')}
+                  </button>
+                </div>
+              )}
 
               {isOpen && (
                 <div className="milestone-path">
                   {unit.milestones.map((m, idx) => {
-                    const prog = getMilestoneProgress(m, cards);
+                    const prog = getMilestoneProgress(m, cards, unitProgress);
                     const isCurrent = m.id === activeMilestoneId;
                     const offsetClass =
                       idx % 4 === 1 ? 'offset-start' : idx % 4 === 3 ? 'offset-end' : 'offset-center';
@@ -94,27 +155,34 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
                         <button
                           type="button"
                           className={`milestone-node ${prog.completed ? 'completed' : isCurrent ? 'current' : ''}`}
-                          onClick={() => setSelectedMilestone(m)}
+                          onClick={() => onLaunchMilestone(m, nextUnitId)}
                         >
-                          <div className="milestone-circle">
-                            {prog.completed ? (
-                              <Check size={22} strokeWidth={2.8} />
-                            ) : isCurrent ? (
-                              <Sparkles size={20} />
-                            ) : (
-                              <span className="en-text" style={{ fontWeight: 700, fontSize: '0.95rem' }}>
-                                {m.index}
-                              </span>
-                            )}
+                          <div
+                            className="milestone-circle"
+                            style={
+                              prog.goldCrown
+                                ? { background: 'var(--amber)', borderColor: 'var(--amber)', color: '#fff' }
+                                : undefined
+                            }
+                          >
+                            {renderNodeIcon(m, prog.completed, isCurrent, prog.goldCrown)}
                           </div>
                           <div className="milestone-label">
                             <div style={{ fontWeight: 700, fontSize: '0.86rem' }}>
                               {lang === 'he' ? m.titleHe : m.titleEn}
                             </div>
                             <div className="muted" style={{ fontSize: '0.75rem' }}>
-                              <span className="en-text">
-                                {prog.seen}/{prog.total}
-                              </span>
+                              {m.kind === 'lesson' ? (
+                                <span className="en-text">
+                                  {prog.seen}/{prog.total}
+                                </span>
+                              ) : prog.score !== null && prog.score !== undefined ? (
+                                <span className="en-text" style={{ fontWeight: 700 }}>
+                                  {prog.score}%
+                                </span>
+                              ) : (
+                                <span className="en-text">{prog.total} Q</span>
+                              )}
                               {isCurrent && (
                                 <span className="next-up-tag"> · {t(lang, 'nextUp')}</span>
                               )}
@@ -136,50 +204,6 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
           );
         })}
       </div>
-
-      {selectedMilestone && (
-        <div className="modal-backdrop" onClick={() => setSelectedMilestone(null)}>
-          <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
-            <h3 style={{ margin: 0 }}>
-              {lang === 'he' ? selectedMilestone.titleHe : selectedMilestone.titleEn}
-            </h3>
-            <p className="muted" style={{ margin: 0, fontSize: '0.88rem' }}>
-              <span className="en-text">
-                {getMilestoneProgress(selectedMilestone, cards).seen}/{selectedMilestone.wordIds.length}
-              </span>{' '}
-              {t(lang, 'wordsMastered')}
-            </p>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 6 }}>
-              <button
-                type="button"
-                className="btn btn-primary"
-                style={{ width: '100%', padding: '13px' }}
-                onClick={() => {
-                  const m = selectedMilestone;
-                  setSelectedMilestone(null);
-                  onLaunchMilestone(m, 'flashcards');
-                }}
-              >
-                <BookOpen size={18} />
-                {t(lang, 'studyFlashcards')}
-              </button>
-              <button
-                type="button"
-                className="btn btn-secondary"
-                style={{ width: '100%', padding: '13px' }}
-                onClick={() => {
-                  const m = selectedMilestone;
-                  setSelectedMilestone(null);
-                  onLaunchMilestone(m, 'quiz');
-                }}
-              >
-                <ListChecks size={18} />
-                {t(lang, 'studyQuiz')}
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   );
 }

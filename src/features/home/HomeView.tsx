@@ -1,6 +1,6 @@
 import { Clock, Compass, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
 import { ProgressRing } from '../../components/ProgressRing';
-import type { Milestone } from '../../engines/roadmap';
+import type { Milestone, RoadmapUnit } from '../../engines/roadmap';
 import { cardStatus } from '../../engines/srs';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
@@ -10,7 +10,8 @@ export type StudyStartMode = 'review' | 'new' | 'myWords' | 'placement';
 
 interface HomeViewProps {
   onStartStudy: (mode: StudyStartMode) => void;
-  onLaunchMilestone: (milestone: Milestone, kind: 'flashcards' | 'quiz') => void;
+  onLaunchMilestone: (milestone: Milestone, nextUnitId?: string) => void;
+  onTestOutUnit: (unit: RoadmapUnit) => void;
   installPromptAvailable: boolean;
   onInstallApp: () => void;
   onDismissInstall: () => void;
@@ -19,6 +20,7 @@ interface HomeViewProps {
 export function HomeView({
   onStartStudy,
   onLaunchMilestone,
+  onTestOutUnit,
   installPromptAvailable,
   onInstallApp,
   onDismissInstall,
@@ -168,7 +170,7 @@ export function HomeView({
         )}
       </section>
 
-      <RoadmapSection onLaunchMilestone={onLaunchMilestone} />
+      <RoadmapSection onLaunchMilestone={onLaunchMilestone} onTestOutUnit={onTestOutUnit} />
     </>
   );
 }

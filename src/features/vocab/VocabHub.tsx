@@ -2,23 +2,35 @@ import { BookOpen, ListChecks } from 'lucide-react';
 import type { Milestone } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
+import { BlendedLessonSession } from './BlendedLessonSession';
 import { FlashcardSession, type FlashcardMode } from './FlashcardSession';
 import { PlacementQuiz } from './PlacementQuiz';
+import { UnitTestSession, type UnitTestKind } from './UnitTestSession';
 import { WordBrowser } from './WordBrowser';
 import { WordQuizSession } from './WordQuizSession';
 
 export type VocabSubTab = 'study' | 'browse' | 'placement';
 export type StudyFormat = 'flashcards' | 'quiz';
 
+export interface ActiveRoadmapTask {
+  milestone?: Milestone;
+  nextUnitId?: string;
+  testOut?: {
+    unitId: string;
+    title: string;
+    wordIds: string[];
+  };
+}
+
 interface VocabHubProps {
   subTab: VocabSubTab;
   studyMode: FlashcardMode;
   studyFormat: StudyFormat;
-  activeMilestone: Milestone | null;
+  activeTask: ActiveRoadmapTask | null;
   onChangeSubTab: (tab: VocabSubTab) => void;
   onChangeStudyMode: (mode: FlashcardMode) => void;
   onChangeStudyFormat: (fmt: StudyFormat) => void;
-  onClearMilestone: () => void;
+  onClearTask: () => void;
   onBackHome: () => void;
 }
 
@@ -26,19 +38,66 @@ export function VocabHub({
   subTab,
   studyMode,
   studyFormat,
-  activeMilestone,
+  activeTask,
   onChangeSubTab,
   onChangeStudyMode,
   onChangeStudyFormat,
-  onClearMilestone,
+  onClearTask,
   onBackHome,
 }: VocabHubProps) {
   const lang = useAppStore((s) => s.profile.lang);
-  const milestoneTitle = activeMilestone
-    ? lang === 'he'
-      ? activeMilestone.titleHe
-      : activeMilestone.titleEn
-    : undefined;
+
+  // If launched directly from a Roadmap node or Test-Out, render the unified session cleanly
+  if (subTab === 'study' && activeTask) {
+    if (activeTask.testOut) {
+      return (
+        <UnitTestSession
+          key={`testout-${activeTask.testOut.unitId}`}
+          unitId={activeTask.testOut.unitId}
+          kind="test_out"
+          title={activeTask.testOut.title}
+          wordIds={activeTask.testOut.wordIds}
+          onExit={() => {
+            onClearTask();
+            onBackHome();
+          }}
+        />
+      );
+    }
+
+    const m = activeTask.milestone;
+    if (m) {
+      const title = lang === 'he' ? m.titleHe : m.titleEn;
+      if (m.kind === 'lesson') {
+        return (
+          <BlendedLessonSession
+            key={`blended-${m.id}`}
+            wordIds={m.wordIds}
+            sessionTitle={title}
+            onExit={() => {
+              onClearTask();
+              onBackHome();
+            }}
+          />
+        );
+      }
+
+      return (
+        <UnitTestSession
+          key={`test-${m.id}`}
+          unitId={m.unitId}
+          nextUnitId={activeTask.nextUnitId}
+          kind={m.kind as UnitTestKind}
+          title={title}
+          wordIds={m.wordIds}
+          onExit={() => {
+            onClearTask();
+            onBackHome();
+          }}
+        />
+      );
+    }
+  }
 
   return (
     <>
@@ -84,11 +143,8 @@ export function VocabHub({
                 <button
                   key={m.id}
                   type="button"
-                  className={`filter-chip ${!activeMilestone && studyMode === m.id ? 'active' : ''}`}
-                  onClick={() => {
-                    onClearMilestone();
-                    onChangeStudyMode(m.id);
-                  }}
+                  className={`filter-chip ${studyMode === m.id ? 'active' : ''}`}
+                  onClick={() => onChangeStudyMode(m.id)}
                 >
                   {m.label}
                 </button>
@@ -118,21 +174,9 @@ export function VocabHub({
           </div>
 
           {studyFormat === 'flashcards' ? (
-            <FlashcardSession
-              key={`fc-${activeMilestone?.id ?? studyMode}`}
-              mode={studyMode}
-              wordIds={activeMilestone?.wordIds}
-              sessionTitle={milestoneTitle}
-              onExit={onBackHome}
-            />
+            <FlashcardSession key={`fc-${studyMode}`} mode={studyMode} onExit={onBackHome} />
           ) : (
-            <WordQuizSession
-              key={`qz-${activeMilestone?.id ?? studyMode}`}
-              mode={studyMode}
-              wordIds={activeMilestone?.wordIds}
-              sessionTitle={milestoneTitle}
-              onExit={onBackHome}
-            />
+            <WordQuizSession key={`qz-${studyMode}`} mode={studyMode} onExit={onBackHome} />
           )}
         </>
       )}
