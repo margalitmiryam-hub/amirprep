@@ -3,6 +3,10 @@ import { getUnitRcPassage, getUnitRsQuestions, getUnitScQuestions } from '../../
 import type { Milestone } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
+import { ConnectorLogicGame } from '../games/ConnectorLogicGame';
+import { MatchRushGame } from '../games/MatchRushGame';
+import { RootBuilderGame } from '../games/RootBuilderGame';
+import { SynonymSprintGame } from '../games/SynonymSprintGame';
 import { PracticeSession } from '../practice/PracticeSession';
 import { BlendedLessonSession } from './BlendedLessonSession';
 import { FlashcardSession, type FlashcardMode } from './FlashcardSession';
@@ -140,6 +144,26 @@ export function VocabHub({
             }}
           />
         );
+      }
+
+      if (m.kind === 'game') {
+        const handleGameComplete = (scorePct: number) => {
+          void recordUnitTestResult({ unitId: m.unitId, milestoneId: m.id, kind: 'game', scorePct });
+        };
+        const handleGameExit = () => {
+          onClearTask();
+          onBackHome();
+        };
+        if (m.gameId === 'connector') {
+          return <ConnectorLogicGame key={`game-${m.id}`} onComplete={handleGameComplete} onExit={handleGameExit} />;
+        }
+        if (m.gameId === 'synonym') {
+          return <SynonymSprintGame key={`game-${m.id}`} onComplete={handleGameComplete} onExit={handleGameExit} />;
+        }
+        if (m.gameId === 'root') {
+          return <RootBuilderGame key={`game-${m.id}`} onComplete={handleGameComplete} onExit={handleGameExit} />;
+        }
+        return <MatchRushGame key={`game-${m.id}`} onComplete={handleGameComplete} onExit={handleGameExit} />;
       }
 
       return (

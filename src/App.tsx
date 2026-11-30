@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useState } from 'react';
-import { ArrowLeft, ArrowRight, Gamepad2, Globe, Moon, Sun } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Globe, Moon, Sun } from 'lucide-react';
 import { BottomNav, type MainTab } from './components/BottomNav';
 import type { Milestone, RoadmapUnit } from './engines/roadmap';
+import { GamesHub } from './features/games/GamesHub';
 import { HomeView, type StudyStartMode } from './features/home/HomeView';
 import { PracticeHub } from './features/practice/PracticeHub';
 import { ProfileView } from './features/settings/ProfileView';
@@ -225,13 +226,7 @@ export function App() {
 
         {tab === 'practice' && <PracticeHub />}
 
-        {tab === 'games' && (
-          <section className="card" style={{ textAlign: 'center', padding: '32px 20px' }}>
-            <Gamepad2 size={42} color="var(--amber)" style={{ marginBottom: 10 }} />
-            <h1 className="hero-title">{t(lang, 'comingSoonGames')}</h1>
-            <p className="muted" style={{ margin: '8px 0 0' }}>{t(lang, 'comingSoonGamesDesc')}</p>
-          </section>
-        )}
+        {tab === 'games' && <GamesHub />}
 
         {tab === 'me' && <ProfileView />}
       </main>

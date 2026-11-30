@@ -7,6 +7,7 @@ import {
   ClipboardCheck,
   Compass,
   Crown,
+  Gamepad2,
   Lock,
   Repeat2,
   Sparkles,
@@ -69,6 +70,7 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
     if (completed) return <Check size={22} strokeWidth={2.8} />;
     if (m.kind === 'pretest') return <Compass size={20} />;
     if (m.kind === 'midtest') return <TrendingUp size={20} />;
+    if (m.kind === 'game') return <Gamepad2 size={20} />;
     if (m.kind === 'sc_practice') return <ClipboardCheck size={20} />;
     if (m.kind === 'rs_practice') return <Repeat2 size={20} />;
     if (m.kind === 'rc_practice') return <BookOpen size={20} />;

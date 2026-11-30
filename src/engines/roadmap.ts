@@ -1,12 +1,13 @@
 import { cardStatus } from './srs';
 import type { LessonRecord, SrsCard, UnitProgress, Word } from '../types';
 
-export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam';
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'game' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
   unitId: string;
   kind: MilestoneKind;
+  gameId?: 'match' | 'synonym' | 'connector' | 'root';
   index: number;
   titleHe: string;
   titleEn: string;
@@ -110,6 +111,24 @@ function wrapUnitWithTests(
         titleHe: 'מבחן ביניים — בדיקת התקדמות',
         titleEn: 'Mid-Unit Re-Test',
         wordIds: sampleEvenly(firstHalfWordIds, 12),
+      });
+
+      const gameMeta: Record<string, { id: 'connector' | 'match' | 'synonym' | 'root'; he: string; en: string }> = {
+        unit_1_connectors: { id: 'connector', he: 'מיני-משחק · לוגיקת קישור', en: 'Mini-Game · Connector Logic' },
+        unit_2_level1: { id: 'match', he: 'מיני-משחק · התאמת מילים מהירה', en: 'Mini-Game · Match Rush' },
+        unit_3_level2: { id: 'synonym', he: 'מיני-משחק · ספרינט נרדפות', en: 'Mini-Game · Synonym Sprint' },
+        unit_4_level3: { id: 'root', he: 'מיני-משחק · בונה שורשים', en: 'Mini-Game · Root Builder' },
+      };
+      const gm = gameMeta[unitId] ?? gameMeta.unit_2_level1;
+      result.push({
+        id: `${unitId}_game`,
+        unitId,
+        kind: 'game',
+        gameId: gm.id,
+        index: idx++,
+        titleHe: gm.he,
+        titleEn: gm.en,
+        wordIds: [],
       });
     }
   });
@@ -352,6 +371,19 @@ export function getMilestoneProgress(
       total: milestone.wordIds.length,
       pct: score ?? 0,
       completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
+      score,
+      goldCrown: score === 100,
+    };
+  }
+
+  if (milestone.kind === 'game') {
+    const score = up?.gameScore ?? null;
+    return {
+      seen: score !== null ? 1 : 0,
+      mastered: 0,
+      total: 1,
+      pct: score ?? 0,
+      completed: score !== null,
       score,
       goldCrown: score === 100,
     };
