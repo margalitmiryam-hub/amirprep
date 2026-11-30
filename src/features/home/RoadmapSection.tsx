@@ -27,10 +27,10 @@ import { useAppStore } from '../../store/useAppStore';
 
 interface RoadmapSectionProps {
   onLaunchMilestone: (milestone: Milestone, nextUnitId?: string) => void;
-  onTestOutUnit: (unit: RoadmapUnit) => void;
+  onTestOutUnit?: (unit: RoadmapUnit) => void;
 }
 
-export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSectionProps) {
+export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
   const { profile, cards, allWords, resetUnitProgress } = useAppStore();
   const lang = profile.lang;
   const unitProgress = profile.unitProgress ?? {};
@@ -90,8 +90,8 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
       <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
         {units.map((unit, uIdx) => {
           const stats = getUnitStats(unit);
-          const unlocked = isUnitUnlocked(unit, units, unitProgress, cards);
-          const isOpen = unlocked && (expandedUnits[unit.id] ?? unit.id === activeUnitId);
+          const unlocked = isUnitUnlocked(unit, units, unitProgress);
+          const isOpen = expandedUnits[unit.id] ?? (unlocked && unit.id === activeUnitId);
           const nextUnitId = units[uIdx + 1]?.id;
           const up = unitProgress[unit.id];
 
@@ -99,12 +99,12 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
             <div
               key={unit.id}
               className={`unit-card unit-accent-${unit.accent}`}
-              style={!unlocked ? { opacity: 0.78 } : undefined}
+              style={!unlocked ? { opacity: 0.85 } : undefined}
             >
               <button
                 type="button"
                 className="unit-header"
-                onClick={() => unlocked && toggleUnit(unit.id)}
+                onClick={() => toggleUnit(unit.id)}
                 aria-expanded={isOpen}
               >
                 <div style={{ textAlign: 'start', flex: 1, minWidth: 0 }}>
@@ -129,26 +129,10 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                     </span>
                   </div>
                 </div>
-                {unlocked && (
-                  <span className="unit-chevron">
-                    {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
-                  </span>
-                )}
+                <span className="unit-chevron">
+                  {isOpen ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
+                </span>
               </button>
-
-              {!unlocked && (
-                <div style={{ padding: '10px 16px 14px', display: 'flex', justifyContent: 'flex-end' }}>
-                  <button
-                    type="button"
-                    className="btn btn-secondary"
-                    style={{ fontSize: '0.84rem', padding: '8px 14px' }}
-                    onClick={() => onTestOutUnit(unit)}
-                  >
-                    <Compass size={15} />
-                    {t(lang, 'proveKnowledgeBtn')}
-                  </button>
-                </div>
-              )}
 
               {isOpen && (
                 <div className="milestone-path">
@@ -160,7 +144,7 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
                       profile.crownedMilestones ?? [],
                       lessonProgress,
                     );
-                    const nodeUnlocked = isMilestoneUnlocked(unit, idx, cards, unitProgress, lessonProgress);
+                    const nodeUnlocked = unlocked && isMilestoneUnlocked(unit, idx, cards, unitProgress, lessonProgress);
                     const isCurrent = nodeUnlocked && m.id === activeMilestoneId;
                     const offsetClass =
                       idx % 4 === 1 ? 'offset-start' : idx % 4 === 3 ? 'offset-end' : 'offset-center';

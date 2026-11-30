@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { BUILTIN_WORDS } from '../../data/wordBank';
-import { createMasteredCard, createNewCard, reviewCard } from '../srs';
+import { createNewCard, reviewCard } from '../srs';
 import {
   batchSizeForWords,
   buildRoadmap,
@@ -34,32 +34,34 @@ describe('Unified Learning Roadmap engine', () => {
     }
   });
 
-  it('starts with only Unit 1 unlocked and unlocks Unit 2 when Unit 1 Unlock Exam >= 85%', () => {
+  it('starts with only Unit 1 unlocked and unlocks Unit 2 only when Unit 1 Unlock Exam >= 90%', () => {
     const units = buildRoadmap(BUILTIN_WORDS);
-    expect(isUnitUnlocked(units[0], units, {}, {})).toBe(true);
-    expect(isUnitUnlocked(units[1], units, {}, {})).toBe(false);
+    expect(isUnitUnlocked(units[0], units, {})).toBe(true);
+    expect(isUnitUnlocked(units[1], units, {})).toBe(false);
 
-    const progress = {
+    // Pre-Test >= 90% alone must NOT unlock Unit 2
+    const preOnly = {
       [units[0].id]: {
         unitId: units[0].id,
-        preTestScore: 40,
-        midTestScore: 70,
-        unlockExamScore: UNLOCK_PASS_THRESHOLD,
+        preTestScore: 95,
+        midTestScore: null,
+        unlockExamScore: null,
         unlocked: true,
         goldCrown: false,
         updatedAt: 1,
       },
     };
-    expect(isUnitUnlocked(units[1], units, progress, {})).toBe(true);
-    expect(isUnitUnlocked(units[2], units, progress, {})).toBe(false);
-  });
+    expect(isUnitUnlocked(units[1], units, preOnly)).toBe(false);
 
-  it('smart-unlocks the next unit if Pre-Test >= 85% or >= 85% of words are mastered', () => {
-    const units = buildRoadmap(BUILTIN_WORDS);
-    const cards = Object.fromEntries(
-      units[0].allWordIds.map((id) => [id, createMasteredCard(id, 0)]),
-    );
-    expect(isUnitUnlocked(units[1], units, {}, cards)).toBe(true);
+    // Passing Unit 1 Unlock Exam >= 90% unlocks Unit 2
+    const passedExam = {
+      [units[0].id]: {
+        ...preOnly[units[0].id],
+        unlockExamScore: UNLOCK_PASS_THRESHOLD,
+      },
+    };
+    expect(isUnitUnlocked(units[1], units, passedExam)).toBe(true);
+    expect(isUnitUnlocked(units[2], units, passedExam)).toBe(false);
   });
 
   it('advances active milestone from Pre-Test to Lesson 1 after Pre-Test completes', () => {

@@ -30,10 +30,24 @@ function sampleRandom<T>(pool: T[], count: number): T[] {
   return copy.slice(0, count);
 }
 
+function pickFreshQuestions(pool: Question[], count: number, seenIds: Set<string>): Question[] {
+  const unseen = sampleRandom(
+    pool.filter((q) => !seenIds.has(q.id)),
+    count,
+  );
+  if (unseen.length >= count) return unseen;
+  const seenFill = sampleRandom(
+    pool.filter((q) => seenIds.has(q.id)),
+    count - unseen.length,
+  );
+  return [...unseen, ...seenFill];
+}
+
 export function PracticeHub() {
   const lang = useAppStore((s) => s.profile.lang);
   const [activeDrill, setActiveDrill] = useState<ActiveDrill | null>(null);
   const [mistakeIds, setMistakeIds] = useState<string[]>([]);
+  const [seenQIds, setSeenQIds] = useState<Set<string>>(new Set());
   const [solvedCount, setSolvedCount] = useState(0);
 
   const startDrill = (drill: ActiveDrill) => {
@@ -56,9 +70,10 @@ export function PracticeHub() {
   }, [activeDrill]);
 
   const loadStats = async () => {
-    const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.count()]);
+    const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.toArray()]);
     setMistakeIds(mistakes.map((m) => m.qid));
-    setSolvedCount(attempts);
+    setSeenQIds(new Set(attempts.map((a) => a.qid)));
+    setSolvedCount(attempts.length);
   };
 
   useEffect(() => {
@@ -81,7 +96,11 @@ export function PracticeHub() {
   const mistakeQuestions = ALL_QUESTIONS.filter((q) => mistakeIds.includes(q.id));
 
   const startRandomRc = (mode: 'timed' | 'learn') => {
-    const pickedPassage = sampleRandom(RC_PASSAGES, 1)[0];
+    const unseenPassages = RC_PASSAGES.filter((p) =>
+      getPassageQuestions(p.id).some((q) => !seenQIds.has(q.id)),
+    );
+    const pool = unseenPassages.length > 0 ? unseenPassages : RC_PASSAGES;
+    const pickedPassage = sampleRandom(pool, 1)[0];
     if (!pickedPassage) return;
     startDrill({
       passage: pickedPassage,
@@ -111,7 +130,7 @@ export function PracticeHub() {
           className="action-card primary-action"
           onClick={() =>
             startDrill({
-              questions: sampleRandom(SC_QUESTIONS, 4),
+              questions: pickFreshQuestions(SC_QUESTIONS, 4, seenQIds),
               mode: 'timed',
               title: t(lang, 'scTimedTitle'),
               timeLimitSec: 240,
@@ -136,7 +155,7 @@ export function PracticeHub() {
           className="action-card"
           onClick={() =>
             startDrill({
-              questions: sampleRandom(SC_QUESTIONS, 10),
+              questions: pickFreshQuestions(SC_QUESTIONS, 10, seenQIds),
               mode: 'learn',
               title: t(lang, 'scLearnTitle'),
             })
@@ -160,7 +179,7 @@ export function PracticeHub() {
           className="action-card"
           onClick={() =>
             startDrill({
-              questions: sampleRandom(RS_QUESTIONS, 3),
+              questions: pickFreshQuestions(RS_QUESTIONS, 3, seenQIds),
               mode: 'timed',
               title: t(lang, 'rsTimedTitle'),
               timeLimitSec: 360,
@@ -185,7 +204,7 @@ export function PracticeHub() {
           className="action-card"
           onClick={() =>
             startDrill({
-              questions: sampleRandom(RS_QUESTIONS, 6),
+              questions: pickFreshQuestions(RS_QUESTIONS, 6, seenQIds),
               mode: 'learn',
               title: t(lang, 'rsLearnTitle'),
             })

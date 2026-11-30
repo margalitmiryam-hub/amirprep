@@ -305,32 +305,20 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
 }
 
 /**
- * Smart unit unlocking based on the learner's own knowledge:
+ * Strict unit progression:
  * - Unit 1 is always unlocked.
- * - Any subsequent unit unlocks automatically if:
- *   1) Explicitly unlocked (passed previous Unlock Exam >=85% or Tested Out >=85%), OR
- *   2) Previous unit's Pre-Test was >=85%, OR
- *   3) >=85% of previous unit's words are already Mastered (e.g. via Placement Quiz).
+ * - Unit N+1 unlocks only after passing Unit N's Unit Unlock Exam (>=90%).
  */
 export function isUnitUnlocked(
   unit: RoadmapUnit,
   units: RoadmapUnit[],
   unitProgress: Record<string, UnitProgress> = {},
-  cards: Record<string, SrsCard> = {},
 ): boolean {
   if (unit.order === 1) return true;
-  if (unitProgress[unit.id]?.unlocked) return true;
-
   const prevUnit = units.find((u) => u.order === unit.order - 1);
   if (!prevUnit) return true;
-
   const prevProg = unitProgress[prevUnit.id];
-  if (prevProg && (prevProg.unlockExamScore ?? 0) >= UNLOCK_PASS_THRESHOLD) return true;
-  if (prevProg && (prevProg.preTestScore ?? 0) >= UNLOCK_PASS_THRESHOLD) return true;
-
-  const masteredInPrev = prevUnit.allWordIds.filter((id) => cardStatus(cards[id]) === 'mastered').length;
-  const masteredPct = prevUnit.allWordIds.length > 0 ? (masteredInPrev / prevUnit.allWordIds.length) * 100 : 0;
-  return masteredPct >= UNLOCK_PASS_THRESHOLD;
+  return Boolean(prevProg && (prevProg.unlockExamScore ?? 0) >= UNLOCK_PASS_THRESHOLD);
 }
 
 export function getMilestoneProgress(
@@ -467,7 +455,7 @@ export function findActiveMilestoneId(
   lessonProgress: Record<string, LessonRecord> = {},
 ): string | null {
   for (const u of units) {
-    if (!isUnitUnlocked(u, units, unitProgress, cards)) continue;
+    if (!isUnitUnlocked(u, units, unitProgress)) continue;
     for (const m of u.milestones) {
       const p = getMilestoneProgress(m, cards, unitProgress, [], lessonProgress);
       if (!p.completed) return m.id;
