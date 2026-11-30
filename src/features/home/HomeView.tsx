@@ -1,13 +1,16 @@
-import { Compass, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
+import { Clock, Compass, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
 import { ProgressRing } from '../../components/ProgressRing';
+import type { Milestone } from '../../engines/roadmap';
 import { cardStatus } from '../../engines/srs';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
+import { RoadmapSection } from './RoadmapSection';
 
 export type StudyStartMode = 'review' | 'new' | 'myWords' | 'placement';
 
 interface HomeViewProps {
   onStartStudy: (mode: StudyStartMode) => void;
+  onLaunchMilestone: (milestone: Milestone, kind: 'flashcards' | 'quiz') => void;
   installPromptAvailable: boolean;
   onInstallApp: () => void;
   onDismissInstall: () => void;
@@ -15,6 +18,7 @@ interface HomeViewProps {
 
 export function HomeView({
   onStartStudy,
+  onLaunchMilestone,
   installPromptAvailable,
   onInstallApp,
   onDismissInstall,
@@ -23,12 +27,14 @@ export function HomeView({
   const lang = profile.lang;
   const now = Date.now();
 
-  const dueCount = Object.values(cards).filter((c) => c.reps > 0 && c.due <= now).length;
-  const masteredCount = Object.values(cards).filter((c) => cardStatus(c) === 'mastered').length;
-  const myWordsCount = Object.values(cards).filter((c) => c.inMyWords).length;
-  const newRemainingToday = Math.max(0, profile.dailyNewGoal - todayLog.newLearned);
+  const cardList = Object.values(cards);
+  const dueCount = cardList.filter((c) => c.reps > 0 && c.due <= now).length;
+  const masteredCount = cardList.filter((c) => cardStatus(c) === 'mastered').length;
+  const learningCount = cardList.filter((c) => cardStatus(c) === 'learning').length;
+  const myWordsCount = cardList.filter((c) => c.inMyWords).length;
   const dailyTarget = profile.dailyNewGoal;
   const dailyDone = todayLog.reviews;
+  const bonusCount = Math.max(0, dailyDone - dailyTarget);
   const goalReached = dailyDone >= dailyTarget;
 
   return (
@@ -61,8 +67,9 @@ export function HomeView({
           >
             {goalReached ? `✓ ${t(lang, 'dailyGoalDone')} ` : `${t(lang, 'dailyGoal')}: `}
             <span className="en-text">
-              {Math.min(dailyDone, dailyTarget)}/{dailyTarget}
+              {dailyDone}/{dailyTarget}
             </span>
+            {bonusCount > 0 && ` (+${bonusCount} ${t(lang, 'bonusToday')})`}
           </span>
         </div>
         <ProgressRing
@@ -72,20 +79,25 @@ export function HomeView({
         />
       </section>
 
-      <section className="stats-row" aria-label="Stats">
+      <section className="stats-row" style={{ gridTemplateColumns: 'repeat(4, 1fr)' }} aria-label="Stats">
         <div className="stat-tile">
-          <Flame size={18} color="var(--amber)" />
-          <span className="stat-value">{profile.streak}</span>
+          <Flame size={17} color="var(--amber)" />
+          <span className="stat-value" style={{ fontSize: '1.1rem' }}>{profile.streak}</span>
           <span className="stat-label">{t(lang, 'streak')}</span>
         </div>
         <div className="stat-tile">
-          <Trophy size={18} color="var(--primary)" />
-          <span className="stat-value">{profile.xp}</span>
+          <Trophy size={17} color="var(--primary)" />
+          <span className="stat-value" style={{ fontSize: '1.1rem' }}>{profile.xp}</span>
           <span className="stat-label">{t(lang, 'xp')}</span>
         </div>
         <div className="stat-tile">
-          <Sparkles size={18} color="var(--green)" />
-          <span className="stat-value">
+          <Clock size={17} color="var(--blue)" />
+          <span className="stat-value" style={{ fontSize: '1.1rem' }}>{learningCount}</span>
+          <span className="stat-label">{t(lang, 'learningScheduled')}</span>
+        </div>
+        <div className="stat-tile">
+          <Sparkles size={17} color="var(--green)" />
+          <span className="stat-value" style={{ fontSize: '1.1rem' }}>
             {masteredCount}/{allWords.length}
           </span>
           <span className="stat-label">{t(lang, 'wordsMastered')}</span>
@@ -113,66 +125,50 @@ export function HomeView({
           </button>
         )}
 
-        <button
-          id="btn-review-due"
-          type="button"
-          className={`action-card ${dueCount > 0 ? 'primary-action' : ''}`}
-          onClick={() => onStartStudy('review')}
-        >
-          <div className="action-left">
-            <div className="action-icon">
-              <RotateCcw size={21} />
-            </div>
-            <div>
-              <div className="action-title">{t(lang, 'reviewDue')}</div>
-              <div className="muted" style={{ fontSize: '0.82rem' }}>
-                {dueCount > 0 ? t(lang, 'reviewDueDesc') : t(lang, 'allCaughtUp')}
+        {dueCount > 0 && (
+          <button
+            id="btn-review-due"
+            type="button"
+            className="action-card primary-action"
+            onClick={() => onStartStudy('review')}
+          >
+            <div className="action-left">
+              <div className="action-icon">
+                <RotateCcw size={21} />
+              </div>
+              <div>
+                <div className="action-title">{t(lang, 'reviewDue')}</div>
+                <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'reviewDueDesc')}</div>
               </div>
             </div>
-          </div>
-          <span className="pill">
-            {dueCount} {t(lang, 'cardsDue')}
-          </span>
-        </button>
+            <span className="pill">
+              {dueCount} {t(lang, 'cardsDue')}
+            </span>
+          </button>
+        )}
 
-        <button
-          id="btn-learn-new"
-          type="button"
-          className={`action-card ${dueCount === 0 ? 'primary-action' : ''}`}
-          onClick={() => onStartStudy('new')}
-        >
-          <div className="action-left">
-            <div className="action-icon">
-              <Sparkles size={21} />
+        {myWordsCount > 0 && (
+          <button
+            id="btn-my-words"
+            type="button"
+            className="action-card"
+            onClick={() => onStartStudy('myWords')}
+          >
+            <div className="action-left">
+              <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+                <Star size={21} />
+              </div>
+              <div>
+                <div className="action-title">{t(lang, 'myWords')}</div>
+                <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'myWordsDesc')}</div>
+              </div>
             </div>
-            <div>
-              <div className="action-title">{t(lang, 'learnNew')}</div>
-              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'learnNewDesc')}</div>
-            </div>
-          </div>
-          <span className="pill">
-            {newRemainingToday} {t(lang, 'newLeft')}
-          </span>
-        </button>
-
-        <button
-          id="btn-my-words"
-          type="button"
-          className="action-card"
-          onClick={() => onStartStudy('myWords')}
-        >
-          <div className="action-left">
-            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
-              <Star size={21} />
-            </div>
-            <div>
-              <div className="action-title">{t(lang, 'myWords')}</div>
-              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'myWordsDesc')}</div>
-            </div>
-          </div>
-          <span className="pill">{myWordsCount}</span>
-        </button>
+            <span className="pill">{myWordsCount}</span>
+          </button>
+        )}
       </section>
+
+      <RoadmapSection onLaunchMilestone={onLaunchMilestone} />
     </>
   );
 }

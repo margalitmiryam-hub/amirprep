@@ -124,8 +124,18 @@ export function WordBrowser() {
 
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
         {filtered.slice(0, visibleCount).map((w) => {
-          const st = cardStatus(cards[w.id]);
-          const starred = Boolean(cards[w.id]?.inMyWords);
+          const card = cards[w.id];
+          const st = cardStatus(card);
+          const starred = Boolean(card?.inMyWords);
+          let scheduleLabel: string | null = null;
+          if (st === 'mastered') {
+            scheduleLabel = t(lang, 'knownBadge');
+          } else if (st === 'learning' && card) {
+            const diffDays = Math.ceil((card.due - Date.now()) / (24 * 60 * 60 * 1000));
+            if (diffDays <= 0) scheduleLabel = t(lang, 'dueNowLabel');
+            else if (diffDays === 1) scheduleLabel = t(lang, 'dueTomorrow');
+            else scheduleLabel = t(lang, 'dueInDays', { days: diffDays });
+          }
           return (
             <div key={w.id} className="word-item">
               <div style={{ display: 'flex', alignItems: 'center', gap: 10, minWidth: 0 }}>
@@ -134,6 +144,18 @@ export function WordBrowser() {
                   <div style={{ display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
                     <strong className="en-text" style={{ fontSize: '1rem' }}>{w.en}</strong>
                     <span className="badge-level" style={{ fontSize: '0.68rem' }}>L{w.level}</span>
+                    {scheduleLabel && (
+                      <span
+                        className="badge-level"
+                        style={{
+                          fontSize: '0.66rem',
+                          background: st === 'mastered' ? 'var(--green-soft)' : 'var(--amber-soft)',
+                          color: st === 'mastered' ? 'var(--green)' : 'var(--amber)',
+                        }}
+                      >
+                        {scheduleLabel}
+                      </span>
+                    )}
                   </div>
                   <div className="muted" style={{ fontSize: '0.88rem' }}>{w.he}</div>
                   {w.root && (

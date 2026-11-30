@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { ClipboardCheck, Gamepad2, Globe, Moon, Sun } from 'lucide-react';
 import { BottomNav, type MainTab } from './components/BottomNav';
+import type { Milestone } from './engines/roadmap';
 import { HomeView, type StudyStartMode } from './features/home/HomeView';
 import { ProfileView } from './features/settings/ProfileView';
 import type { FlashcardMode } from './features/vocab/FlashcardSession';
-import { VocabHub, type VocabSubTab } from './features/vocab/VocabHub';
+import { VocabHub, type StudyFormat, type VocabSubTab } from './features/vocab/VocabHub';
 import { t } from './i18n/translations';
 import { useAppStore } from './store/useAppStore';
 
@@ -18,6 +19,8 @@ export function App() {
   const [tab, setTab] = useState<MainTab>('home');
   const [vocabSubTab, setVocabSubTab] = useState<VocabSubTab>('study');
   const [studyMode, setStudyMode] = useState<FlashcardMode>('new');
+  const [studyFormat, setStudyFormat] = useState<StudyFormat>('flashcards');
+  const [activeMilestone, setActiveMilestone] = useState<Milestone | null>(null);
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
   const [installDismissed, setInstallDismissed] = useState(false);
 
@@ -41,12 +44,20 @@ export function App() {
   }, []);
 
   const handleStartStudy = (mode: StudyStartMode) => {
+    setActiveMilestone(null);
     if (mode === 'placement') {
       setVocabSubTab('placement');
     } else {
       setStudyMode(mode);
       setVocabSubTab('study');
     }
+    setTab('learn');
+  };
+
+  const handleLaunchMilestone = (milestone: Milestone, kind: StudyFormat) => {
+    setActiveMilestone(milestone);
+    setStudyFormat(kind);
+    setVocabSubTab('study');
     setTab('learn');
   };
 
@@ -106,6 +117,7 @@ export function App() {
         {tab === 'home' && (
           <HomeView
             onStartStudy={handleStartStudy}
+            onLaunchMilestone={handleLaunchMilestone}
             installPromptAvailable={Boolean(installEvent) && !installDismissed}
             onInstallApp={() => void handleInstall()}
             onDismissInstall={() => setInstallDismissed(true)}
@@ -116,8 +128,12 @@ export function App() {
           <VocabHub
             subTab={vocabSubTab}
             studyMode={studyMode}
+            studyFormat={studyFormat}
+            activeMilestone={activeMilestone}
             onChangeSubTab={setVocabSubTab}
             onChangeStudyMode={setStudyMode}
+            onChangeStudyFormat={setStudyFormat}
+            onClearMilestone={() => setActiveMilestone(null)}
             onBackHome={() => setTab('home')}
           />
         )}

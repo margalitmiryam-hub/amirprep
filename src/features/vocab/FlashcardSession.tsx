@@ -10,14 +10,20 @@ export type FlashcardMode = 'review' | 'new' | 'myWords';
 
 interface FlashcardSessionProps {
   mode: FlashcardMode;
+  wordIds?: string[];
+  sessionTitle?: string;
   onExit: () => void;
 }
 
-export function FlashcardSession({ mode, onExit }: FlashcardSessionProps) {
+export function FlashcardSession({ mode, wordIds, sessionTitle, onExit }: FlashcardSessionProps) {
   const { profile, cards, allWords, recordReview, toggleMyWord, flagItem } = useAppStore();
   const lang = profile.lang;
 
   const initialQueue = useMemo<Word[]>(() => {
+    if (wordIds && wordIds.length > 0) {
+      const byId = new Map(allWords.map((w) => [w.id, w]));
+      return wordIds.map((id) => byId.get(id)).filter((w): w is Word => Boolean(w));
+    }
     const now = Date.now();
     if (mode === 'review') {
       const due = allWords.filter((w) => {
@@ -40,7 +46,7 @@ export function FlashcardSession({ mode, onExit }: FlashcardSessionProps) {
     });
     return unseen.slice(0, Math.max(5, profile.dailyNewGoal));
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode]);
+  }, [mode, wordIds]);
 
   const [queue, setQueue] = useState<Word[]>(initialQueue);
   const [index, setIndex] = useState(0);
@@ -120,6 +126,9 @@ export function FlashcardSession({ mode, onExit }: FlashcardSessionProps) {
 
   return (
     <div className="flashcard-wrap">
+      {sessionTitle && (
+        <div style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--primary)' }}>{sessionTitle}</div>
+      )}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.84rem' }}>
         <span className="muted">
           {index + 1} {t(lang, 'ofTotal')} {queue.length}
