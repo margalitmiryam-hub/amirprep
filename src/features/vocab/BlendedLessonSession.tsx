@@ -117,6 +117,25 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
   const [flagOpen, setFlagOpen] = useState(false);
   const [flagNote, setFlagNote] = useState('');
 
+  const alreadyCompleted = useMemo(() => {
+    if (!milestoneId) return false;
+    if (profile.lessonProgress?.[milestoneId]?.completed) return true;
+    if ((profile.crownedMilestones ?? []).includes(milestoneId)) return true;
+    return wordIds.length > 0 && wordIds.every((id) => {
+      const c = cards[id];
+      return Boolean(c && (c.reps > 0 || c.known));
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [milestoneId]);
+
+  // If this lesson was completed before lessonProgress existed, lock in its completion before any replay edits cards
+  useEffect(() => {
+    if (alreadyCompleted && milestoneId && !profile.lessonProgress?.[milestoneId]?.completed) {
+      const wasCrowned = (profile.crownedMilestones ?? []).includes(milestoneId);
+      void recordLessonCompletion(milestoneId, wasCrowned ? 100 : 95, wasCrowned);
+    }
+  }, [alreadyCompleted, milestoneId, profile.lessonProgress, profile.crownedMilestones, recordLessonCompletion]);
+
   // Persist lesson progress during Learn/Practice (never during Final Quiz)
   useEffect(() => {
     if (phase === 'learn' || phase === 'practice') {
@@ -206,6 +225,11 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     const batchSize = batchSizeForWords(lessonWords);
     return (
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14, padding: '24px 18px' }}>
+        {alreadyCompleted && (
+          <div className="badge-level" style={{ alignSelf: 'flex-start', background: 'var(--green-soft)', color: 'var(--green)' }}>
+            {t(lang, 'replayBadge')}
+          </div>
+        )}
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <div className="action-icon">
             <BookOpen size={22} />

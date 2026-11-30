@@ -404,13 +404,14 @@ export function getMilestoneProgress(
     if (c.reps > 0 || c.known) seen++;
     if (cardStatus(c) === 'mastered') mastered++;
   }
-  const pct = lr?.completed ? 100 : total > 0 ? Math.round((seen / total) * 100) : 0;
+  const isCompleted = Boolean(lr?.completed) || hasCrown || (total > 0 && seen >= total);
+  const pct = isCompleted ? 100 : total > 0 ? Math.round((seen / total) * 100) : 0;
   return {
-    seen: lr?.completed ? total : seen,
+    seen: isCompleted ? total : seen,
     mastered,
     total,
     pct,
-    completed: Boolean(lr?.completed) || (total > 0 && seen >= total),
+    completed: isCompleted,
     score: lr?.score ?? null,
     goldCrown: Boolean(lr?.crowned) || hasCrown,
   };
