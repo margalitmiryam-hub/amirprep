@@ -1,20 +1,27 @@
 import { useEffect, useState } from 'react';
 import { BookOpen, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
-import { ALL_QUESTIONS, RS_QUESTIONS, SC_QUESTIONS } from '../../data/questionBank';
+import {
+  ALL_QUESTIONS,
+  getPassageQuestions,
+  RC_PASSAGES,
+  RS_QUESTIONS,
+  SC_QUESTIONS,
+} from '../../data/questionBank';
 import { db } from '../../db/schema';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
-import type { Question } from '../../types';
+import type { Question, ReadingPassage } from '../../types';
 import { PracticeSession, type PracticeRunMode } from './PracticeSession';
 
 interface ActiveDrill {
   questions: Question[];
+  passage?: ReadingPassage;
   mode: PracticeRunMode;
   title: string;
   timeLimitSec?: number;
 }
 
-function sampleRandom(pool: Question[], count: number): Question[] {
+function sampleRandom<T>(pool: T[], count: number): T[] {
   const copy = [...pool];
   for (let i = copy.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
@@ -62,6 +69,7 @@ export function PracticeHub() {
     return (
       <PracticeSession
         questions={activeDrill.questions}
+        passage={activeDrill.passage}
         mode={activeDrill.mode}
         title={activeDrill.title}
         timeLimitSec={activeDrill.timeLimitSec}
@@ -71,6 +79,18 @@ export function PracticeHub() {
   }
 
   const mistakeQuestions = ALL_QUESTIONS.filter((q) => mistakeIds.includes(q.id));
+
+  const startRandomRc = (mode: 'timed' | 'learn') => {
+    const pickedPassage = sampleRandom(RC_PASSAGES, 1)[0];
+    if (!pickedPassage) return;
+    startDrill({
+      passage: pickedPassage,
+      questions: getPassageQuestions(pickedPassage.id),
+      mode,
+      title: mode === 'timed' ? t(lang, 'rcTimedTitle') : t(lang, 'rcLearnTitle'),
+      timeLimitSec: mode === 'timed' ? 900 : undefined,
+    });
+  };
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -183,6 +203,42 @@ export function PracticeHub() {
           <span className="pill en-text">6 Q</span>
         </button>
 
+        <button
+          id="btn-rc-timed"
+          type="button"
+          className="action-card"
+          onClick={() => startRandomRc('timed')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+              <BookOpen size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'rcTimedTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'rcTimedDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">5 Q · 15:00</span>
+        </button>
+
+        <button
+          id="btn-rc-learn"
+          type="button"
+          className="action-card"
+          onClick={() => startRandomRc('learn')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+              <Sparkles size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'rcLearnTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'rcLearnDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">5 Q</span>
+        </button>
+
         {mistakeQuestions.length > 0 && (
           <button
             id="btn-mistakes-deck"
@@ -208,17 +264,6 @@ export function PracticeHub() {
             <span className="pill">{mistakeQuestions.length}</span>
           </button>
         )}
-      </section>
-
-      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <strong style={{ fontSize: '0.92rem' }}>{t(lang, 'upcomingSectionsTitle')}</strong>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', opacity: 0.72 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <BookOpen size={16} color="var(--amber)" />
-            <span>{t(lang, 'rcComingSoon')}</span>
-          </div>
-          <span className="pill en-text">Part 2D</span>
-        </div>
       </section>
     </div>
   );

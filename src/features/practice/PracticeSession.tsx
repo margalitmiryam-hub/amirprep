@@ -1,19 +1,21 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { CheckCircle2, Clock, Flag, RotateCcw, Volume2, XCircle } from 'lucide-react';
+import { BookOpen, CheckCircle2, ChevronDown, ChevronUp, Clock, Flag, RotateCcw, Volume2, XCircle } from 'lucide-react';
+import { getPassageById } from '../../data/questionBank';
 import { db, queueSync, todayKey } from '../../db/schema';
 import { computeStreak } from '../../engines/srs';
 import { t } from '../../i18n/translations';
 import { speakEnglish } from '../../services/tts';
 import { useAppStore } from '../../store/useAppStore';
-import type { Question } from '../../types';
+import type { Question, ReadingPassage } from '../../types';
 
 export type PracticeRunMode = 'learn' | 'timed' | 'roadmap';
 
 interface PracticeSessionProps {
   questions: Question[];
+  passage?: ReadingPassage;
   mode: PracticeRunMode;
   title: string;
-  timeLimitSec?: number; // e.g. 240 for Amirnet SC (4 min)
+  timeLimitSec?: number; // e.g. 240 for Amirnet SC (4 min), 360 RS (6 min), 900 RC (15 min)
   onComplete?: (scorePct: number) => void;
   onExit: () => void;
 }
@@ -27,6 +29,7 @@ function formatClock(sec: number): string {
 
 export function PracticeSession({
   questions,
+  passage,
   mode,
   title,
   timeLimitSec,
@@ -44,6 +47,7 @@ export function PracticeSession({
   const [xpEarned, setXpEarned] = useState(0);
   const [flagOpen, setFlagOpen] = useState(false);
   const [flagNote, setFlagNote] = useState('');
+  const [passageOpen, setPassageOpen] = useState(true);
   const questionStartRef = useRef<number>(Date.now());
   const finishedRef = useRef(false);
 
@@ -232,6 +236,8 @@ export function PracticeSession({
     }
   };
 
+  const activePassage = passage ?? getPassageById(current.passageId);
+
   return (
     <div className="flashcard-wrap">
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
@@ -258,10 +264,61 @@ export function PracticeSession({
         <div className="progress-fill" style={{ width: `${pct}%` }} />
       </div>
 
+      {activePassage && (
+        <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10, padding: '14px 16px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+            <button
+              type="button"
+              style={{ display: 'flex', alignItems: 'center', gap: 8, flex: 1, textAlign: 'start', fontWeight: 700 }}
+              onClick={() => setPassageOpen((o) => !o)}
+            >
+              <BookOpen size={17} color="var(--primary)" />
+              <span className="en-text" style={{ fontSize: '0.95rem' }}>{activePassage.title}</span>
+              {passageOpen ? <ChevronUp size={17} /> : <ChevronDown size={17} />}
+            </button>
+            <button
+              type="button"
+              className="chip-btn"
+              style={{ fontSize: '0.76rem' }}
+              onClick={() => speakEnglish(activePassage.paragraphs.join(' '), profile.ttsRate)}
+            >
+              <Volume2 size={14} />
+              {t(lang, 'listenPassage')}
+            </button>
+          </div>
+          {passageOpen && (
+            <div
+              className="en-text"
+              style={{
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 10,
+                maxHeight: 260,
+                overflowY: 'auto',
+                paddingInlineEnd: 4,
+                fontSize: '0.92rem',
+                lineHeight: 1.65,
+              }}
+            >
+              {activePassage.paragraphs.map((para, pIdx) => (
+                <p key={pIdx} style={{ margin: 0 }}>
+                  <strong style={{ color: 'var(--primary)', marginRight: 6 }}>({pIdx + 1})</strong>
+                  {para}
+                </p>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
+
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12, padding: '18px 16px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
           <span className="badge-level">
-            {current.type === 'RS' ? t(lang, 'rsLabel') : t(lang, 'scLabel')}
+            {current.type === 'RS'
+              ? t(lang, 'rsLabel')
+              : current.type === 'RC'
+                ? t(lang, 'rcLabel')
+                : t(lang, 'scLabel')}
           </span>
           <div style={{ display: 'flex', gap: 6 }}>
             <button

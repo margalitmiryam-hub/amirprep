@@ -55,6 +55,7 @@ export interface UnitProgress {
   midTestScore: number | null; // 0-100
   scPracticeScore?: number | null; // 0-100
   rsPracticeScore?: number | null; // 0-100
+  rcPracticeScore?: number | null; // 0-100
   unlockExamScore: number | null; // 0-100
   unlocked: boolean;
   goldCrown: boolean;
@@ -127,5 +128,14 @@ export interface PracticeMistake {
   type: QType;
   wrongCount: number;
   lastWrongAt: number;
+}
+
+export interface ReadingPassage {
+  id: string;
+  unitId: string;
+  title: string;
+  topic: string;
+  difficulty: number;
+  paragraphs: string[];
 }
 

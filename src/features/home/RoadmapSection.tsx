@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import {
+  BookOpen,
   Check,
   ChevronDown,
   ChevronUp,
@@ -70,6 +71,7 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
     if (m.kind === 'midtest') return <TrendingUp size={20} />;
     if (m.kind === 'sc_practice') return <ClipboardCheck size={20} />;
     if (m.kind === 'rs_practice') return <Repeat2 size={20} />;
+    if (m.kind === 'rc_practice') return <BookOpen size={20} />;
     if (m.kind === 'unlock_exam') return <Trophy size={20} />;
     if (isCurrent) return <Sparkles size={20} />;
     return (

@@ -58,7 +58,7 @@ interface AppState {
     unitId: string;
     milestoneId?: string;
     nextUnitId?: string;
-    kind: 'pretest' | 'midtest' | 'sc_practice' | 'rs_practice' | 'unlock_exam' | 'test_out';
+    kind: 'pretest' | 'midtest' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam' | 'test_out';
     scorePct: number;
     knownWordIds?: string[];
   }) => Promise<void>;
@@ -316,6 +316,8 @@ export const useAppStore = create<AppState>((set, get) => ({
       nextUnitProg.scPracticeScore = scorePct;
     } else if (kind === 'rs_practice') {
       nextUnitProg.rsPracticeScore = scorePct;
+    } else if (kind === 'rc_practice') {
+      nextUnitProg.rcPracticeScore = scorePct;
     } else if (kind === 'unlock_exam') {
       nextUnitProg.unlockExamScore = scorePct;
       nextUnitProg.goldCrown = scorePct >= 100;

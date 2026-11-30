@@ -1,7 +1,7 @@
 import { cardStatus } from './srs';
 import type { LessonRecord, SrsCard, UnitProgress, Word } from '../types';
 
-export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'rs_practice' | 'unlock_exam';
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
@@ -74,6 +74,7 @@ function wrapUnitWithTests(
   lessonMilestones: Omit<Milestone, 'index' | 'kind'>[],
   allWordIds: string[],
   includeRs = false,
+  includeRc = false,
 ): Milestone[] {
   const result: Milestone[] = [];
   let idx = 1;
@@ -137,7 +138,20 @@ function wrapUnitWithTests(
     });
   }
 
-  // 5. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
+  // 5. Amirnet Reading Comprehension Practice (Units 3-4)
+  if (includeRc) {
+    result.push({
+      id: `${unitId}_rc`,
+      unitId,
+      kind: 'rc_practice',
+      index: idx++,
+      titleHe: 'תרגול אמירנט — הבנת הנקרא',
+      titleEn: 'Amirnet Practice — Reading Comprehension',
+      wordIds: [],
+    });
+  }
+
+  // 6. Unit Unlock Exam (90% unlocks next unit, 100% = Gold Crown)
   result.push({
     id: `${unitId}_exam`,
     unitId,
@@ -249,6 +263,7 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
         }),
         allIds,
         true,
+        level >= 2,
       ),
     };
   };
@@ -373,6 +388,19 @@ export function getMilestoneProgress(
       seen: score !== null ? 6 : 0,
       mastered: 0,
       total: 6,
+      pct: score ?? 0,
+      completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
+      score,
+      goldCrown: score === 100,
+    };
+  }
+
+  if (milestone.kind === 'rc_practice') {
+    const score = up?.rcPracticeScore ?? null;
+    return {
+      seen: score !== null ? 5 : 0,
+      mastered: 0,
+      total: 5,
       pct: score ?? 0,
       completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,

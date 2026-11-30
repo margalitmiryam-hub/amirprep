@@ -67,15 +67,29 @@ if (fs.existsSync(QUESTIONS_DIR)) {
 
   for (const file of qFiles) {
     const fullPath = path.join(QUESTIONS_DIR, file);
-    let items;
+    let parsed;
     try {
-      items = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+      parsed = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
     } catch (err) {
       errors.push(`questions/${file}: invalid JSON (${err.message})`);
       continue;
     }
-    if (!Array.isArray(items)) {
-      errors.push(`questions/${file}: root must be an array`);
+
+    let items;
+    const passageIds = new Set();
+    if (Array.isArray(parsed)) {
+      items = parsed;
+    } else if (parsed && Array.isArray(parsed.passages) && Array.isArray(parsed.questions)) {
+      for (const p of parsed.passages) {
+        if (!p.id || !p.title || !Array.isArray(p.paragraphs) || p.paragraphs.length < 2) {
+          errors.push(`questions/${file}: invalid passage ${p?.id || 'unknown'}`);
+        } else {
+          passageIds.add(p.id);
+        }
+      }
+      items = parsed.questions;
+    } else {
+      errors.push(`questions/${file}: root must be an array or { passages, questions }`);
       continue;
     }
 
@@ -89,11 +103,14 @@ if (fs.existsSync(QUESTIONS_DIR)) {
       else seenQIds.add(q.id);
 
       if (!VALID_QTYPES.has(q.type)) errors.push(`${loc}: invalid type "${q.type}"`);
+      if (q.type === 'RC' && (!q.passageId || !passageIds.has(q.passageId))) {
+        errors.push(`${loc}: RC question missing valid passageId`);
+      }
       if (!q.unitId || typeof q.unitId !== 'string') errors.push(`${loc}: missing unitId`);
       if (!q.stem || typeof q.stem !== 'string') errors.push(`${loc}: missing stem`);
       else {
         if (q.type === 'SC' && !q.stem.includes('____')) errors.push(`${loc}: SC stem missing "____"`);
-        const sk = q.stem.trim().toLowerCase();
+        const sk = `${q.passageId || ''}|${q.stem.trim().toLowerCase()}`;
         if (seenStems.has(sk)) errors.push(`${loc}: duplicate stem`);
         else seenStems.add(sk);
       }

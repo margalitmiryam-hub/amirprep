@@ -1,0 +1,990 @@
+{
+  "passages": [
+    {
+      "id": "rc_p1",
+      "unitId": "unit_3_level2",
+      "title": "How Sleep Consolidates Memory",
+      "topic": "psychology",
+      "difficulty": 0.7,
+      "paragraphs": [
+        "For decades, scientists viewed sleep primarily as a passive period of physical rest during which the brain simply shut down to conserve energy. However, modern neuroimaging has overturned this assumption, revealing that the sleeping brain is remarkably active. Far from being idle, neural circuits replay recently acquired experiences, gradually transforming fragile short-term impressions into durable long-term memories through a biological process known as memory consolidation.",
+        "Research indicates that different stages of sleep serve distinct functions in this process. During slow-wave sleep, which dominates the first half of the night, the hippocampus repeatedly communicates with the neocortex, transferring newly encoded facts and events for permanent storage. In contrast, rapid eye movement (REM) sleep, which occurs more frequently toward morning, appears to integrate emotional memories and strengthen complex procedural skills, such as playing a musical instrument.",
+        "Controlled laboratory experiments underscore the practical consequences of sleep architecture. In one landmark study, participants who learned a sequence of finger movements and then slept for eight hours improved their speed and accuracy by nearly twenty percent without additional practice. Those who remained awake for an equivalent interval showed virtually no gain, suggesting that neural reorganization during sleep—rather than the mere passage of time—drives performance enhancement.",
+        "Despite these compelling findings, chronic sleep deprivation remains widespread in modern societies, particularly among students and shift workers. Cognitive psychologists warn that sacrificing sleep to cram for examinations is often counterproductive, as the brain is deprived of the very consolidation window needed to retain newly studied material."
+      ]
+    },
+    {
+      "id": "rc_p2",
+      "unitId": "unit_3_level2",
+      "title": "The Placebo Effect in Clinical Trials",
+      "topic": "psychology",
+      "difficulty": 0.7,
+      "paragraphs": [
+        "In medical research, a placebo is an inert substance—such as a sugar pill or saline injection—that contains no active pharmacological ingredients. Yet patients who receive a placebo frequently report genuine reductions in pain, anxiety, or fatigue. Once dismissed as mere imagination or statistical noise, the placebo effect is now recognized as a measurable psychobiological phenomenon shaped by a patient's expectations, prior conditioning, and the therapeutic context.",
+        "Brain-imaging studies have demonstrated that placebo treatments trigger real neurochemical changes. When individuals believe they have received a potent analgesic, their brains release endogenous opioids and dopamine in regions associated with pain modulation and reward. Remarkably, researchers can block placebo-induced pain relief by administering naloxone, a drug that inhibits opioid receptors, thereby confirming that the effect relies on tangible physiological pathways.",
+        "Because placebo responses can be substantial, pharmaceutical trials rely on randomized, double-blind designs to evaluate new medications. In such studies, neither the participants nor the clinicians know who receives the experimental drug and who receives the inert substitute. Only when a candidate treatment significantly outperforms the placebo can researchers attribute its benefits to its specific biochemical properties rather than to patients' beliefs.",
+        "At the same time, ethical questions complicate the clinical use of placebos outside research settings. While intentionally deceiving a patient violates medical transparency, recent trials suggest that even 'open-label' placebos—where patients are explicitly told they are taking an inactive pill—can still alleviate certain symptoms, prompting fresh debate about how expectations might be harnessed responsibly."
+      ]
+    },
+    {
+      "id": "rc_p3",
+      "unitId": "unit_3_level2",
+      "title": "Cognitive Dissonance and Attitude Change",
+      "topic": "psychology",
+      "difficulty": 0.75,
+      "paragraphs": [
+        "In 1957, social psychologist Leon Festinger proposed the theory of cognitive dissonance to explain how people react when their beliefs conflict with their actions. According to Festinger, holding two inconsistent cognitions—such as knowing that smoking harms one's health while continuing to smoke—generates an uncomfortable state of psychological tension. Because this discomfort is aversive, individuals are strongly motivated to restore internal consistency.",
+        "To test this idea, Festinger and James Carlsmith conducted a classic experiment in which participants performed a monotonous task for an hour and were then asked to tell the next participant that the activity was enjoyable. Half of the subjects were paid twenty dollars to lie, while the other half received only one dollar. Counterintuitively, those paid a single dollar later rated the task as significantly more interesting than those paid twenty dollars.",
+        "Festinger explained this puzzling outcome through the concept of insufficient justification. Participants who received twenty dollars had an obvious external reason for misleading another person, so they experienced minimal dissonance and kept their original negative opinion of the task. By contrast, those paid only one dollar lacked an adequate financial excuse; to reconcile their behavior with their self-image as honest people, they unconsciously convinced themselves that the task had genuinely been enjoyable.",
+        "Subsequent research has revealed that dissonance shapes everyday decisions far beyond laboratory settings. After making a difficult choice between two comparable options, such as two job offers, people routinely exaggerate the merits of the selected option and downplay its flaws, silently reshaping their attitudes to validate past commitments."
+      ]
+    },
+    {
+      "id": "rc_p4",
+      "unitId": "unit_3_level2",
+      "title": "The Bystander Effect in Urban Emergencies",
+      "topic": "psychology",
+      "difficulty": 0.7,
+      "paragraphs": [
+        "Common sense suggests that a person experiencing a crisis in a crowded public space is safer than someone alone, simply because more potential helpers are available. Yet social psychology research has repeatedly documented the opposite pattern: the greater the number of witnesses present during an emergency, the less likely any single individual is to intervene. This counterintuitive phenomenon is known as the bystander effect.",
+        "Psychologists John Darley and Bibb Latané identified two primary mechanisms driving this reluctance to act. First, diffusion of responsibility occurs when witnesses assume that someone else in the crowd will step forward, diminishing each person's sense of personal obligation. Second, pluralistic ignorance leads onlookers to monitor one another's calm outward behavior and mistakenly conclude that the situation is not a genuine emergency, even though everyone privately feels uncertain.",
+        "In a well-known 1968 study, Darley and Latané placed volunteers in a room to complete a questionnaire while harmless smoke was gradually piped through a wall vent. Seventy-five percent of participants sitting alone reported the smoke within minutes. When three volunteers occupied the room together, however, the reporting rate plunged to thirty-eight percent, as participants glanced nervously at one another and hesitated to appear overly alarmed.",
+        "Fortunately, understanding these social dynamics can help counteract them. Researchers emphasize that victims who single out a specific bystander—by making eye contact and giving a direct instruction, such as asking one person to call emergency services—effectively break the diffusion of responsibility and dramatically increase the likelihood of receiving prompt assistance."
+      ]
+    },
+    {
+      "id": "rc_p5",
+      "unitId": "unit_4_level3",
+      "title": "Bilingualism and Adult Neuroplasticity",
+      "topic": "psychology",
+      "difficulty": 1.5,
+      "paragraphs": [
+        "For much of the twentieth century, developmental neuroscientists assumed that the brain's capacity for structural reorganization diminished sharply after adolescence. Whereas children absorb additional languages effortlessly, adult learners were thought to rely on rigid, compensatory strategies rather than genuine neural remodeling. Over the past two decades, however, high-resolution neuroimaging has dismantled this static view, demonstrating that actively managing a second language continues to reshape gray-matter density and white-matter connectivity well into middle and late adulthood.",
+        "The mechanism underlying these adaptations stems from perpetual competition between linguistic systems. Even when a bilingual speaker converses exclusively in one language, lexical and phonological representations from the non-target language remain simultaneously active. To prevent cross-linguistic interference, the brain recruits domain-general executive-control networks centered in the prefrontal and anterior cingulate cortices. Repeatedly selecting the intended word while suppressing its counterpart acts as continuous cognitive training, strengthening pathways responsible for attentional switching and conflict monitoring.",
+        "Nevertheless, translating anatomical findings into behavioral generalizations has proven contentious. Early laboratory studies reported a robust \"bilingual advantage\" on nonverbal executive-function tasks, yet subsequent large-scale meta-analyses revealed that such effects are often modest, inconsistent, or confounded by socioeconomic status. Recent research suggests that neural efficiency depends less on the binary label of bilingualism than on interactional context—specifically, whether speakers frequently alternate between languages within the same conversation or compartmentalize them across distinct social settings.",
+        "Clinically, the most compelling evidence emerges from cohorts tracking cognitive aging. Although lifelong bilingualism does not prevent Alzheimer's-related pathology from accumulating, multiple studies indicate that bilingual patients manifest clinical symptoms of dementia four to five years later than comparable monolinguals. Rather than conferring immunity against neurodegeneration, managing two languages bolsters cognitive reserve, enabling the aging brain to sustain functional performance despite structural decline."
+      ]
+    },
+    {
+      "id": "rc_p6",
+      "unitId": "unit_4_level3",
+      "title": "Reckoning with the Replication Crisis in Psychology",
+      "topic": "psychology",
+      "difficulty": 1.7,
+      "paragraphs": [
+        "In 2015, a landmark initiative known as the Reproducibility Project attempted to replicate one hundred studies published in three prestigious psychology journals. To the discipline's dismay, fewer than forty percent of replications yielded statistically significant results consistent with the originals, and average effect sizes were roughly half those initially reported. Although isolated critiques had circulated for years, this systematic audit crystallized the replication crisis, forcing psychologists to scrutinize their field's evidentiary foundations.",
+        "Investigations into irreproducibility quickly shifted blame away from outright fraud toward pervasive, subtle incentives embedded in academic publishing. Because high-impact journals overwhelmingly favored novel, counterintuitive findings over confirmatory or null results, researchers faced intense pressure to produce statistically significant outcomes. This environment fostered questionable practices—selectively reporting favorable variables, testing multiple models until one crossed the significance threshold, or formulating hypotheses after inspecting data—inflating false-positive rates without violating explicit ethical prohibitions.",
+        "In response, a vigorous reform movement has begun to overhaul empirical standards. Preregistration requires investigators to publicly archive hypotheses, sample sizes, and analytical plans before collecting observations, curbing post-hoc data dredging. Similarly, Registered Reports evaluate manuscripts on theoretical rationale and methodological rigor prior to data collection, committing journals to publish results regardless of whether the primary hypothesis is supported. Open data repositories further enable independent researchers to verify computations and detect anomalies.",
+        "Still, the push for rigor has sparked nuanced debate. Some scholars caution that failed replications do not invariably expose flawed originals; subtle shifts in cultural context, participant demographics, or experimental framing can legitimately alter human behavior across time and place. Viewed through this lens, the crisis represents less an indictment of psychology's legitimacy than a painful yet necessary maturation toward greater transparency and epistemic humility."
+      ]
+    },
+    {
+      "id": "rc_p7",
+      "unitId": "unit_4_level3",
+      "title": "Choice Architecture and the Limits of Nudging",
+      "topic": "economics",
+      "difficulty": 1.6,
+      "paragraphs": [
+        "Classical economic theory long modeled decision-makers as rational agents capable of weighing costs and long-term utility consistently. Behavioral economics challenged this idealization by documenting cognitive heuristics—mental shortcuts that simplify judgments but produce predictable errors. Building on these insights, Richard Thaler and Cass Sunstein popularized \"choice architecture\": the deliberate design of environments in which people make decisions. A \"nudge\" alters that architecture to steer behavior toward welfare-enhancing outcomes without forbidding options or substantially changing economic incentives.",
+        "Among the most potent nudges is calibrating default rules. Because individuals exhibit strong status-quo bias and inertia, automatically enrolling employees in retirement savings plans—while preserving their right to opt out—dramatically raises participation compared to opt-in systems. Comparable effects appear in organ donation registries, green-energy subscriptions, and cafeteria layouts placing nutritious foods at eye level. Policymakers embraced these interventions enthusiastically because they promised measurable behavioral shifts at a fraction of the political and financial cost of traditional regulation or taxation.",
+        "Yet empirical scrutiny has tempered initial euphoria regarding nudges. Comprehensive meta-analyses indicate that while choice architecture reliably influences immediate, low-effort decisions, its average impact across policy domains is considerably smaller once publication bias is accounted for. Moreover, behavioral changes induced by environmental cues often attenuate over time or fail to generalize beyond the specific setting. Critics further warn that overreliance on individual nudges can divert legislative attention from structural reforms—such as carbon pricing or labor protections.",
+        "Ethical objections have also complicated the \"libertarian paternalism\" underpinning nudging. Although proponents maintain that choice architecture is unavoidable and ought to be benignly engineered, skeptics argue that covertly exploiting cognitive biases undermines personal autonomy—especially when commercial platforms co-opt these techniques as manipulative \"dark patterns.\" Consequently, many scholars now advocate combining transparent choice design with \"boosts\" that actively cultivate citizens' own decision-making competence."
+      ]
+    },
+    {
+      "id": "rc_p8",
+      "unitId": "unit_4_level3",
+      "title": "Urban Green Spaces and Attention Restoration",
+      "topic": "environment",
+      "difficulty": 1.5,
+      "paragraphs": [
+        "As global urbanization accelerates, most of the world's population navigates dense sensory landscapes filled with traffic noise, artificial signage, and perpetual digital alerts. Environmental psychologists argue that coping with such relentlessly demanding surroundings exacts a measurable toll on directed attention—the finite cognitive resource required to concentrate while filtering out distractions. When directed attention becomes depleted, individuals exhibit heightened irritability, impaired working memory, and an elevated propensity for error, a state known as directed attention fatigue.",
+        "To explain why natural environments alleviate this exhaustion, Rachel and Stephen Kaplan formulated Attention Restoration Theory (ART). According to ART, urban settings demand constant top-down vigilance, whereas natural landscapes engage \"soft fascination\"—an effortless, bottom-up mode of attention captured by rustling leaves, shifting clouds, or dappled sunlight. Because these stimuli hold interest without deliberate mental effort, executive-control mechanisms can rest and replenish. Physiological studies similarly show that brief exposure to greenery lowers cortisol levels and reduces sympathetic nervous system arousal.",
+        "Experimental evidence largely corroborates these predictions, though with notable caveats. Controlled trials show that participants who walk through wooded parks subsequently outperform those strolling along bustling commercial streets on tests of working memory and impulse control. Intriguingly, even micro-breaks—such as gazing at a flowering green roof for forty seconds—have produced statistically detectable improvements in sustained attention. However, isolating nature's specific contribution remains challenging, since outdoor excursions often entail exercise, social interaction, and detachment from workplace stressors.",
+        "For urban planners, these findings carry urgent implications for public health and spatial equity. Access to well-maintained parks and tree-lined corridors is disproportionately concentrated in affluent neighborhoods, leaving lower-income residents doubly burdened by environmental stressors and limited restorative infrastructure. Integrating pocket parks, bioswales, and accessible greenways into underserved districts should therefore be viewed not merely as an aesthetic amenity, but as an essential investment in collective cognitive resilience."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "rc_001",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p1",
+      "difficulty": 0.65,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "Neuroimaging has shown that REM sleep is more beneficial than slow-wave sleep.",
+        "Sleep is an active biological process essential for strengthening and organizing memories.",
+        "Students and shift workers suffer from more memory disorders than other populations.",
+        "Motor skills can only be improved through repeated physical practice while awake."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "הקטע כולו עוסק בכך ששינה אינה מצב פסיבי אלא תהליך ביולוגי פעיל החיוני לגיבוש וחיזוק זיכרונות (פסקה 1), תוך פירוט תפקידי שלבי השינה (פסקה 2), ראיות מניסויים (פסקה 3) והשלכות של חוסר שינה (פסקה 4).",
+        "en": "The passage as a whole explains that sleep is an active biological process crucial for consolidating and organizing memories (paragraph 1), supported by details on sleep stages (paragraph 2), experimental evidence (paragraph 3), and the effects of sleep deprivation (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_002",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p1",
+      "difficulty": 0.65,
+      "stem": "According to paragraph 2, what happens during slow-wave sleep?",
+      "options": [
+        "The hippocampus transfers newly encoded facts and events to the neocortex.",
+        "Emotional memories are integrated to reduce psychological stress.",
+        "Brain activity slows to a halt in order to conserve physical energy.",
+        "Complex procedural skills like playing an instrument are mastered."
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 2 נאמר במפורש שבמהלך שינה איטית (slow-wave sleep) ההיפוקמפוס מתקשר עם הניאוקורטקס ומעביר אליו עובדות ואירועים שקודדו לאחרונה לאחסון קבוע.",
+        "en": "Paragraph 2 explicitly states that during slow-wave sleep, the hippocampus repeatedly communicates with the neocortex to transfer newly encoded facts and events for permanent storage."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_003",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p1",
+      "difficulty": 0.75,
+      "stem": "What can be inferred from paragraph 3 about the participants who stayed awake?",
+      "options": [
+        "They forgot the finger-movement sequence completely within eight hours.",
+        "They practiced the sequence more frequently than the sleeping group.",
+        "They were deliberately distracted by researchers during the eight-hour interval.",
+        "Simply waiting eight hours without sleep did not significantly improve their skill."
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 3 מצוין שהמשתתפים שנותרו ערים למשך פרק זמן זהה לא הראו כמעט שיפור, מה שמוביל למסקנה שעצם חלוף הזמן ללא שינה אינו משפר משמעותית את הביצוע.",
+        "en": "Paragraph 3 notes that participants who remained awake for an equivalent interval showed virtually no gain, implying that the mere passage of time without sleep did not meaningfully improve their performance."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_004",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p1",
+      "difficulty": 0.7,
+      "stem": "In paragraph 1, the word 'durable' is closest in meaning to:",
+      "options": [
+        "familiar",
+        "accurate",
+        "long-lasting",
+        "complex"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 1 המילה 'durable' עומדת בניגוד ל-'fragile short-term impressions' (רשמים שבריריים קצרי טווח), ולכן משמעותה בהקשר זה היא 'עמיד' או 'ארוך טווח' (long-lasting).",
+        "en": "In paragraph 1, 'durable' is contrasted with 'fragile short-term impressions' and paired with 'long-term memories', meaning 'long-lasting'."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_005",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p1",
+      "difficulty": 0.7,
+      "stem": "Why does the author mention students cramming for examinations in paragraph 4?",
+      "options": [
+        "To argue that universities should abolish timed written examinations",
+        "To illustrate a common habit that undermines the memory benefits of sleep",
+        "To compare the sleep patterns of students with those of shift workers",
+        "To show that short-term memorization does not require neural consolidation"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 4 המחבר מביא את הדוגמה של סטודנטים שמוותרים על שינה כדי לשנן למבחנים כדי להמחיש הרגל נפוץ שמזיק בדיוק לתהליך גיבוש הזיכרון הדרוש להטמעת החומר.",
+        "en": "In paragraph 4, the author cites students sacrificing sleep to cram for exams to illustrate a widespread habit that counterproductively deprives the brain of memory consolidation."
+      },
+      "skill": [
+        "rc-purpose"
+      ]
+    },
+    {
+      "id": "rc_006",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p2",
+      "difficulty": 0.65,
+      "stem": "What is the primary focus of the passage?",
+      "options": [
+        "The history of sugar pills and saline injections in nineteenth-century medicine",
+        "Why pharmaceutical companies prefer open-label trials over double-blind studies",
+        "The biological reality, research role, and ethical considerations of the placebo effect",
+        "How naloxone is used in hospitals to treat chronic pain and anxiety"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "הקטע סוקר את תופעת הפלצבו מכל היבטיה: הגדרתה (פסקה 1), הבסיס הביולוגי שלה במוח (פסקה 2), תפקידה בניסויים קליניים (פסקה 3) והדילמות האתיות סביבה (פסקה 4).",
+        "en": "The passage examines the placebo effect across its biological mechanisms (paragraphs 1–2), its methodological role in clinical trials (paragraph 3), and the ethical questions surrounding its clinical use (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_007",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p2",
+      "difficulty": 0.7,
+      "stem": "According to paragraph 3, what is a defining feature of a double-blind clinical trial?",
+      "options": [
+        "Patients are informed in advance whether they are taking an inactive pill.",
+        "Clinicians select which patients should receive the experimental medication.",
+        "Only patients who have previously responded to placebos are allowed to participate.",
+        "Neither the patients nor the clinicians know who is receiving the active drug."
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 3 מוסבר כי בניסוי כפול-סמיות (double-blind), לא המשתתפים ולא הרופאים יודעים מי מקבל את התרופה הניסיונית ומי מקבל את הפלצבו.",
+        "en": "Paragraph 3 states that in double-blind designs, neither the participants nor the clinicians know who receives the experimental drug and who receives the inert substitute."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_008",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p2",
+      "difficulty": 0.75,
+      "stem": "What can be inferred from paragraph 4 about 'open-label' placebos?",
+      "options": [
+        "Deception may not always be necessary for a placebo to produce symptom relief.",
+        "They are more effective at reducing pain than traditional active analgesics.",
+        "Most doctors have already adopted them as a standard alternative to medication.",
+        "They only work when patients forget that the pill contains no active ingredients."
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 4 נאמר שגם כאשר אומרים למטופלים במפורש שהם מקבלים גלולה לא פעילה ('open-label' placebos), תסמינים מסוימים עדיין מוקלים — מכאן ניתן להסיק שהטעיה אינה תמיד הכרחית להשגת הקלה.",
+        "en": "Paragraph 4 notes that open-label placebos can still alleviate symptoms even when patients are explicitly told the pill is inactive, implying that deception is not always required for a placebo response."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_009",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p2",
+      "difficulty": 0.65,
+      "stem": "In paragraph 1, the word 'inert' is closest in meaning to:",
+      "options": [
+        "harmful",
+        "inactive",
+        "expensive",
+        "unfamiliar"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 1 מוגדר פלצבו כחומר 'inert' שאין בו מרכיבים פרמקולוגיים פעילים ('contains no active pharmacological ingredients'), ולכן משמעות המילה היא 'לא פעיל' (inactive).",
+        "en": "Paragraph 1 defines an 'inert' substance as one that 'contains no active pharmacological ingredients', making 'inactive' the closest synonym."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_010",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p2",
+      "difficulty": 0.75,
+      "stem": "Why does the author mention the drug naloxone in paragraph 2?",
+      "options": [
+        "To show that placebo treatments can interfere with standard hospital drugs",
+        "To explain why some patients experience anxiety during brain-imaging studies",
+        "To provide evidence that placebo pain relief involves real physiological pathways",
+        "To argue that endogenous opioids are weaker than synthetic painkillers"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 2 המחבר מזכיר שנלוקסון חוסם קולטני אופיואידים ומבטל את הקלת הכאב של הפלצבו, כדי להוכיח שתופעת הפלצבו נשענת על מסלולים פיזיולוגיים ממשיים ולא רק על דמיון.",
+        "en": "In paragraph 2, the author cites naloxone blocking placebo-induced pain relief to confirm that the placebo effect operates through tangible physiological pathways."
+      },
+      "skill": [
+        "rc-purpose"
+      ]
+    },
+    {
+      "id": "rc_011",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p3",
+      "difficulty": 0.7,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "People often alter their attitudes to resolve the discomfort caused by conflicting beliefs and actions.",
+        "Offering larger financial rewards is the most reliable way to change a person's honest opinions.",
+        "Leon Festinger's 1957 theory applies primarily to laboratory tasks rather than real-world choices.",
+        "Individuals who make difficult career decisions rarely feel satisfied with their final selection."
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "הקטע מציג את תיאוריית הדיסוננס הקוגניטיבי (פסקה 1), מדגים אותה בניסוי הקלאסי של פסטינגר וקרלסמית' (פסקאות 2–3), ומראה כיצד אנשים משנים את עמדותיהם גם בהחלטות יומיומיות כדי להפחית אי-נוחות פנימית (פסקה 4).",
+        "en": "The passage introduces cognitive dissonance theory (paragraph 1), illustrates it with Festinger and Carlsmith's experiment (paragraphs 2–3), and shows how people adjust their attitudes to resolve inner conflict in everyday decisions (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_012",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p3",
+      "difficulty": 0.7,
+      "stem": "According to paragraph 2, how did participants paid one dollar differ from those paid twenty dollars?",
+      "options": [
+        "They refused to tell the next participant that the activity was enjoyable.",
+        "They spent less time completing the monotonous task before being paid.",
+        "They later described the tedious activity as considerably more interesting.",
+        "They reported feeling angrier at the researchers for offering a small reward."
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 2 נאמר כי באופן מפתיע, המשתתפים שקיבלו דולר אחד בלבד דירגו לאחר מכן את המשימה כמעניינת הרבה יותר בהשוואה לאלו שקיבלו עשרים דולר.",
+        "en": "Paragraph 2 states that, counterintuitively, participants paid only one dollar later rated the monotonous task as significantly more interesting than those paid twenty dollars."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_013",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p3",
+      "difficulty": 0.8,
+      "stem": "Based on paragraph 3, what would Festinger likely predict if a person were forced under strict threat of punishment to endorse an unpopular policy?",
+      "options": [
+        "The person would immediately become a passionate supporter of the policy.",
+        "The person would experience little dissonance and likely retain their original view.",
+        "The person would forget their previous opinion of the policy altogether.",
+        "The person would feel more guilt than someone who endorsed it voluntarily."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "לפי פסקה 3, כאשר קיימת הצדקה חיצונית ברורה להתנהגות (כמו תשלום גבוה או איום בעונש), האדם חווה דיסוננס מינימלי ולכן אינו נדרש לשנות את עמדתו המקורית.",
+        "en": "According to paragraph 3, when an obvious external justification exists for an action (such as high pay or a strict threat), individuals experience minimal dissonance and keep their original attitude."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_014",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p3",
+      "difficulty": 0.7,
+      "stem": "In paragraph 2, the word 'monotonous' is closest in meaning to:",
+      "options": [
+        "exhausting",
+        "demanding",
+        "unusual",
+        "repetitive and boring"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 2 המשימה מתוארת כ-'monotonous' בניגוד לשקר שהמשתתפים התבקשו לומר שהיא 'enjoyable' (מהנה), ולכן המשמעות היא משעממת וחוזרת על עצמה (repetitive and boring).",
+        "en": "In paragraph 2, the 'monotonous' task is contrasted with telling someone it was 'enjoyable' or 'interesting', meaning 'repetitive and boring'."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_015",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p3",
+      "difficulty": 0.7,
+      "stem": "Why does the author mention choosing between two job offers in paragraph 4?",
+      "options": [
+        "To demonstrate that cognitive dissonance influences real-life decisions outside the lab",
+        "To suggest that employees who change jobs frequently suffer from low self-esteem",
+        "To argue that people should list the flaws of every job before signing a contract",
+        "To criticize Festinger's original experiment for focusing on financial incentives"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 4 המחבר מביא את הדוגמה של בחירה בין שתי הצעות עבודה כדי להראות שדיסוננס קוגניטיבי מעצב החלטות יומיומיות גם מחוץ למעבדה.",
+        "en": "In paragraph 4, the author uses the example of choosing between two comparable job offers to show that cognitive dissonance operates in everyday decisions far beyond laboratory settings."
+      },
+      "skill": [
+        "rc-purpose"
+      ]
+    },
+    {
+      "id": "rc_016",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p4",
+      "difficulty": 0.65,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "People living in large cities are generally less empathetic than those in rural towns.",
+        "Emergency services respond too slowly when multiple witnesses report the same crisis.",
+        "Controlled laboratory studies cannot accurately reproduce how crowds behave in real dangers.",
+        "The presence of multiple witnesses often discourages individuals from helping, though specific actions can overcome this."
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "הקטע מתאר את אפקט הצופה מהצד שבו ריבוי עדים מפחית את הסיכוי להגשת עזרה (פסקה 1), מסביר את מנגנוניו והניסוי שהוכיח אותו (פסקאות 2–3), ומציע דרך להתגבר עליו (פסקה 4).",
+        "en": "The passage explains how the presence of more witnesses reduces the likelihood of intervention (paragraph 1), details its psychological mechanisms and experimental evidence (paragraphs 2–3), and describes how to overcome it (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_017",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p4",
+      "difficulty": 0.65,
+      "stem": "According to paragraph 2, what causes 'pluralistic ignorance' during a potential emergency?",
+      "options": [
+        "Witnesses lack the medical training required to assist someone in distress.",
+        "Witnesses misinterpret one another's calm exterior as a sign that nothing is wrong.",
+        "Witnesses deliberately ignore a crisis to avoid being questioned by authorities.",
+        "Witnesses believe that another bystander has already called emergency services."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 2 מוגדרת 'בורות פלורליסטית' (pluralistic ignorance) כמצב שבו עדים בוחנים את התנהגותם הרגועה של אחרים ומסיקים בטעות שאין מדובר במצב חירום אמיתי.",
+        "en": "Paragraph 2 explains that pluralistic ignorance occurs when onlookers observe each other's calm outward behavior and mistakenly conclude that the situation is not a genuine emergency."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_018",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p4",
+      "difficulty": 0.75,
+      "stem": "Based on paragraph 4, what would be the most effective thing for an injured person in a busy subway station to say?",
+      "options": [
+        "'Somebody please help me right away!'",
+        "'Can anyone here tell me where the nearest hospital is?'",
+        "'You in the red jacket—please call an ambulance for me now!'",
+        "'Please step back so I can catch my breath.'"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 4 ממליצים החוקרים לקורבנות לפנות באופן ישיר וממוקד לאדם מסוים בקהל ולתת לו הנחיה ברורה (כגון הזמנת אמבולנס), כדי לשבור את פיזור האחריות.",
+        "en": "Paragraph 4 advises victims to single out one specific bystander and give a direct instruction—such as asking that person to call emergency services—to break the diffusion of responsibility."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_019",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p4",
+      "difficulty": 0.7,
+      "stem": "In paragraph 3, the word 'plunged' is closest in meaning to:",
+      "options": [
+        "dropped sharply",
+        "rose gradually",
+        "remained steady",
+        "varied unpredictably"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 3 שיעור הדיווח ירד בחדות מ-75 אחוז ל-38 אחוז ('plunged to thirty-eight percent'), ולכן משמעות המילה היא 'צנח' או 'ירד בחדות' (dropped sharply).",
+        "en": "In paragraph 3, the reporting rate fell steeply from seventy-five percent to thirty-eight percent ('plunged'), meaning 'dropped sharply'."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_020",
+      "type": "RC",
+      "unitId": "unit_3_level2",
+      "passageId": "rc_p4",
+      "difficulty": 0.7,
+      "stem": "What is the author's main purpose in describing the 1968 smoke-filled room experiment in paragraph 3?",
+      "options": [
+        "To warn readers about the dangers of poor ventilation in public buildings",
+        "To show that participants preferred working alone rather than in groups",
+        "To question whether questionnaires are reliable tools in psychology research",
+        "To provide empirical evidence demonstrating the bystander effect in action"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 3 המחבר מתאר את ניסוי העשן משנת 1968 כדי להציג ראיה אמפירית מוחשית לכך שאנשים מגיבים פחות למצבי חירום כשהם נמצאים בקבוצה לעומת כשהם לבד.",
+        "en": "In paragraph 3, the author describes the 1968 smoke experiment to provide concrete empirical evidence illustrating how the bystander effect reduces intervention in groups."
+      },
+      "skill": [
+        "rc-purpose"
+      ]
+    },
+    {
+      "id": "rc_021",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p5",
+      "difficulty": 1.5,
+      "stem": "What is the primary purpose of the passage?",
+      "options": [
+        "To argue that children acquire second languages more efficiently than adults",
+        "To examine how bilingualism reshapes the adult brain and evaluate the evidence for its cognitive benefits",
+        "To prove that bilingualism prevents the physical development of Alzheimer's disease",
+        "To critique neuroimaging technology for exaggerating differences between bilingual and monolingual speakers"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "המאמר סוקר כיצד דו-לשוניות משנה את המוח הבוגר (פסקאות 1–2), בוחן באופן ביקורתי את הראיות ליתרון הקוגניטיבי במעבדה (פסקה 3) ודן בהשלכות הקליניות על הזדקנות קוגניטיבית (פסקה 4). שאר האפשרויות צרות מדי או סותרות את הטקסט.",
+        "en": "The passage traces how bilingualism structurally reshapes the adult brain (paragraphs 1–2), critically evaluates the contested behavioral evidence for a bilingual advantage (paragraph 3), and discusses clinical implications for cognitive aging (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_022",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p5",
+      "difficulty": 1.5,
+      "stem": "According to paragraph 2, why does using a single language still exercise executive-control networks in bilinguals?",
+      "options": [
+        "Because bilinguals must consciously translate every word from their native language before speaking",
+        "Because adult learners rely exclusively on rigid compensatory strategies in the prefrontal cortex",
+        "Because representations from the unused language stay active and must be continuously suppressed",
+        "Because bilingual speakers have fewer lexical items available in each individual language"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 2 מוסבר שגם כשדובר דו-לשוני משוחח בשפה אחת בלבד, ייצוגים מילוניים ופונולוגיים של השפה השנייה נותרים פעילים במקביל, ולכן המוח מפעיל רשתות בקרה ניהולית כדי לבחור את המילה הרצויה ולדכא את המקבילה שלה.",
+        "en": "Paragraph 2 explains that even when speaking one language exclusively, lexical and phonological representations from the non-target language remain active simultaneously, requiring executive-control networks to suppress interference."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_023",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p5",
+      "difficulty": 1.6,
+      "stem": "In paragraph 3, the word \"compartmentalize\" is closest in meaning to:",
+      "options": [
+        "keep separate",
+        "combine freely",
+        "gradually forget",
+        "analyze systematically"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 3 המילה \"compartmentalize\" מוצגת בניגוד לשימוש חלופי בשתי השפות באותה שיחה (\"frequently alternate between languages within the same conversation\"), כלומר הפרדה בין השפות להקשרים חברתיים נפרדים.",
+        "en": "In paragraph 3, \"compartmentalize\" is contrasted with alternating between languages within the same conversation; it means keeping the two languages separate across distinct social settings."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_024",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p5",
+      "difficulty": 1.7,
+      "stem": "What can be inferred from paragraph 4 about a lifelong bilingual diagnosed with Alzheimer's disease?",
+      "options": [
+        "Their brain will show significantly less Alzheimer's-related physical pathology than a monolingual's brain",
+        "They will recover lost neural pathways faster once pharmacological treatment begins",
+        "They are statistically less likely to develop any neurological decline during their lifetime",
+        "They may have accumulated substantial brain pathology for years before noticeable clinical symptoms emerge"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 4 נאמר שדו-לשוניות אינה מונעת הצטברות פתולוגיה של אלצהיימר, אך מעכבת הופעת תסמינים קליניים ב-4 עד 5 שנים בממוצע בזכות רזרבה קוגניטיבית. מכאן ניתן להסיק שהפתולוגיה מצטברת במשך שנים לפני שהתסמינים באים לידי ביטוי.",
+        "en": "Paragraph 4 states that bilingualism does not prevent Alzheimer's-related pathology from accumulating, yet clinical symptoms appear four to five years later on average due to cognitive reserve—implying substantial pathology may be present before symptoms surface."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_025",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p5",
+      "difficulty": 1.6,
+      "stem": "How can the author's tone throughout the passage best be described?",
+      "options": [
+        "Dismissive of earlier clinical research",
+        "Measured and analytical",
+        "Enthusiastically promotional",
+        "Deeply skeptical of neuroscience"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "הכותב מציג את ממצאי ההדמיה והמחקרים הקליניים לצד סייגים מתודולוגיים ומחלוקות (\"Nevertheless\", \"proven contentious\", \"Rather than conferring immunity\"), מה שמאפיין טון שקול ואנליטי.",
+        "en": "The author weighs neuroimaging and clinical findings alongside methodological caveats and contested behavioral results (e.g., \"Nevertheless,\" \"proven contentious\"), reflecting a measured and analytical tone."
+      },
+      "skill": [
+        "rc-tone"
+      ]
+    },
+    {
+      "id": "rc_026",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p6",
+      "difficulty": 1.6,
+      "stem": "Which of the following best summarizes the main idea of the passage?",
+      "options": [
+        "Widespread replication failures in psychology stemmed largely from publishing incentives and have prompted structural methodological reforms",
+        "The Reproducibility Project proved that most psychological research is invalidated by deliberate scientific fraud",
+        "Preregistration and Registered Reports have completely eliminated publication bias in modern psychology",
+        "Cultural and demographic differences make it impossible to replicate psychological experiments reliably"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "המאמר מתאר את משבר השחזור בפסיכולוגיה (פסקה 1), מסביר את שורשיו בתמריצי הפרסום האקדמיים ולא בהונאה מכוונת (פסקה 2), מפרט את הרפורמות המתודולוגיות (פסקה 3) ומסכם בהערכה מאוזנת של המשבר (פסקה 4).",
+        "en": "The passage outlines the replication crisis (paragraph 1), traces its roots to academic publishing incentives rather than outright fraud (paragraph 2), details key methodological reforms (paragraph 3), and concludes with a balanced assessment (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_027",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p6",
+      "difficulty": 1.6,
+      "stem": "According to paragraph 3, how do Registered Reports differ from traditional journal publishing?",
+      "options": [
+        "They forbid authors from sharing raw datasets with outside investigators",
+        "They require replications to achieve effect sizes identical to the original studies",
+        "They prioritize counterintuitive findings over theoretically grounded hypotheses",
+        "They commit to publishing a study based on its design before the data are collected"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 3 מצוין כי ב-Registered Reports כתבי העת מעריכים את כתב היד לפי ההיגיון התיאורטי והקפדנות המתודולוגית לפני איסוף הנתונים, ומתחייבים לפרסם את התוצאות ללא קשר לשאלה אם ההשערה המרכזית אוששה.",
+        "en": "Paragraph 3 states that Registered Reports evaluate manuscripts on theoretical rationale and methodological rigor prior to data collection and commit journals to publish regardless of whether the primary hypothesis is supported."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_028",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p6",
+      "difficulty": 1.7,
+      "stem": "In paragraph 2, the word \"pervasive\" is closest in meaning to:",
+      "options": [
+        "unintended",
+        "fraudulent",
+        "widespread",
+        "transparent"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 2 המילה \"pervasive\" מתארת תמריצים המוטמעים באופן נרחב במערכת הפרסום האקדמית (\"pervasive, often subtle incentives embedded in academic publishing\"), ולכן משמעותה הקרובה ביותר היא \"widespread\" (נפוץ/רווח).",
+        "en": "In paragraph 2, \"pervasive\" describes incentives embedded throughout academic publishing, making \"widespread\" the closest synonym."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_029",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p6",
+      "difficulty": 1.8,
+      "stem": "What can be inferred from paragraph 2 about the questionable research practices that contributed to the replication crisis?",
+      "options": [
+        "They were universally recognized as illegal by academic ethics boards at the time",
+        "They could be carried out by researchers who did not view themselves as committing misconduct",
+        "They occurred primarily because psychologists lacked training in basic statistical software",
+        "They reduced false-positive rates by forcing researchers to test multiple models"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 2 נאמר כי פרקטיקות אלה העלו את שיעור התוצאות החיוביות הכוזבות \"בלי להפר איסורים אתיים מפורשים\" (\"without violating explicit ethical prohibitions\"), מה שמצביע על כך שחוקרים יכלו לבצע אותן מבלי לתפוס זאת כהונאה או עבירה אתית.",
+        "en": "Paragraph 2 notes that these practices inflated false-positive rates \"without violating explicit ethical prohibitions,\" implying that researchers could engage in them without considering themselves guilty of misconduct."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_030",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p6",
+      "difficulty": 1.7,
+      "stem": "In the final paragraph, what is the author's attitude toward the replication crisis?",
+      "options": [
+        "Constructively optimistic that it is strengthening the discipline's scientific standards",
+        "Pessimistic that psychology can ever achieve genuine scientific legitimacy",
+        "Indifferent to whether failed replications reflect methodological flaws or cultural shifts",
+        "Critical of reform advocates for imposing unnecessary bureaucracy on researchers"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה האחרונה הכותב מתאר את המשבר לא כהפללה של הלגיטימיות המדעית של הפסיכולוגיה, אלא כ\"התבגרות כואבת אך הכרחית לעבר שקיפות רבה יותר וענווה אפיסטמית\" — גישה אופטימית ובונה.",
+        "en": "In the final paragraph, the author frames the crisis not as an indictment of psychology's legitimacy, but as \"a painful yet necessary maturation toward greater transparency and epistemic humility,\" conveying constructive optimism."
+      },
+      "skill": [
+        "rc-tone"
+      ]
+    },
+    {
+      "id": "rc_031",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p7",
+      "difficulty": 1.6,
+      "stem": "What is the central focus of the passage?",
+      "options": [
+        "Why classical economic models remain superior to behavioral economics in predicting consumer habits",
+        "How governments can replace taxation entirely with opt-out default programs",
+        "The principles behind choice architecture and the empirical and ethical limitations of nudging",
+        "The legal mechanisms used to ban manipulative dark patterns on commercial websites"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "המאמר מציג את יסודות ארכיטקטורת הבחירה והדחיפות הקלות (פסקאות 1–2) ולאחר מכן בוחן את מגבלותיהן האמפיריות, המדיניות והאתיות (פסקאות 3–4).",
+        "en": "The passage introduces the foundations and applications of choice architecture and nudges (paragraphs 1–2) before examining their empirical, policy, and ethical limitations (paragraphs 3–4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_032",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p7",
+      "difficulty": 1.5,
+      "stem": "According to paragraph 2, why did policymakers eagerly adopt default-based nudges?",
+      "options": [
+        "They achieved noticeable behavioral changes at relatively low financial and political cost",
+        "They forced citizens to comply without offering an opt-out mechanism",
+        "They were proven to outperform carbon pricing and labor protections in every domain",
+        "They eliminated status-quo bias permanently across all decision contexts"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 2 נאמר שמקבלי החלטות אימצו התערבויות אלה בהתלהבות משום שהן הבטיחו שינויים התנהגותיים מדידים \"בחלק קטן מהעלות הפוליטית והכספית\" של רגולציה או מיסוי מסורתיים.",
+        "en": "Paragraph 2 explicitly states that policymakers embraced these interventions because they promised measurable behavioral shifts \"at a fraction of the political and financial cost of traditional regulation or taxation.\""
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_033",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p7",
+      "difficulty": 1.7,
+      "stem": "In paragraph 3, the word \"attenuate\" is closest in meaning to:",
+      "options": [
+        "intensify",
+        "stabilize",
+        "replicate",
+        "weaken"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקה 3 נאמר ששינויים התנהגותיים הנובעים מרמזים סביבתיים \"often attenuate over time\" — כלומר נחלשים או דועכים עם הזמן. לכן \"weaken\" היא התשובה הנכונה.",
+        "en": "In paragraph 3, \"attenuate over time\" refers to behavioral effects diminishing or fading as time passes, making \"weaken\" the closest meaning."
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_034",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p7",
+      "difficulty": 1.8,
+      "stem": "Based on paragraph 4, how do \"boosts\" differ from traditional \"nudges\"?",
+      "options": [
+        "Boosts rely on commercial platforms to enforce behavioral compliance automatically",
+        "Boosts aim to strengthen individuals' own decision-making skills rather than steering choices via cognitive biases",
+        "Boosts remove undesirable options completely instead of altering default settings",
+        "Boosts operate covertly so that citizens remain unaware of institutional influence"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 4 מוסבר שבעוד ספקנים מבקרים דחיפות קלות על ניצול סמוי של הטיות קוגניטיביות, חוקרים ממליצים לשלב עיצוב בחירה שקוף עם \"boosts\" המטפחים באופן פעיל את כשירות קבלת ההחלטות של האזרחים עצמם.",
+        "en": "Paragraph 4 contrasts nudges—which skeptics fault for covertly exploiting cognitive biases—with \"boosts\" that \"actively cultivate citizens' own decision-making competence.\""
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_035",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p7",
+      "difficulty": 1.6,
+      "stem": "Which best describes the author's perspective on nudging in the passage?",
+      "options": [
+        "Outraged by the unethical manipulation inherent in all choice architecture",
+        "Uncritically supportive of behavioral economics as a substitute for legislation",
+        "Balanced, acknowledging real-world successes while highlighting empirical and ethical constraints",
+        "Nostalgic for classical economic assumptions about human rationality"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "הכותב מכיר בהצלחות המדידות של ברירות מחדל (פסקה 2), אך מציג גם ממצאי מטה-אנליזה מצננים, חששות להזנחת רפורמות מבניות וביקורת אתית (פסקאות 3–4), ולכן עמדתו מאוזנת.",
+        "en": "The author acknowledges the real-world effectiveness of default rules (paragraph 2) while carefully presenting empirical limits, structural policy concerns, and ethical critiques (paragraphs 3–4), demonstrating a balanced perspective."
+      },
+      "skill": [
+        "rc-tone"
+      ]
+    },
+    {
+      "id": "rc_036",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p8",
+      "difficulty": 1.5,
+      "stem": "What is the main idea of the passage?",
+      "options": [
+        "Urban noise and digital alerts cause permanent neurological damage that only prolonged wilderness retreats can reverse",
+        "Physical exercise and social interaction explain all of the cognitive benefits previously attributed to nature",
+        "Affluent residents use public parks more frequently than lower-income residents due to cultural preferences",
+        "Natural environments help restore depleted cognitive attention, making equitable urban green space a vital public health priority"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "המאמר מסביר כיצד סביבות עירוניות מתישות קשב מכוון (פסקה 1), מציג את תיאוריית שיקום הקשב והממצאים הניסויים (פסקאות 2–3), ומסיק כי הנגשת שטחים ירוקים באופן שוויוני היא השקעה חיונית בבריאות הציבור ובחוסן הקוגניטיבי (פסקה 4).",
+        "en": "The passage explains urban directed-attention fatigue (paragraph 1), details Attention Restoration Theory and experimental findings (paragraphs 2–3), and concludes that equitable access to urban greenery is an essential public health investment (paragraph 4)."
+      },
+      "skill": [
+        "rc-main-idea"
+      ]
+    },
+    {
+      "id": "rc_037",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p8",
+      "difficulty": 1.5,
+      "stem": "According to paragraph 2, why do natural landscapes promote cognitive recovery under Attention Restoration Theory?",
+      "options": [
+        "They completely eliminate sensory input so the brain enters a sleep-like state",
+        "They elicit effortless attention that allows executive-control systems to replenish",
+        "They require heightened top-down vigilance that trains working memory",
+        "They increase sympathetic nervous system arousal to boost alertness"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בפסקה 2 מוסבר שנופים טבעיים מעוררים \"soft fascination\" — קשב לא-מאומץ שלוכד עניין בלי מאמץ מנטלי מכוון, וכך מאפשר למנגנוני הבקרה הניהולית לנוח ולהתחדש.",
+        "en": "Paragraph 2 states that natural landscapes engage \"soft fascination,\" an effortless mode of attention that holds interest without deliberate mental effort, allowing executive-control mechanisms to rest and replenish."
+      },
+      "skill": [
+        "rc-detail"
+      ]
+    },
+    {
+      "id": "rc_038",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p8",
+      "difficulty": 1.6,
+      "stem": "In paragraph 3, the word \"corroborates\" is closest in meaning to:",
+      "options": [
+        "supports",
+        "contradicts",
+        "simplifies",
+        "exaggerates"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "בפסקה 3 נאמר כי \"Experimental evidence largely corroborates these theoretical predictions\" ולאחר מכן מובאים ממצאים ניסויים התומכים בתחזיות התיאוריה. לכן \"corroborates\" משמעו תומך/מאשש (\"supports\").",
+        "en": "In paragraph 3, \"corroborates\" is followed by controlled trial results that confirm the theory's predictions, so it is closest in meaning to \"supports.\""
+      },
+      "skill": [
+        "rc-vocab-in-context"
+      ]
+    },
+    {
+      "id": "rc_039",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p8",
+      "difficulty": 1.7,
+      "stem": "Why does the author mention the 40-second \"flowering green roof\" study in paragraph 3?",
+      "options": [
+        "To show that full-scale city parks are unnecessary for cognitive restoration",
+        "To argue that indoor plants are more effective than outdoor wooded trails",
+        "To illustrate that even very brief visual contact with nature can yield measurable attentional benefits",
+        "To demonstrate that physical exercise is required for Attention Restoration Theory to hold"
+      ],
+      "answer": 2,
+      "explanation": {
+        "he": "בפסקה 3 הדוגמה של התבוננות בגג ירוק פורח במשך ארבעים שניות מובאת כדי להמחיש שגם הפסקות קצרצרות (\"micro-breaks\") של מגע חזותי עם טבע מניבות שיפורים מדידים בקשב מתמשך.",
+        "en": "Paragraph 3 cites the 40-second green-roof micro-break to show that even minimal visual exposure to nature can produce statistically detectable improvements in sustained attention."
+      },
+      "skill": [
+        "rc-inference"
+      ]
+    },
+    {
+      "id": "rc_040",
+      "type": "RC",
+      "unitId": "unit_4_level3",
+      "passageId": "rc_p8",
+      "difficulty": 1.6,
+      "stem": "How does the author's tone shift in the final paragraph compared to the earlier paragraphs?",
+      "options": [
+        "From enthusiastic praise to cynical resignation",
+        "From casual storytelling to formal statistical analysis",
+        "From skeptical doubt to neutral description",
+        "From objective explanation to principled advocacy"
+      ],
+      "answer": 3,
+      "explanation": {
+        "he": "בפסקאות 1–3 הכותב מסביר תיאוריה וממצאים ניסויים באופן ענייני ואובייקטיבי, ואילו בפסקה 4 הוא עובר לעמדה ערכית-יישומית מובהקת (\"carry urgent implications\", \"should therefore be viewed... as an essential investment\").",
+        "en": "Paragraphs 1–3 objectively explain the theory and experimental evidence, whereas paragraph 4 shifts to principled advocacy for equitable urban planning (\"carry urgent implications,\" \"should therefore be viewed... as an essential investment\")."
+      },
+      "skill": [
+        "rc-tone"
+      ]
+    }
+  ]
+}
