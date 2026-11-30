@@ -1,8 +1,22 @@
-import { describe, expect, it } from 'vitest';
-import { buildBugIssueUrl, buildFlagsIssueUrl } from '../githubIssues';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import {
+  buildBugIssueUrl,
+  buildFlagsIssueUrl,
+  deleteIssueDraft,
+  getGitHubToken,
+  getIssueDrafts,
+  saveGitHubToken,
+  saveIssueDraft,
+  submitIssueViaApi,
+} from '../githubIssues';
 
-describe('GitHub Issue URL builders', () => {
-  it('builds a pre-filled bug issue URL with environment details', () => {
+describe('GitHub Issue helpers & 1-tap API submission', () => {
+  afterEach(() => {
+    localStorage.clear();
+    vi.restoreAllMocks();
+  });
+
+  it('builds a pre-filled bug issue URL with environment details and screenshot section', () => {
     const url = buildBugIssueUrl({
       title: 'Audio silent on flashcard',
       details: 'Tapped speaker icon and heard nothing.',
@@ -27,5 +41,57 @@ describe('GitHub Issue URL builders', () => {
     expect(url).toContain('labels=content');
     expect(url).toContain('w_0012');
     expect(url).toContain('Typo+in+Hebrew');
+  });
+
+  it('stores and clears fine-grained PAT in localStorage', () => {
+    expect(getGitHubToken()).toBeNull();
+    saveGitHubToken('github_pat_test_123');
+    expect(getGitHubToken()).toBe('github_pat_test_123');
+    saveGitHubToken(null);
+    expect(getGitHubToken()).toBeNull();
+  });
+
+  it('persists and deletes offline issue drafts', () => {
+    saveIssueDraft({
+      id: 'd_1',
+      kind: 'bug',
+      title: 'Offline test',
+      details: 'Saved on bus',
+      createdAt: 100,
+    });
+    expect(getIssueDrafts()).toHaveLength(1);
+    deleteIssueDraft('d_1');
+    expect(getIssueDrafts()).toHaveLength(0);
+  });
+
+  it('uploads screenshot and creates issue via GitHub REST API', async () => {
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ content: { download_url: 'https://raw.githubusercontent.com/x/y/main/bug-reports/1.jpg' } }),
+      })
+      .mockResolvedValueOnce({
+        ok: true,
+        json: async () => ({ number: 42, html_url: 'https://github.com/margalitmiryam-hub/amirprep/issues/42' }),
+      });
+    vi.stubGlobal('fetch', fetchMock);
+
+    const res = await submitIssueViaApi(
+      {
+        kind: 'bug',
+        title: 'Button overlap',
+        details: 'Overlaps on small screen',
+        lang: 'he',
+        theme: 'dark',
+        imageBase64: 'ZmFrZQ==',
+      },
+      'github_pat_abc',
+    );
+
+    expect(res.number).toBe(42);
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(String(fetchMock.mock.calls[0][0])).toContain('/contents/bug-reports/');
+    expect(String(fetchMock.mock.calls[1][0])).toContain('/issues');
   });
 });

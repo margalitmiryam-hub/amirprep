@@ -1,0 +1,57 @@
+name: Twice-Daily Digest
+
+on:
+  schedule:
+    - cron: "0 6,18 * * *"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+  pull-requests: read
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post digest if PRs or issues are waiting
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          PRS=$(gh pr list --state open --json number,title,url,labels)
+          ISSUES=$(gh issue list --state open --json number,title,url,labels)
+          python3 - <<'PY' > /tmp/digest.md
+          import json, os, sys
+          owner = os.environ["OWNER"]
+          prs = json.loads(os.environ["PRS"])
+          issues = [
+              i for i in json.loads(os.environ["ISSUES"])
+              if any(l["name"] in ("bug", "enhancement", "content") for l in i.get("labels", []))
+          ]
+          if not prs and not issues:
+              sys.exit(0)
+          lines = [f"@{owner} — **AmirPrep Digest**", ""]
+          if prs:
+              lines.append("### Open Pull Requests (reply `/lgtm` to merge & deploy)")
+              for p in prs:
+                  lines.append(f"- #{p['number']}: [{p['title']}]({p['url']})")
+              lines.append("")
+          if issues:
+              lines.append("### Open Bugs & Feature Requests")
+              for i in issues:
+                  lines.append(f"- #{i['number']}: [{i['title']}]({i['url']})")
+          print("\n".join(lines))
+          PY
+
+          if [ ! -s /tmp/digest.md ]; then
+            echo "Nothing open — staying silent."
+            exit 0
+          fi
+
+          gh label create "digest" --color "0e8a16" --description "Twice-daily summary thread" 2>/dev/null || true
+          DIGEST_NUM=$(gh issue list --label "digest" --state open --json number --jq '.[0].number // empty')
+          if [ -z "$DIGEST_NUM" ]; then
+            gh issue create --title "AmirPrep — Twice-Daily Digest" --label "digest" --body-file /tmp/digest.md
+          else
+            gh issue comment "$DIGEST_NUM" --body-file /tmp/digest.md
+          fi

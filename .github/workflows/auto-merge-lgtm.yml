@@ -1,0 +1,60 @@
+name: Auto Rebase-Merge on /lgtm
+
+on:
+  issue_comment:
+    types: [created]
+  pull_request_review:
+    types: [submitted]
+  pull_request:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  merge:
+    if: >-
+      (github.event_name == 'issue_comment' &&
+        github.event.issue.pull_request &&
+        github.event.comment.user.login == github.repository_owner &&
+        (contains(github.event.comment.body, '/lgtm') || github.event.comment.body == 'lgtm')) ||
+      (github.event_name == 'pull_request_review' &&
+        github.event.review.state == 'approved' &&
+        github.event.review.user.login == github.repository_owner) ||
+      (github.event_name == 'pull_request' &&
+        github.event.label.name == 'lgtm' &&
+        github.actor == github.repository_owner)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "npm"
+
+      - name: Rebase, validate, and merge
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          PR_NUM="${{ github.event.issue.number || github.event.pull_request.number }}"
+          BRANCH=$(gh pr view "$PR_NUM" --json headRefName --jq '.headRefName')
+
+          git config user.name "AmirPrep AutoMerge"
+          git config user.email "automerge@users.noreply.github.com"
+          git fetch origin main "$BRANCH"
+          git checkout "$BRANCH"
+          git rebase origin/main
+
+          npm ci
+          npm run validate:content
+          npm run test
+          npm run build
+
+          git push --force-with-lease origin "$BRANCH"
+          gh pr merge "$PR_NUM" --rebase --delete-branch

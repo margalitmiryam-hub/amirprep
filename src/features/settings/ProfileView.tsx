@@ -1,8 +1,34 @@
 import { useRef, useState } from 'react';
-import { Bug, Cloud, CloudOff, Download, ExternalLink, ImagePlus, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
+import {
+  Bug,
+  Cloud,
+  CloudOff,
+  Download,
+  ExternalLink,
+  ImagePlus,
+  KeyRound,
+  LogIn,
+  LogOut,
+  RefreshCw,
+  Send,
+  Trash2,
+  Upload,
+} from 'lucide-react';
 import { t } from '../../i18n/translations';
 import { saveFirebaseConfig, type FirebaseWebConfig } from '../../services/firebase';
-import { buildBugIssueUrl, buildFlagsIssueUrl } from '../../services/githubIssues';
+import {
+  buildBugIssueUrl,
+  buildFlagsIssueUrl,
+  compressImageToJpegBase64,
+  deleteIssueDraft,
+  getGitHubToken,
+  getIssueDrafts,
+  saveGitHubToken,
+  saveIssueDraft,
+  submitIssueViaApi,
+  type IssueKind,
+  type OfflineIssueDraft,
+} from '../../services/githubIssues';
 import { useAppStore } from '../../store/useAppStore';
 import type { BackupPayload } from '../../types';
 
@@ -29,10 +55,25 @@ export function ProfileView() {
   const [fbModalOpen, setFbModalOpen] = useState(false);
   const [fbJson, setFbJson] = useState('');
   const [authErr, setAuthErr] = useState<string | null>(null);
+
+  // 1-tap GitHub reporting state
+  const [ghToken, setGhToken] = useState<string | null>(() => getGitHubToken());
+  const [ghModalOpen, setGhModalOpen] = useState(false);
+  const [ghTokenInput, setGhTokenInput] = useState('');
+  const [drafts, setDrafts] = useState<OfflineIssueDraft[]>(() => getIssueDrafts());
+
   const [bugModalOpen, setBugModalOpen] = useState(false);
+  const [bugKind, setBugKind] = useState<IssueKind>('bug');
   const [bugTitle, setBugTitle] = useState('');
   const [bugDetails, setBugDetails] = useState('');
   const [bugImage, setBugImage] = useState<{ file: File; previewUrl: string } | null>(null);
+  const [bugSubmitting, setBugSubmitting] = useState(false);
+  const [bugFeedback, setBugFeedback] = useState<string | null>(null);
+
+  const flashFeedback = (msg: string) => {
+    setBugFeedback(msg);
+    setTimeout(() => setBugFeedback(null), 5000);
+  };
 
   const handleExport = async () => {
     const payload = await exportBackup();
@@ -79,9 +120,140 @@ export function ProfileView() {
     }
   };
 
+  const handleSubmitBug = async () => {
+    setBugSubmitting(true);
+    try {
+      let imageBase64: string | undefined;
+      if (bugImage) {
+        imageBase64 = await compressImageToJpegBase64(bugImage.file);
+      }
+
+      if (ghToken) {
+        if (!navigator.onLine) {
+          const next = saveIssueDraft({
+            id: `draft_${Date.now()}`,
+            kind: bugKind,
+            title: bugTitle,
+            details: bugDetails,
+            imageBase64,
+            createdAt: Date.now(),
+          });
+          setDrafts(next);
+          flashFeedback(t(lang, 'savedOfflineDraft'));
+        } else {
+          const created = await submitIssueViaApi(
+            {
+              kind: bugKind,
+              title: bugTitle,
+              details: bugDetails,
+              lang,
+              theme: profile.theme,
+              screen: `${window.innerWidth}x${window.innerHeight}`,
+              userAgent: navigator.userAgent,
+              imageBase64,
+            },
+            ghToken,
+          );
+          flashFeedback(t(lang, 'issueSubmitted', { num: created.number }));
+        }
+      } else {
+        if (bugImage && typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+          try {
+            await navigator.clipboard.write([
+              new ClipboardItem({ [bugImage.file.type || 'image/png']: bugImage.file }),
+            ]);
+          } catch {
+            // Clipboard image write may be restricted; fallback still works
+          }
+        }
+        const url = buildBugIssueUrl({
+          kind: bugKind,
+          title: bugTitle,
+          details: bugDetails,
+          lang,
+          theme: profile.theme,
+          screen: `${window.innerWidth}x${window.innerHeight}`,
+          userAgent: navigator.userAgent,
+          hasScreenshot: Boolean(bugImage),
+        });
+        window.open(url, '_blank', 'noopener,noreferrer');
+      }
+
+      if (bugImage) URL.revokeObjectURL(bugImage.previewUrl);
+      setBugImage(null);
+      setBugTitle('');
+      setBugDetails('');
+      setBugModalOpen(false);
+    } catch (err) {
+      // Save as offline draft on network/API failure so nothing is lost
+      let imageBase64: string | undefined;
+      if (bugImage) {
+        try {
+          imageBase64 = await compressImageToJpegBase64(bugImage.file);
+        } catch {
+          imageBase64 = undefined;
+        }
+      }
+      const next = saveIssueDraft({
+        id: `draft_${Date.now()}`,
+        kind: bugKind,
+        title: bugTitle,
+        details: bugDetails,
+        imageBase64,
+        createdAt: Date.now(),
+      });
+      setDrafts(next);
+      flashFeedback(`${(err as Error).message} — ${t(lang, 'savedOfflineDraft')}`);
+      setBugModalOpen(false);
+    } finally {
+      setBugSubmitting(false);
+    }
+  };
+
+  const handleSendDraft = async (draft: OfflineIssueDraft) => {
+    if (!ghToken) {
+      setGhModalOpen(true);
+      return;
+    }
+    try {
+      const created = await submitIssueViaApi(
+        {
+          kind: draft.kind,
+          title: draft.title,
+          details: draft.details,
+          lang,
+          theme: profile.theme,
+          screen: `${window.innerWidth}x${window.innerHeight}`,
+          userAgent: navigator.userAgent,
+          imageBase64: draft.imageBase64,
+        },
+        ghToken,
+      );
+      setDrafts(deleteIssueDraft(draft.id));
+      flashFeedback(t(lang, 'issueSubmitted', { num: created.number }));
+    } catch (err) {
+      flashFeedback((err as Error).message);
+    }
+  };
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
       <h1 className="hero-title" style={{ margin: 0 }}>{t(lang, 'settingsTitle')}</h1>
+
+      {bugFeedback && (
+        <div
+          className="card"
+          style={{
+            background: 'var(--green-soft)',
+            borderColor: 'var(--green)',
+            color: 'var(--green)',
+            fontWeight: 600,
+            fontSize: '0.88rem',
+          }}
+        >
+          {bugFeedback}
+        </div>
+      )}
 
       <section className="card">
         <div className="setting-row">
@@ -159,6 +331,74 @@ export function ProfileView() {
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <strong>{t(lang, 'connectGhTitle')}</strong>
+          <KeyRound size={18} color={ghToken ? 'var(--green)' : 'var(--text-muted)'} />
+        </div>
+        <div className="muted" style={{ fontSize: '0.84rem' }}>
+          {ghToken ? t(lang, 'ghConnected') : t(lang, 'ghNotConnected')}
+        </div>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <button
+            id="btn-report-bug"
+            type="button"
+            className="btn btn-primary"
+            onClick={() => setBugModalOpen(true)}
+          >
+            <Bug size={16} />
+            {t(lang, 'reportBugBtn')}
+          </button>
+          {ghToken ? (
+            <button
+              type="button"
+              className="btn btn-secondary"
+              onClick={() => {
+                saveGitHubToken(null);
+                setGhToken(null);
+              }}
+            >
+              {t(lang, 'disconnect')}
+            </button>
+          ) : (
+            <button type="button" className="btn btn-secondary" onClick={() => setGhModalOpen(true)}>
+              <KeyRound size={15} />
+              {t(lang, 'connectGhBtn')}
+            </button>
+          )}
+        </div>
+      </section>
+
+      {drafts.length > 0 && (
+        <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <strong>
+            {t(lang, 'offlineDraftsTitle')} ({drafts.length})
+          </strong>
+          {drafts.map((d) => (
+            <div
+              key={d.id}
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: 8,
+                borderBottom: '1px solid var(--border)',
+                paddingBottom: 6,
+              }}
+            >
+              <div style={{ minWidth: 0 }}>
+                <div style={{ fontWeight: 600, fontSize: '0.88rem' }}>{d.title || d.kind}</div>
+                <div className="muted" style={{ fontSize: '0.78rem' }}>{d.details.slice(0, 60)}</div>
+              </div>
+              <button type="button" className="chip-btn" onClick={() => void handleSendDraft(d)}>
+                <Send size={13} />
+                {t(lang, 'sendDraft')}
+              </button>
+            </div>
+          ))}
+        </section>
+      )}
+
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <strong>{t(lang, 'cloudSyncTitle')}</strong>
           {user ? <Cloud size={18} color="var(--green)" /> : <CloudOff size={18} color="var(--text-muted)" />}
         </div>
@@ -200,7 +440,7 @@ export function ProfileView() {
               </button>
             )
           ) : (
-            <button type="button" className="btn btn-primary" onClick={() => setFbModalOpen(true)}>
+            <button type="button" className="btn btn-secondary" onClick={() => setFbModalOpen(true)}>
               <Cloud size={16} />
               {t(lang, 'configureFirebase')}
             </button>
@@ -266,16 +506,6 @@ export function ProfileView() {
       </section>
 
       <button
-        id="btn-report-bug"
-        type="button"
-        className="btn btn-secondary"
-        onClick={() => setBugModalOpen(true)}
-      >
-        <Bug size={16} />
-        {t(lang, 'reportBugBtn')}
-      </button>
-
-      <button
         type="button"
         className="btn btn-danger"
         onClick={() => {
@@ -289,9 +519,25 @@ export function ProfileView() {
       </button>
 
       {bugModalOpen && (
-        <div className="modal-backdrop" onClick={() => setBugModalOpen(false)}>
+        <div className="modal-backdrop" onClick={() => !bugSubmitting && setBugModalOpen(false)}>
           <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
             <h3 style={{ margin: 0 }}>{t(lang, 'reportBugTitle')}</h3>
+            <div style={{ display: 'flex', gap: 6 }}>
+              <button
+                type="button"
+                className={`filter-chip ${bugKind === 'bug' ? 'active' : ''}`}
+                onClick={() => setBugKind('bug')}
+              >
+                🐛 {t(lang, 'kindBug')}
+              </button>
+              <button
+                type="button"
+                className={`filter-chip ${bugKind === 'enhancement' ? 'active' : ''}`}
+                onClick={() => setBugKind('enhancement')}
+              >
+                ✨ {t(lang, 'kindFeature')}
+              </button>
+            </div>
             <input
               className="field-input"
               placeholder={t(lang, 'reportBugSummaryPlaceholder')}
@@ -318,30 +564,28 @@ export function ProfileView() {
               }}
             />
             {bugImage ? (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                  <img
-                    src={bugImage.previewUrl}
-                    alt="Screenshot preview"
-                    style={{ width: 56, height: 56, objectFit: 'cover', borderRadius: 8, border: '1px solid var(--border)' }}
-                  />
-                  <div style={{ flex: 1, minWidth: 0 }}>
-                    <div className="en-text" style={{ fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                      {bugImage.file.name}
-                    </div>
-                    <div className="muted" style={{ fontSize: '0.76rem' }}>{t(lang, 'screenshotHint')}</div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                <img
+                  src={bugImage.previewUrl}
+                  alt="Screenshot preview"
+                  style={{ width: 56, height: 56, objectFit: 'cover', borderRadius: 8, border: '1px solid var(--border)' }}
+                />
+                <div style={{ flex: 1, minWidth: 0 }}>
+                  <div className="en-text" style={{ fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                    {bugImage.file.name}
                   </div>
-                  <button
-                    type="button"
-                    className="chip-btn"
-                    onClick={() => {
-                      URL.revokeObjectURL(bugImage.previewUrl);
-                      setBugImage(null);
-                    }}
-                  >
-                    {t(lang, 'removeScreenshot')}
-                  </button>
+                  {!ghToken && <div className="muted" style={{ fontSize: '0.76rem' }}>{t(lang, 'screenshotHint')}</div>}
                 </div>
+                <button
+                  type="button"
+                  className="chip-btn"
+                  onClick={() => {
+                    URL.revokeObjectURL(bugImage.previewUrl);
+                    setBugImage(null);
+                  }}
+                >
+                  {t(lang, 'removeScreenshot')}
+                </button>
               </div>
             ) : (
               <button
@@ -355,41 +599,62 @@ export function ProfileView() {
               </button>
             )}
             <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
-              <button type="button" className="btn btn-secondary" onClick={() => setBugModalOpen(false)}>
+              <button
+                type="button"
+                className="btn btn-secondary"
+                disabled={bugSubmitting}
+                onClick={() => setBugModalOpen(false)}
+              >
                 {t(lang, 'cancel')}
               </button>
               <button
                 type="button"
                 className="btn btn-primary"
-                onClick={async () => {
-                  if (bugImage && typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
-                    try {
-                      await navigator.clipboard.write([
-                        new ClipboardItem({ [bugImage.file.type || 'image/png']: bugImage.file }),
-                      ]);
-                    } catch {
-                      // Browser may restrict clipboard image write; user can still attach in GitHub
-                    }
-                  }
-                  const url = buildBugIssueUrl({
-                    title: bugTitle,
-                    details: bugDetails,
-                    lang,
-                    theme: profile.theme,
-                    screen: `${window.innerWidth}x${window.innerHeight}`,
-                    userAgent: navigator.userAgent,
-                    hasScreenshot: Boolean(bugImage),
-                  });
-                  window.open(url, '_blank', 'noopener,noreferrer');
-                  if (bugImage) URL.revokeObjectURL(bugImage.previewUrl);
-                  setBugImage(null);
-                  setBugTitle('');
-                  setBugDetails('');
-                  setBugModalOpen(false);
+                disabled={bugSubmitting}
+                onClick={() => void handleSubmitBug()}
+              >
+                {ghToken ? <Send size={15} /> : <ExternalLink size={15} />}
+                {bugSubmitting
+                  ? t(lang, 'submitting')
+                  : ghToken
+                    ? t(lang, 'submitSilently')
+                    : t(lang, 'openGithubIssue')}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {ghModalOpen && (
+        <div className="modal-backdrop" onClick={() => setGhModalOpen(false)}>
+          <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
+            <h3 style={{ margin: 0 }}>{t(lang, 'connectGhTitle')}</h3>
+            <p className="muted" style={{ margin: 0, fontSize: '0.84rem' }}>
+              {t(lang, 'ghTokenPlaceholder')}
+            </p>
+            <input
+              type="password"
+              className="field-input en-text"
+              placeholder="github_pat_..."
+              value={ghTokenInput}
+              onChange={(e) => setGhTokenInput(e.target.value)}
+            />
+            <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
+              <button type="button" className="btn btn-secondary" onClick={() => setGhModalOpen(false)}>
+                {t(lang, 'cancel')}
+              </button>
+              <button
+                type="button"
+                className="btn btn-primary"
+                disabled={!ghTokenInput.trim()}
+                onClick={() => {
+                  saveGitHubToken(ghTokenInput);
+                  setGhToken(ghTokenInput.trim());
+                  setGhTokenInput('');
+                  setGhModalOpen(false);
                 }}
               >
-                <ExternalLink size={15} />
-                {t(lang, 'openGithubIssue')}
+                {t(lang, 'save')}
               </button>
             </div>
           </div>

@@ -1,0 +1,97 @@
+name: Auto-Fix Bug or Feature (Gemini)
+
+on:
+  issues:
+    types: [opened, labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue number to analyze and fix"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  autofix:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      contains(github.event.issue.labels.*.name, 'bug') ||
+      contains(github.event.issue.labels.*.name, 'enhancement')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Load issue metadata
+        id: issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_NUM: ${{ inputs.issue_number }}
+        run: |
+          NUM="${INPUT_NUM:-${{ github.event.issue.number }}}"
+          echo "number=$NUM" >> "$GITHUB_OUTPUT"
+          gh issue view "$NUM" --json title,body > /tmp/issue.json
+          python3 - <<'PY' >> "$GITHUB_ENV"
+          import json
+          d = json.load(open('/tmp/issue.json'))
+          print("ISSUE_TITLE<<EOF_T\n" + d.get("title", "") + "\nEOF_T")
+          print("ISSUE_BODY<<EOF_B\n" + d.get("body", "") + "\nEOF_B")
+          PY
+
+      - name: Run Gemini Auto-Fix
+        id: fix
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ steps.issue.outputs.number }}
+        run: |
+          python3 .github/scripts/auto_fix_bug.py
+
+      - name: Create PR (needs-review)
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ steps.issue.outputs.number }}
+        run: |
+          BRANCH="autofix/issue-${ISSUE_NUMBER}-$(date +%s)"
+          SUMMARY=$(python3 -c "import json; print(json.load(open('.autofix_meta.json'))['summary'])")
+          EXPLANATION=$(python3 -c "import json; print(json.load(open('.autofix_meta.json'))['explanation'])")
+          rm -f .autofix_meta.json
+
+          git config user.name "AmirPrep AutoFix"
+          git config user.email "autofix@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add -A
+          git commit -m "$SUMMARY (#${ISSUE_NUMBER})"
+          git push -u origin "$BRANCH"
+
+          gh label create "needs-review" --color "fbca04" --description "AI PR ready for review" 2>/dev/null || true
+          gh pr create \
+            --title "$SUMMARY" \
+            --body "Fixes #${ISSUE_NUMBER}
+
+          ### Summary
+          ${EXPLANATION}
+
+          ### Verification
+          - \`npm run validate:content\` ✅
+          - \`npm run test\` ✅
+          - \`npm run build\` ✅
+
+          Reply \`/lgtm\` (or Approve) to rebase-merge and auto-deploy." \
+            --label "needs-review"
