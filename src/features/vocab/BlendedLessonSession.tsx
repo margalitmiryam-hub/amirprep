@@ -85,6 +85,7 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
   const initialSteps = useMemo(() => buildBlendedSteps(lessonWords, allWords), [lessonWords, allWords]);
   const [steps, setSteps] = useState<BlendedStep[]>(initialSteps);
   const [stepIdx, setStepIdx] = useState(0);
+  const [testOutActive, setTestOutActive] = useState(false);
   const [revealed, setRevealed] = useState(false);
   const [picked, setPicked] = useState<number | null>(null);
   const [quizCorrect, setQuizCorrect] = useState(0);
@@ -92,6 +93,27 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
   const [xpTotal, setXpTotal] = useState(0);
   const [flagOpen, setFlagOpen] = useState(false);
   const [flagNote, setFlagNote] = useState('');
+
+  const startStepTestOut = () => {
+    const quizOnly: BlendedStep[] = lessonWords.map((w, idx) => {
+      const { options, correctIndex } = buildOptions(w, allWords, idx + 7);
+      return {
+        phase: 'quiz',
+        word: w,
+        options,
+        correctIndex,
+        round: 1,
+        totalRounds: 1,
+      };
+    });
+    setTestOutActive(true);
+    setSteps(quizOnly);
+    setStepIdx(0);
+    setRevealed(false);
+    setPicked(null);
+    setQuizCorrect(0);
+    setQuizTotal(0);
+  };
 
   const current = steps[stepIdx];
   const isFinished = !current;
@@ -145,13 +167,13 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     if (picked !== null) return;
     setPicked(optIdx);
     const isRight = optIdx === current.correctIndex;
-    const { xpEarned } = await recordReview(current.word.id, isRight ? 2 : 0);
+    const { xpEarned } = await recordReview(current.word.id, isRight ? (testOutActive ? 3 : 2) : 0);
     setXpTotal((x) => x + xpEarned);
     setQuizTotal((n) => n + 1);
     if (isRight) {
       setQuizCorrect((c) => c + 1);
-    } else {
-      // Re-queue missed word for a quick retry at the end of the lesson
+    } else if (!testOutActive) {
+      // Re-queue missed word for a quick retry at the end of regular lessons
       const retryOpts = buildOptions(current.word, allWords, stepIdx + 33);
       setSteps((prev) => [
         ...prev,
@@ -183,6 +205,19 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
           </span>
         </span>
       </div>
+
+      {!testOutActive && stepIdx === 0 && lessonWords.length > 0 && (
+        <button
+          id="btn-skip-step-test"
+          type="button"
+          className="chip-btn"
+          style={{ alignSelf: 'flex-start', color: 'var(--primary)', borderColor: 'var(--primary)' }}
+          onClick={startStepTestOut}
+        >
+          <Sparkles size={14} />
+          {t(lang, 'skipStepTestBtn')}
+        </button>
+      )}
 
       {skippedCount > 0 && stepIdx === 0 && (
         <div style={{ fontSize: '0.78rem', color: 'var(--green)', fontWeight: 600 }}>
