@@ -54,6 +54,7 @@ export interface UnitProgress {
   preTestScore: number | null; // 0-100
   midTestScore: number | null; // 0-100
   scPracticeScore?: number | null; // 0-100
+  rsPracticeScore?: number | null; // 0-100
   unlockExamScore: number | null; // 0-100
   unlocked: boolean;
   goldCrown: boolean;

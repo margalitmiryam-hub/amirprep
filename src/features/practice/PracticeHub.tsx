@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, Clock, RefreshCw, Sparkles, Timer } from 'lucide-react';
-import { SC_QUESTIONS } from '../../data/questionBank';
+import { BookOpen, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
+import { ALL_QUESTIONS, RS_QUESTIONS, SC_QUESTIONS } from '../../data/questionBank';
 import { db } from '../../db/schema';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
@@ -70,7 +70,7 @@ export function PracticeHub() {
     );
   }
 
-  const mistakeQuestions = SC_QUESTIONS.filter((q) => mistakeIds.includes(q.id));
+  const mistakeQuestions = ALL_QUESTIONS.filter((q) => mistakeIds.includes(q.id));
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -79,7 +79,7 @@ export function PracticeHub() {
           <h1 className="hero-title">{t(lang, 'practiceHubTitle')}</h1>
           <p className="muted" style={{ margin: '0 0 8px' }}>{t(lang, 'practiceHubSubtitle')}</p>
           <span className="badge-level">
-            {SC_QUESTIONS.length} {t(lang, 'questionsAvailable')} · {solvedCount} {t(lang, 'attemptsDone')}
+            {ALL_QUESTIONS.length} {t(lang, 'questionsAvailable')} · {solvedCount} {t(lang, 'attemptsDone')}
           </span>
         </div>
       </section>
@@ -134,6 +134,55 @@ export function PracticeHub() {
           <span className="pill en-text">10 Q</span>
         </button>
 
+        <button
+          id="btn-rs-timed"
+          type="button"
+          className="action-card"
+          onClick={() =>
+            startDrill({
+              questions: sampleRandom(RS_QUESTIONS, 3),
+              mode: 'timed',
+              title: t(lang, 'rsTimedTitle'),
+              timeLimitSec: 360,
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--blue-soft)', color: 'var(--blue)' }}>
+              <Repeat2 size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'rsTimedTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'rsTimedDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">3 Q · 6:00</span>
+        </button>
+
+        <button
+          id="btn-rs-learn"
+          type="button"
+          className="action-card"
+          onClick={() =>
+            startDrill({
+              questions: sampleRandom(RS_QUESTIONS, 6),
+              mode: 'learn',
+              title: t(lang, 'rsLearnTitle'),
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--blue-soft)', color: 'var(--blue)' }}>
+              <Sparkles size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'rsLearnTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'rsLearnDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">6 Q</span>
+        </button>
+
         {mistakeQuestions.length > 0 && (
           <button
             id="btn-mistakes-deck"
@@ -163,13 +212,6 @@ export function PracticeHub() {
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
         <strong style={{ fontSize: '0.92rem' }}>{t(lang, 'upcomingSectionsTitle')}</strong>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', opacity: 0.72 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <Clock size={16} color="var(--blue)" />
-            <span>{t(lang, 'rsComingSoon')}</span>
-          </div>
-          <span className="pill en-text">Part 2C</span>
-        </div>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', opacity: 0.72 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <BookOpen size={16} color="var(--amber)" />

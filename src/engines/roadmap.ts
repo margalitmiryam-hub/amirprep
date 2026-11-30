@@ -1,7 +1,7 @@
 import { cardStatus } from './srs';
 import type { SrsCard, UnitProgress, Word } from '../types';
 
-export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'unlock_exam';
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'rs_practice' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
@@ -59,6 +59,7 @@ function wrapUnitWithTests(
   unitId: string,
   lessonMilestones: Omit<Milestone, 'index' | 'kind'>[],
   allWordIds: string[],
+  includeRs = false,
 ): Milestone[] {
   const result: Milestone[] = [];
   let idx = 1;
@@ -109,7 +110,20 @@ function wrapUnitWithTests(
     wordIds: [],
   });
 
-  // 4. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
+  // 4. Amirnet Restatements Practice (Units 2-4)
+  if (includeRs) {
+    result.push({
+      id: `${unitId}_rs`,
+      unitId,
+      kind: 'rs_practice',
+      index: idx++,
+      titleHe: 'תרגול אמירנט — ניסוח מחדש',
+      titleEn: 'Amirnet Practice — Restatements',
+      wordIds: [],
+    });
+  }
+
+  // 5. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
   result.push({
     id: `${unitId}_exam`,
     unitId,
@@ -220,6 +234,7 @@ export function buildRoadmap(words: Word[]): RoadmapUnit[] {
           };
         }),
         allIds,
+        true,
       ),
     };
   };
@@ -326,6 +341,18 @@ export function getMilestoneProgress(
       seen: score !== null ? 8 : 0,
       mastered: 0,
       total: 8,
+      pct: score ?? 0,
+      completed: score !== null,
+      score,
+    };
+  }
+
+  if (milestone.kind === 'rs_practice') {
+    const score = up?.rsPracticeScore ?? null;
+    return {
+      seen: score !== null ? 6 : 0,
+      mastered: 0,
+      total: 6,
       pct: score ?? 0,
       completed: score !== null,
       score,

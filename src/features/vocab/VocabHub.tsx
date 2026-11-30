@@ -1,5 +1,5 @@
 import { BookOpen, ListChecks } from 'lucide-react';
-import { getUnitScQuestions } from '../../data/questionBank';
+import { getUnitRsQuestions, getUnitScQuestions } from '../../data/questionBank';
 import type { Milestone } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
@@ -94,6 +94,24 @@ export function VocabHub({
             title={title}
             onComplete={(scorePct) => {
               void recordUnitTestResult({ unitId: m.unitId, kind: 'sc_practice', scorePct });
+            }}
+            onExit={() => {
+              onClearTask();
+              onBackHome();
+            }}
+          />
+        );
+      }
+
+      if (m.kind === 'rs_practice') {
+        return (
+          <PracticeSession
+            key={`rs-${m.id}`}
+            questions={getUnitRsQuestions(m.unitId).slice(0, 6)}
+            mode="roadmap"
+            title={title}
+            onComplete={(scorePct) => {
+              void recordUnitTestResult({ unitId: m.unitId, kind: 'rs_practice', scorePct });
             }}
             onExit={() => {
               onClearTask();

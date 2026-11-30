@@ -191,8 +191,13 @@ export function PracticeSession({
                   {ok ? <CheckCircle2 size={18} color="var(--green)" /> : <XCircle size={18} color="var(--red)" />}
                 </div>
                 <div className="en-text" style={{ fontWeight: 600, fontSize: '0.95rem' }}>
-                  {q.stem.replace('____', `[ ${q.options[q.answer]} ]`)}
+                  {q.type === 'SC' ? q.stem.replace('____', `[ ${q.options[q.answer]} ]`) : q.stem}
                 </div>
+                {q.type === 'RS' && (
+                  <div className="en-text" style={{ fontSize: '0.88rem', color: 'var(--green)', fontWeight: 600 }}>
+                    ✓ {q.options[q.answer]}
+                  </div>
+                )}
                 {!ok && picked !== undefined && (
                   <div style={{ fontSize: '0.82rem', color: 'var(--red)' }}>
                     {t(lang, 'yourAnswer')}: <span className="en-text">{q.options[picked]}</span>
@@ -255,7 +260,9 @@ export function PracticeSession({
 
       <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 12, padding: '18px 16px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <span className="badge-level">{t(lang, 'scLabel')}</span>
+          <span className="badge-level">
+            {current.type === 'RS' ? t(lang, 'rsLabel') : t(lang, 'scLabel')}
+          </span>
           <div style={{ display: 'flex', gap: 6 }}>
             <button
               type="button"
@@ -278,7 +285,11 @@ export function PracticeSession({
           </div>
         </div>
 
-        <p className="en-text" style={{ margin: 0, fontSize: '1.08rem', fontWeight: 600, lineHeight: 1.6 }}>
+        {current.type === 'RS' && (
+          <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'rsInstruction')}</div>
+        )}
+
+        <p className="en-text" style={{ margin: 0, fontSize: '1.05rem', fontWeight: 600, lineHeight: 1.6 }}>
           {current.stem}
         </p>
 

@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "rs_001",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.5,
+    "stem": "Despite the heavy rain, the outdoor concert attracted a large audience.",
+    "options": [
+      "Because it rained heavily, very few people attended the outdoor concert.",
+      "A large crowd attended the outdoor concert even though it was raining heavily.",
+      "The outdoor concert was moved indoors due to the heavy rain.",
+      "Heavy rain began only after a large audience had arrived at the concert."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט המקורי מביע ניגוד: למרות הגשם הכבד, הגיע קהל גדול להופעה — וזה בדיוק מה שמבטאת תשובה 2.",
+      "en": "The original sentence expresses contrast: a large crowd came to the outdoor concert in spite of the heavy rain, which matches option 2."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_002",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.4,
+    "stem": "Students cannot borrow reference books from the library unless they obtain written permission from a professor.",
+    "options": [
+      "Students are allowed to borrow reference books from the library only with written approval from a professor.",
+      "Professors must borrow reference books from the library on behalf of their students.",
+      "Students who receive written permission from a professor are still not allowed to borrow reference books.",
+      "Any student may freely take reference books out of the library without asking a professor."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המילה unless ('אלא אם כן') מציינת תנאי הכרחי: אפשר לשאול ספרי עיון רק עם אישור בכתב ממרצה, כמו בתשובה 1.",
+      "en": "'Cannot ... unless' sets a necessary condition: students may borrow reference books only if they have written approval from a professor, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "condition"
+    ]
+  },
+  {
+    "id": "rs_003",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.3,
+    "stem": "The city expanded its subway network in order to reduce morning traffic congestion.",
+    "options": [
+      "Morning traffic congestion forced the city to shut down part of its subway network.",
+      "The city's subway network grew naturally after morning traffic congestion disappeared.",
+      "The city enlarged its subway system with the aim of easing morning traffic jams.",
+      "Morning traffic congestion increased as a direct result of the city expanding its subway network."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי in order to מציין מטרה: העיר הרחיבה את הרכבת התחתית במטרה להפחית את עומסי התנועה בבוקר, בדיוק כמו בתשובה 3.",
+      "en": "'In order to' expresses purpose: the city enlarged its subway system to ease morning traffic jams, which matches option 3."
+    },
+    "skill": [
+      "restatement",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "rs_004",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.3,
+    "stem": "Not all applicants who passed the written exam were invited to the final interview.",
+    "options": [
+      "None of the applicants who passed the written exam received an invitation to the final interview.",
+      "Every applicant who passed the written exam was eventually invited to the final interview.",
+      "Only applicants who failed the written exam were asked to attend the final interview.",
+      "Some of the applicants who succeeded on the written exam were not invited to the final interview."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי Not all ('לא כולם') משמעו שחלק מהמועמדים שעברו את המבחן בכתב לא הוזמנו לראיון הסופי, ולא שאף אחד לא הוזמן. תשובה 4 מדייקת בכך.",
+      "en": "'Not all' means at least some applicants who passed the written exam did not receive an interview invitation (not none), which matches option 4."
+    },
+    "skill": [
+      "restatement",
+      "scope"
+    ]
+  },
+  {
+    "id": "rs_005",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.2,
+    "stem": "Regular physical exercise is more effective at improving mood than most people realize.",
+    "options": [
+      "Most people overestimate how much regular physical exercise can improve their mood.",
+      "People generally underestimate the positive impact of regular physical exercise on mood.",
+      "Regular physical exercise improves mood only for people who already believe it works.",
+      "Most people realize that regular physical exercise has little effect on their mood."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "אם פעילות גופנית יעילה יותר לשיפור מצב הרוח ממה שרוב האנשים מבינים, פירוש הדבר שרוב האנשים ממעיטים בערך השפעתה החיובית — כמו בתשובה 2.",
+      "en": "Saying exercise is more effective than most people realize means people generally underestimate its positive effect on mood, which matches option 2."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_006",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.1,
+    "stem": "The museum rarely displays its oldest manuscripts because exposure to light damages the fragile paper.",
+    "options": [
+      "Since light harms the delicate paper, the museum seldom puts its oldest manuscripts on display.",
+      "The museum frequently exhibits its oldest manuscripts in brightly lit rooms to test the paper's strength.",
+      "Exposure to light has already destroyed all of the museum's oldest manuscripts.",
+      "Because the museum rarely displays its oldest manuscripts, their paper has become fragile."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט המקורי מציג קשר סיבה-תוצאה: מאחר שאור פוגע בנייר העדין, המוזיאון מציג לעיתים רחוקות (rarely = seldom) את כתבי היד העתיקים ביותר שלו — תשובה 1.",
+      "en": "The original states a cause-and-effect relationship: because light harms the delicate paper, the museum seldom ('rarely') exhibits its oldest manuscripts, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "rs_007",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0,
+    "stem": "No sooner had the new software been released than users began reporting serious security flaws.",
+    "options": [
+      "Users discovered serious security flaws long before the new software was officially released.",
+      "The new software was delayed until users stopped reporting serious security flaws.",
+      "Immediately after the new software came out, users started reporting major security vulnerabilities.",
+      "Although users reported serious security flaws, the new software was never released."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המבנה No sooner ... than מציין שפעולה אחת התרחשה מיד לאחר השנייה: מיד לאחר שחרור התוכנה החדשה, המשתמשים החלו לדווח על פרצות אבטחה חמורות — תשובה 3.",
+      "en": "'No sooner ... than' indicates that one event happened immediately after another: right after the software came out, users began reporting major security flaws, matching option 3."
+    },
+    "skill": [
+      "restatement",
+      "time-order"
+    ]
+  },
+  {
+    "id": "rs_008",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0,
+    "stem": "While the northern region relies heavily on hydroelectric power, the southern provinces still depend mainly on natural gas.",
+    "options": [
+      "Both the northern region and the southern provinces have abandoned natural gas in favor of hydroelectric power.",
+      "Unlike the northern region, which depends largely on hydroelectric energy, the southern provinces primarily use natural gas.",
+      "The northern region supplies natural gas to the southern provinces in exchange for hydroelectric power.",
+      "The southern provinces rely heavily on hydroelectric power, whereas the northern region uses mostly natural gas."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט משווה בין שני אזורים: הצפון נשען בעיקר על אנרגיה הידרואלקטרית, ואילו הדרום תלוי בעיקר בגז טבעי. תשובה 2 שומרת על ההתאמה הנכונה בין האזורים למקורות האנרגיה.",
+      "en": "The sentence contrasts the two areas: the north relies largely on hydroelectric energy while the south primarily uses natural gas. Option 2 preserves the exact subjects and contrast."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_009",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.1,
+    "stem": "The committee rejected the proposed budget not because it was too expensive, but because it lacked clear performance goals.",
+    "options": [
+      "The committee rejected the proposed budget both for its high cost and for its unclear performance goals.",
+      "The committee approved the proposed budget even though it was expensive and lacked clear goals.",
+      "Because the proposed budget had unclear performance goals, it turned out to be far more expensive than expected.",
+      "The lack of clear performance goals, rather than excessive cost, led the committee to turn down the proposed budget."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "המבנה not because X, but because Y שולל את הסיבה הראשונה (עלות גבוהה) ומאשר את השנייה (היעדר יעדי ביצוע ברורים) — בדיוק כמו בתשובה 4.",
+      "en": "'Not because X, but because Y' rules out cost as the reason and identifies the lack of clear performance goals as why the budget was rejected, matching option 4."
+    },
+    "skill": [
+      "restatement",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_010",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.1,
+    "stem": "Only after the bridge collapsed did local officials acknowledge that its steel supports had corroded.",
+    "options": [
+      "Local officials did not admit that the bridge's steel supports had corroded until the bridge actually collapsed.",
+      "Local officials warned the public about the corroded steel supports before the bridge collapsed.",
+      "The bridge collapsed because local officials refused to acknowledge that it was made of steel.",
+      "Even after the bridge collapsed, local officials denied that its steel supports had corroded."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המבנה Only after X did Y משמעו ש-Y לא קרה עד ש-X התרחש: הפקידים המקומיים לא הודו שהתמיכות החלידו עד שהגשר קרס — תשובה 1.",
+      "en": "'Only after X did Y' means Y did not happen until X occurred: local officials did not admit the supports had corroded until the collapse happened, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "time-order"
+    ]
+  },
+  {
+    "id": "rs_011",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.2,
+    "stem": "Unlike printed textbooks, digital editions can be updated quickly whenever new research findings emerge.",
+    "options": [
+      "Neither printed textbooks nor digital editions can be revised quickly when new research is published.",
+      "Printed textbooks are updated more rapidly than digital editions whenever new research findings appear.",
+      "Digital editions, in contrast to printed textbooks, allow rapid revisions as soon as new research becomes available.",
+      "Digital editions are preferred over printed textbooks solely because they cost less to produce."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המשפט מציג הבדל ברור: מהדורות דיגיטליות, בניגוד לספרי לימוד מודפסים, ניתנות לעדכון מהיר כשמופיעים ממצאי מחקר חדשים — תשובה 3.",
+      "en": "The sentence contrasts digital editions with printed textbooks, noting that digital ones can be revised rapidly when new research emerges, which matches option 3."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_012",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.3,
+    "stem": "Had the airline notified passengers earlier, many travelers could have arranged alternative flights.",
+    "options": [
+      "Because the airline notified passengers early, most travelers were able to book alternative flights.",
+      "The airline failed to inform passengers soon enough for many of them to book different flights.",
+      "Even if the airline had notified passengers earlier, no alternative flights would have been available.",
+      "Many travelers arranged alternative flights before the airline notified them of any delay."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "משפט תנאי בטל בעבר (Had the airline notified...) מצביע על כך שחברת התעופה לא הודיעה בזמן, ולכן נוסעים רבים לא יכלו לארגן טיסות חלופיות — תשובה 2.",
+      "en": "The inverted third conditional ('Had the airline notified...') implies the airline did not notify passengers early enough, preventing many from booking alternative flights, matching option 2."
+    },
+    "skill": [
+      "restatement",
+      "condition"
+    ]
+  },
+  {
+    "id": "rs_013",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.3,
+    "stem": "Few historians doubt that the invention of the printing press accelerated the spread of scientific knowledge.",
+    "options": [
+      "Most historians question whether the printing press helped spread scientific knowledge faster.",
+      "Only a small number of historians believe the printing press contributed to scientific progress.",
+      "Historians have proved that scientific knowledge spread rapidly even before the printing press was invented.",
+      "Almost all historians agree that the printing press sped up the distribution of scientific knowledge."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי Few historians doubt ('מעטים מההיסטוריונים מפקפקים') משמעו שרוב מוחלט של ההיסטוריונים מסכימים — בדיוק כמו בתשובה 4.",
+      "en": "'Few historians doubt' is a near-double-negative meaning nearly all historians agree, which matches option 4."
+    },
+    "skill": [
+      "restatement",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_014",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.4,
+    "stem": "The restaurant's strict reservation policy, which was intended to reduce food waste, ended up discouraging spontaneous diners.",
+    "options": [
+      "Although meant to cut down on food waste, the restaurant's rigid reservation rule ultimately deterred walk-in customers.",
+      "The restaurant adopted a strict reservation policy specifically to keep spontaneous diners away.",
+      "Because spontaneous diners caused excessive food waste, the restaurant abolished its reservation policy.",
+      "The restaurant's reservation policy succeeded in eliminating food waste without affecting spontaneous diners."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המדיניות נועדה להפחית בזבוז מזון, אך בסופו של דבר (ended up) הרתיעה סועדים ספונטניים — תוצאה לא מכוונת המבוטאת במדויק בתשובה 1.",
+      "en": "The policy was aimed at reducing food waste but ultimately deterred spontaneous (walk-in) customers, an unintended outcome accurately restated in option 1."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_015",
+    "type": "RS",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.5,
+    "stem": "A diet low in sodium is beneficial not only for individuals with high blood pressure, but also for healthy adults.",
+    "options": [
+      "Healthy adults benefit far more from a low-sodium diet than people with high blood pressure do.",
+      "A low-sodium diet is recommended exclusively for people who suffer from high blood pressure.",
+      "Both healthy adults and people with high blood pressure can gain health benefits from limiting their sodium intake.",
+      "Healthy adults who follow a low-sodium diet are unlikely to develop high blood pressure later in life."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המבנה not only ... but also ('לא רק... אלא גם') כולל את שתי הקבוצות ללא דירוג ביניהן: גם מבוגרים בריאים וגם בעלי לחץ דם גבוה מפיקים תועלת מתזונה דלת נתרן — תשובה 3.",
+      "en": "'Not only ... but also' includes both groups without claiming one benefits more than the other, matching option 3."
+    },
+    "skill": [
+      "restatement",
+      "scope"
+    ]
+  },
+  {
+    "id": "rs_016",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.5,
+    "stem": "Although correlation between two variables may suggest a link, it does not by itself establish that one causes the other.",
+    "options": [
+      "Whenever two variables are correlated, scientists can safely conclude that one directly causes the other.",
+      "A statistical relationship between two variables hints at a connection, yet it is insufficient on its own to prove causation.",
+      "If two variables do not cause each other, there cannot be any correlation between them.",
+      "Correlation proves causation only when the link between two variables is statistically weak."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט המקורי מדגיש שמתאם עשוי לרמז על קשר אך אינו מספיק כשלעצמו כדי להוכיח סיבתיות — בדיוק כפי שמנוסח בתשובה 2.",
+      "en": "The original sentence states that correlation may hint at a link but is not enough on its own to prove causation, matching option 2."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_017",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.5,
+    "stem": "Sleep deprivation impairs working memory to a greater extent than it affects simple reaction times.",
+    "options": [
+      "Lack of sleep disrupts working memory more severely than it slows down basic reaction times.",
+      "Simple reaction times are completely unaffected by sleep deprivation, whereas working memory fails entirely.",
+      "Working memory is less vulnerable to sleep deprivation than simple reaction times are.",
+      "People with strong working memory rarely experience slower reaction times when deprived of sleep."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט משווה את מידת הפגיעה של חוסר שינה: הפגיעה בזיכרון העבודה חמורה יותר מהפגיעה בזמן תגובה פשוט — תשובה 1.",
+      "en": "The sentence compares the degree of impairment: lack of sleep harms working memory more severely than basic reaction times, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_018",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.6,
+    "stem": "Participants who believed they were being observed made significantly fewer errors, regardless of whether anyone was actually watching them.",
+    "options": [
+      "Participants made fewer errors only when a researcher was physically watching them perform the task.",
+      "Being secretly observed caused participants to make more errors than they normally would.",
+      "Participants who knew no one was watching them outperformed those who thought they were being observed.",
+      "Merely thinking they were under observation led participants to make far fewer mistakes, whether or not someone was truly watching."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הגורם המכריע במשפט הוא האמונה של המשתתפים שצופים בהם, בלי קשר לשאלה אם מישהו באמת צפה (regardless of) — וזה בדיוק מה שמבטאת תשובה 4.",
+      "en": "The key factor is participants' belief that they were being watched, irrespective of whether observation actually occurred, which matches option 4."
+    },
+    "skill": [
+      "restatement",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "rs_019",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.6,
+    "stem": "Far from eliminating social inequality, rapid urbanization has in many countries made income disparities even more visible.",
+    "options": [
+      "Rapid urbanization has largely succeeded in reducing social inequality, though income gaps still exist.",
+      "Income disparities have forced many countries to slow down their pace of urbanization.",
+      "Rather than removing social inequality, fast urban growth has made economic gaps even more apparent in numerous nations.",
+      "In countries with little urbanization, income disparities are far more visible than in rapidly urbanizing ones."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי Far from ('רחוק מ...') שולל את הרעיון שעיור מהיר ביטל אי-שוויון חברתי, ומדגיש שההפך קרה: פערי ההכנסה נעשו גלויים יותר — תשובה 3.",
+      "en": "'Far from eliminating' negates the idea that urbanization removed inequality and stresses instead that it made income gaps more noticeable, matching option 3."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_020",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "Unless antibiotics are prescribed more selectively, bacterial strains resistant to current treatments will continue to proliferate.",
+    "options": [
+      "Resistant bacterial strains will keep multiplying if doctors do not become more selective when prescribing antibiotics.",
+      "Prescribing antibiotics more selectively has already halted the spread of drug-resistant bacteria.",
+      "Even if antibiotics are prescribed selectively, resistant bacterial strains will inevitably become untreatable.",
+      "Doctors prescribe antibiotics selectively because bacterial strains have stopped responding to current treatments."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט קובע תנאי שלילי: אם לא יירשמו אנטיביוטיקות בצורה בררנית יותר (Unless = If not), זני חיידקים עמידים ימשיכו להתרבות — תשובה 1.",
+      "en": "'Unless' equals 'if not': if doctors do not prescribe antibiotics more selectively, resistant bacteria will keep multiplying, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "condition"
+    ]
+  },
+  {
+    "id": "rs_021",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "The placebo effect demonstrates not that patients imagine their symptoms, but that expectations can trigger measurable physiological changes.",
+    "options": [
+      "Because of the placebo effect, doctors now know that most physical symptoms are merely imagined by patients.",
+      "The placebo effect proves that patients' expectations can produce real bodily changes rather than showing that their symptoms are imaginary.",
+      "Measurable physiological changes occur in placebo studies only when patients realize they are taking an inactive pill.",
+      "The placebo effect shows that neither expectations nor imagination can alter a patient's physical condition."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט שולל את הטענה שהמטופלים מדמיינים תסמינים (not that...), ומדגיש שציפיות מסוגלות לחולל שינויים פיזיולוגיים מדידים — תשובה 2.",
+      "en": "The sentence rejects the claim that symptoms are imaginary ('not that...') and affirms that expectations can induce real physiological changes, matching option 2."
+    },
+    "skill": [
+      "restatement",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_022",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "Seldom do longitudinal studies yield definitive conclusions without requiring researchers to account for numerous confounding variables.",
+    "options": [
+      "Longitudinal studies easily reach definitive conclusions because they naturally eliminate confounding variables.",
+      "Researchers rarely conduct longitudinal studies since confounding variables make any conclusion impossible.",
+      "Longitudinal studies almost never produce conclusive results unless researchers control for many confounding factors.",
+      "Only short-term studies need to account for confounding variables in order to yield definitive findings."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המילה Seldom ('לעיתים רחוקות') יחד עם without מציינת שמחקרי אורך כמעט אף פעם לא מניבים מסקנות חד-משמעיות אלא אם החוקרים מנטרלים משתנים מתערבים רבים — תשובה 3.",
+      "en": "'Seldom ... without requiring' means longitudinal studies almost never produce conclusive findings unless researchers control for many confounding factors, matching option 3."
+    },
+    "skill": [
+      "restatement",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_023",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "The more frequently people encounter a false claim, the more likely they are to judge it as true, even when they initially doubted it.",
+    "options": [
+      "People who initially doubt a false claim rarely change their minds, no matter how often they hear it repeated.",
+      "Repeating a claim makes people question its accuracy more closely than they did at first.",
+      "False claims are believed only by individuals who have never heard them before.",
+      "Repeated exposure to an untrue statement increases the chance that people will view it as accurate, despite their initial skepticism."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "המבנה The more ..., the more ... מתאר קשר ישר: חשיפה חוזרת לטענה שגויה מגדילה את הסיכוי שאנשים ישפטו אותה כנכונה, גם אם פקפקו בה בהתחלה — תשובה 4.",
+      "en": "'The more ..., the more ...' expresses a direct relationship: repeated exposure to a false claim makes people more likely to consider it true even after initial skepticism, matching option 4."
+    },
+    "skill": [
+      "restatement",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "rs_024",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "While early linguists assumed that bilingualism confused young children, contemporary evidence indicates that it often enhances executive control.",
+    "options": [
+      "Modern research suggests that speaking two languages frequently strengthens executive control, overturning the earlier belief among linguists that it confused children.",
+      "Contemporary linguists still agree with early researchers that bilingualism confuses young children and weakens executive control.",
+      "Early linguists discovered that bilingualism improves executive control, though modern studies have challenged this view.",
+      "Recent evidence shows that bilingual children never experience confusion because they have stronger executive control from birth."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט מציג ניגוד בין הנחה ישנה (שדו-לשוניות מבלבלת ילדים) לבין ראיות עכשוויות (שהיא לעיתים קרובות מחזקת שליטה ניהולית) — בדיוק כמו בתשובה 1.",
+      "en": "The sentence contrasts an older assumption (bilingualism confuses children) with current evidence (it often strengthens executive control), matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_025",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Coral reefs occupy less than one percent of the ocean floor, yet they support roughly a quarter of all known marine species.",
+    "options": [
+      "Because coral reefs cover less than one percent of the ocean floor, fewer than a quarter of marine species can live there.",
+      "Despite covering under one percent of the seabed, coral reefs sustain approximately twenty-five percent of identified marine species.",
+      "Roughly one quarter of the ocean floor consists of coral reefs that house less than one percent of marine life.",
+      "Coral reefs support more marine species than any other ecosystem solely because they span most of the ocean floor."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט מדגיש ניגוד בין שטח קטן (פחות מאחוז מקרקעית האוקיינוס) לבין חלק גדול של מינים ימיים (כרבע, כלומר 25%). תשובה 2 שומרת על שני הנתונים ועל הניגוד.",
+      "en": "The sentence contrasts a tiny area (under 1% of the seabed) with a large share of biodiversity (about a quarter / 25% of known marine species), accurately restated in option 2."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_026",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "It is not the sheer volume of information available online, but the difficulty of verifying its credibility, that poses the greatest challenge to modern journalism.",
+    "options": [
+      "Modern journalism struggles primarily because there is far too little verified information available online.",
+      "Verifying online information has become easier for journalists now that such a large volume of data is available.",
+      "The biggest obstacle facing contemporary journalism is assessing the reliability of online information rather than the massive amount of it.",
+      "Both the huge amount of online data and the difficulty of checking it pose equally severe challenges to modern journalism."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המשפט שולל את האפשרות שכמות המידע היא האתגר הגדול ביותר, וקובע שהקושי לאמת את מהימנותו הוא המכשול המרכזי — תשובה 3.",
+      "en": "The sentence rules out information volume as the main challenge and identifies verifying credibility as the biggest obstacle, matching option 3."
+    },
+    "skill": [
+      "restatement",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_027",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "No other primates exhibit the same degree of cumulative cultural learning that allows humans to build systematically on prior generations' innovations.",
+    "options": [
+      "All primates rely on cumulative cultural learning to improve upon the inventions of previous generations.",
+      "Unlike other primates, humans cannot learn culturally without systematically repeating previous generations' mistakes.",
+      "Several primate species match humans in their ability to build systematically on earlier generations' innovations.",
+      "Humans are unique among primates in the extent to which their cultural learning builds systematically upon past generations' innovations."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי No other primates exhibit the same degree ('אף פרימט אחר אינו מפגין מידה דומה') משמעו שבני האדם ייחודיים בקרב הפרימטים בהיקף הלמידה התרבותית המצטברת שלהם — תשובה 4.",
+      "en": "'No other primates exhibit the same degree' means humans are unique among primates in the extent of their cumulative cultural learning, matching option 4."
+    },
+    "skill": [
+      "restatement",
+      "scope"
+    ]
+  },
+  {
+    "id": "rs_028",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "Were governments to subsidize public transit instead of highway expansion, urban carbon emissions would likely decline within a decade.",
+    "options": [
+      "Urban carbon emissions would probably fall within ten years if governments funded public transportation rather than expanding highways.",
+      "Governments have subsidized public transit for a decade, yet urban carbon emissions have failed to decline.",
+      "Expanding highways has reduced urban carbon emissions more effectively than subsidizing public transit would.",
+      "Urban carbon emissions declined within a decade only after governments stopped funding both highways and public transit."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המבנה Were governments to... הוא תנאי היפותטי בעתיד (= If governments subsidized...): אילו ממשלות היו מסבסדות תחבורה ציבורית במקום הרחבת כבישים, פליטות הפחמן העירוניות היו כנראה יורדות תוך עשור — תשובה 1.",
+      "en": "'Were governments to...' is an inverted second conditional ('If governments funded...'), predicting a likely drop in urban carbon emissions within ten years, matching option 1."
+    },
+    "skill": [
+      "restatement",
+      "condition"
+    ]
+  },
+  {
+    "id": "rs_029",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Critics argue that standardized tests measure socioeconomic advantage at least as much as they reflect innate academic ability.",
+    "options": [
+      "Critics contend that standardized tests accurately isolate innate academic ability without being influenced by socioeconomic status.",
+      "According to critics, standardized tests reflect socioeconomic background to an extent equal to or greater than natural academic ability.",
+      "Critics claim that innate academic ability has a much stronger influence on standardized test scores than socioeconomic advantage does.",
+      "According to critics, students from disadvantaged backgrounds consistently outperform wealthier peers on standardized tests."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הביטוי at least as much as ('לפחות באותה מידה כמו') משמעו שמידת השפעת הרקע הסוציו-אקונומי שווה או גדולה מזו של היכולת האקדמית המולדת — בדיוק כמו בתשובה 2.",
+      "en": "'At least as much as' means socioeconomic background is reflected to an equal or greater degree than innate academic ability, which matches option 2."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_030",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "By the time the environmental agency banned the pesticide, traces of the chemical had already accumulated in groundwater across the valley.",
+    "options": [
+      "Traces of the pesticide entered the valley's groundwater only after the environmental agency lifted its ban.",
+      "The environmental agency banned the pesticide in time to prevent any chemical traces from reaching the valley's groundwater.",
+      "Because groundwater across the valley was completely free of the chemical, the environmental agency delayed banning the pesticide.",
+      "The chemical had already built up in the valley's groundwater before the environmental agency's ban took effect."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי By the time ... had already מציין שפעולה אחת הושלמה לפני שהשנייה התרחשה: הכימיקל כבר הצטבר במי התהום לפני שהסוכנות אסרה את השימוש בחומר ההדברה — תשובה 4.",
+      "en": "'By the time ... had already' shows that the chemical accumulated in the valley's groundwater prior to the ban taking effect, matching option 4."
+    },
+    "skill": [
+      "restatement",
+      "time-order"
+    ]
+  },
+  {
+    "id": "rs_031",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.6,
+    "stem": "Unless students get adequate sleep after studying, their brains struggle to consolidate newly learned information.",
+    "options": [
+      "Getting adequate sleep after studying guarantees that students will remember everything they learned.",
+      "Without sufficient sleep following a study session, students have difficulty storing new material in memory.",
+      "Students who struggle to consolidate new information usually have trouble falling asleep at night.",
+      "Studying right before bed prevents the brain from getting adequate rest during the night."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המבנה 'Unless...' פירושו 'אם לא...': בלי שינה מספקת אחרי למידה, המוח מתקשה לגבש את המידע החדש בזיכרון.",
+      "en": "'Unless' introduces a negative condition ('if not'): without sufficient sleep after studying, students have difficulty consolidating new material."
+    },
+    "skill": [
+      "restatement",
+      "conditionals"
+    ]
+  },
+  {
+    "id": "rs_032",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "Although most people view themselves as objective decision-makers, they tend to favor evidence that supports their existing beliefs.",
+    "options": [
+      "Most people realize they are biased, so they deliberately seek out evidence that challenges their views.",
+      "People who consider themselves objective are less likely than others to rely on their existing beliefs.",
+      "Because people favor evidence supporting their beliefs, very few of them claim to be objective.",
+      "Despite believing that they make decisions objectively, people generally prefer information that confirms what they already think."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "מילת הניגוד 'Although' מקבילה ל-'Despite': למרות שרוב האנשים תופסים את עצמם כאובייקטיביים, הם נוטים להעדיף מידע שמאשר את אמונותיהם הקיימות.",
+      "en": "'Although' signals contrast, matching 'Despite': people think they are objective yet still prefer evidence confirming their preexisting beliefs."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_033",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "Children raised in bilingual households often outperform their monolingual peers on tasks requiring rapid shifts of attention.",
+    "options": [
+      "Growing up with two languages frequently gives children an advantage over single-language peers when switching attention quickly.",
+      "Monolingual children consistently score higher than bilingual children on attention-switching tests.",
+      "Bilingual children always outperform monolingual children in every area of cognitive development.",
+      "Tasks that require rapid shifts of attention help monolingual children learn a second language faster."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "'often outperform' מקביל ל-'frequently gives... an advantage', והתחום נשאר מדויק — מעבר מהיר של קשב (ולא כל תחום קוגניטיבי).",
+      "en": "'Often outperform' corresponds to 'frequently gives an advantage', while preserving the exact scope of rapid attention-switching tasks."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_034",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "Rather than enhancing adolescents' productivity, constant multitasking between digital apps tends to fragment their concentration.",
+    "options": [
+      "Adolescents who switch constantly between digital apps usually boost both their productivity and their concentration.",
+      "Fragmented concentration forces adolescents to stop using multiple digital apps simultaneously.",
+      "Frequent switching among digital apps generally disrupts teenagers' focus instead of making them more productive.",
+      "Digital apps were specifically designed to prevent adolescents from concentrating on productive tasks."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי 'Rather than' מציין ניגוד ('במקום ל...'): מעבר תכוף בין אפליקציות משבש את הריכוז במקום לשפר את הפרודוקטיביות.",
+      "en": "'Rather than' expresses contrast ('instead of'): switching among apps disrupts focus instead of increasing productivity."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_035",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "Offering external rewards for activities that students already enjoy can unintentionally weaken their intrinsic motivation.",
+    "options": [
+      "Students will not enjoy classroom activities unless teachers promise them external rewards in advance.",
+      "Giving tangible incentives for tasks students naturally like may inadvertently reduce their internal drive.",
+      "Teachers intentionally offer external rewards to discourage students from relying on intrinsic motivation.",
+      "Weakening students' intrinsic motivation makes external rewards completely unnecessary in the classroom."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "'can unintentionally weaken' מקביל ל-'may inadvertently reduce', ו-'intrinsic motivation' מקביל ל-'internal drive'.",
+      "en": "'Can unintentionally weaken' paraphrases as 'may inadvertently reduce', and 'intrinsic motivation' corresponds to 'internal drive'."
+    },
+    "skill": [
+      "restatement",
+      "cause-and-effect"
+    ]
+  },
+  {
+    "id": "rs_036",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "The larger the crowd witnessing an emergency, the less likely any single bystander is to intervene.",
+    "options": [
+      "As the number of people observing an emergency grows, each individual becomes less inclined to step in and help.",
+      "Emergencies are far more likely to occur when a large crowd has gathered in one place.",
+      "A single bystander is more likely to offer help when surrounded by a large group of witnesses.",
+      "Large crowds usually prevent individuals from noticing that an emergency is taking place."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המבנה היחסי 'The larger..., the less likely...' מבטא קשר הפוך: ככל שיש יותר עדים, כך פוחתת הנטייה של כל אדם בודד להתערב.",
+      "en": "The proportional structure 'The larger..., the less likely...' expresses an inverse relationship: more witnesses means less willingness by any one person to step in."
+    },
+    "skill": [
+      "restatement",
+      "proportional-comparison"
+    ]
+  },
+  {
+    "id": "rs_037",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Not all visual aids enhance classroom comprehension; overly detailed diagrams can actually overwhelm students' cognitive capacity.",
+    "options": [
+      "No visual aids are useful in the classroom because diagrams inevitably overwhelm students.",
+      "Detailed diagrams always improve comprehension as long as students have sufficient cognitive capacity.",
+      "Classroom comprehension suffers whenever teachers avoid using complex visual diagrams.",
+      "Some visual materials fail to help students understand, since excessively intricate diagrams may overload their mental processing."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "'Not all' פירושו 'לא כולם' (כלומר חלקם אינם עוזרים — לא 'אף אחד מהם'), ודיאגרמות עמוסות מדי עלולות להעמיס על העיבוד המנטלי.",
+      "en": "'Not all' means 'some do not' (not 'none'), and overly detailed diagrams can overload mental processing."
+    },
+    "skill": [
+      "restatement",
+      "quantifiers"
+    ]
+  },
+  {
+    "id": "rs_038",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Long before children can decode printed words independently, listening to stories read aloud helps them build vocabulary and narrative skills.",
+    "options": [
+      "Children must learn to read printed words on their own before they can benefit from hearing stories aloud.",
+      "Reading stories aloud to children delays their ability to decode printed words independently.",
+      "Hearing stories read aloud develops children's vocabulary and storytelling comprehension well ahead of independent reading.",
+      "Children who already have a large vocabulary rarely need adults to read stories aloud to them."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "'Long before' מקביל ל-'well ahead of': הקראת סיפורים מפתחת אוצר מילים והבנת סיפור הרבה לפני שהילדים קוראים בעצמם.",
+      "en": "'Long before' matches 'well ahead of': listening to stories builds vocabulary and narrative skills prior to independent reading."
+    },
+    "skill": [
+      "restatement",
+      "time-sequence"
+    ]
+  },
+  {
+    "id": "rs_039",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "A patient's expectation that a treatment will work can trigger measurable physiological improvements, even when the pill contains no active ingredients.",
+    "options": [
+      "Believing in the efficacy of a remedy may produce real bodily benefits, even if the medication is pharmacologically inactive.",
+      "Pills without active ingredients never produce measurable physical changes unless patients are unaware they are taking them.",
+      "Physiological improvements only occur when patients doubt the effectiveness of an active medication.",
+      "Because active ingredients are unnecessary, doctors rely solely on patients' expectations to treat physical illness."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "ציפיית המטופל ('believing in the efficacy') יכולה להביא לשיפור פיזיולוגי ממשי גם כשהתרופה חסרת חומר פעיל ('pharmacologically inactive').",
+      "en": "Expecting a remedy to work can yield real physical improvements even when the pill is pharmacologically inactive."
+    },
+    "skill": [
+      "restatement",
+      "concession"
+    ]
+  },
+  {
+    "id": "rs_040",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "While standardized test scores reflect academic preparation to some extent, they are also heavily influenced by students' socioeconomic backgrounds.",
+    "options": [
+      "Standardized test scores are determined exclusively by family income and have no connection to academic preparation.",
+      "Although standardized exams partly measure scholastic readiness, economic and social factors play a major role in shaping results.",
+      "Students from privileged socioeconomic backgrounds rarely need academic preparation to excel on standardized exams.",
+      "Standardized test scores have a major influence on improving students' socioeconomic backgrounds."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט משלב שתי השפעות: הציונים משקפים חלקית הכנה אקדמית ('partly measure scholastic readiness'), אך מושפעים מאוד גם מרקע סוציו-אקונומי.",
+      "en": "The sentence balances two factors: scores partly reflect academic readiness while also being strongly shaped by socioeconomic background."
+    },
+    "skill": [
+      "restatement",
+      "nuance"
+    ]
+  },
+  {
+    "id": "rs_041",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "Because human working memory can retain only a handful of items at once, complex instructions are much easier to follow when broken into smaller steps.",
+    "options": [
+      "Breaking instructions into smaller steps expands the total number of items human working memory can hold simultaneously.",
+      "Complex instructions are impossible to understand because human working memory cannot retain any new items.",
+      "Dividing complicated directions into manageable parts helps people follow them, given the limited capacity of working memory.",
+      "People with limited working memory prefer receiving complex instructions all at once rather than in separate steps."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "קשר הסיבה והתוצאה נשמר: בשל הקיבולת המוגבלת של זיכרון העבודה, פירוק הוראות מורכבות לשלבים קטנים מקל על הביצוע.",
+      "en": "The cause-and-effect link is preserved: because working memory has limited capacity, splitting complex instructions into smaller parts makes them easier to follow."
+    },
+    "skill": [
+      "restatement",
+      "cause-and-effect"
+    ]
+  },
+  {
+    "id": "rs_042",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Praising children for their persistence rather than their innate talent encourages them to embrace challenging tasks instead of avoiding failure.",
+    "options": [
+      "Children who are praised for their natural talent are more eager to tackle difficult assignments than those praised for effort.",
+      "Avoiding failure is the main reason children develop persistence and innate talent in school.",
+      "Teachers should avoid praising children altogether so that they do not become afraid of challenging tasks.",
+      "Rewarding effort over natural ability motivates children to take on difficult challenges rather than shy away from potential mistakes."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "שיבוח מאמץ והתמדה ('persistence' / 'effort') על פני כישרון מולד ('innate talent' / 'natural ability') מעודד התמודדות עם אתגרים במקום הימנעות מכישלון.",
+      "en": "Praising persistence/effort over innate talent encourages children to engage with difficult tasks rather than avoid failure."
+    },
+    "skill": [
+      "restatement",
+      "contrast"
+    ]
+  },
+  {
+    "id": "rs_043",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Despite residing in densely populated metropolitan areas, a growing proportion of young adults report experiencing chronic loneliness.",
+    "options": [
+      "Living in crowded cities has not prevented an increasing share of young adults from feeling persistently isolated.",
+      "Young adults who experience chronic loneliness tend to move away from densely populated metropolitan areas.",
+      "Crowded metropolitan environments have largely eliminated chronic loneliness among younger generations.",
+      "Only young adults living in rural regions report higher rates of persistent social isolation."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "הניגוד 'Despite residing...' נשמר ב-'has not prevented': מגורים בעיר צפופה אינם מונעים משיעור הולך וגדל של צעירים לחוש בדידות מתמשכת.",
+      "en": "The contrast in 'Despite residing...' is preserved by 'has not prevented': living in crowded cities does not stop a rising share of young adults from feeling chronically lonely."
+    },
+    "skill": [
+      "restatement",
+      "concession"
+    ]
+  },
+  {
+    "id": "rs_044",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Distributing study sessions across several weeks yields far more durable retention than cramming the same material into a single evening.",
+    "options": [
+      "Cramming for an entire evening produces roughly the same long-term retention as studying over several weeks.",
+      "Spreading review over multiple weeks leads to much longer-lasting memory than trying to absorb everything in one night.",
+      "Students who study over several weeks cover far less material than those who cram the night before an exam.",
+      "Single-evening study sessions are effective only when the material is too durable to be forgotten."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "'Distributing... yields far more durable retention' מקביל ל-'Spreading review... leads to much longer-lasting memory' בהשוואה לדחיסת החומר בלילה אחד.",
+      "en": "'Distributing study sessions... yields far more durable retention' paraphrases as 'spreading review... leads to much longer-lasting memory' compared with one-night cramming."
+    },
+    "skill": [
+      "restatement",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_045",
+    "type": "RS",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.2,
+    "stem": "Even subtle shifts in how an interviewer phrases a question can substantially distort an eyewitness's recollection of an event.",
+    "options": [
+      "Eyewitness memories remain accurate unless an interviewer deliberately lies about the details of an event.",
+      "Only major contradictions in an interviewer's questioning are capable of affecting what an eyewitness remembers.",
+      "Minor changes in the wording of a question may significantly alter what a witness recalls about an incident.",
+      "Interviewers who distort an eyewitness's recollection usually do so by refusing to ask follow-up questions."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "'Even subtle shifts' מקביל ל-'Minor changes', ו-'can substantially distort' מקביל ל-'may significantly alter'.",
+      "en": "'Even subtle shifts' matches 'Minor changes', and 'can substantially distort' corresponds to 'may significantly alter'."
+    },
+    "skill": [
+      "restatement",
+      "modifiers"
+    ]
+  },
+  {
+    "id": "rs_046",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.2,
+    "stem": "Not until the late twentieth century did neuroscientists widely accept that the adult human brain remains capable of generating new neurons.",
+    "options": [
+      "By the late twentieth century, neuroscientists had abandoned the belief that adult brains can produce new neurons.",
+      "Neuroscientists have never reached a consensus on whether new neurons can form in the adult human brain.",
+      "Before the late twentieth century, the idea that adult brains generate new neurons was not broadly accepted among neuroscientists.",
+      "Since the late twentieth century, neuroscientists have discovered that only adult brains can generate new neurons."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "מבנה ההיפוך 'Not until...' פירושו 'רק ב...': לפני סוף המאה ה-20 הרעיון שהמוח הבוגר מייצר נוירונים חדשים לא היה מקובל באופן נרחב.",
+      "en": "The inversion 'Not until...' means something happened only at that point: prior to the late twentieth century, neuroscientists did not broadly accept adult neurogenesis."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "time-sequence"
+    ]
+  },
+  {
+    "id": "rs_047",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.3,
+    "stem": "Had it not been for the central bank's rapid intervention, the regional credit crisis would almost certainly have triggered a nationwide recession.",
+    "options": [
+      "The central bank's swift action almost certainly prevented the regional credit crisis from sparking a countrywide recession.",
+      "Despite the central bank's rapid intervention, the regional credit crisis still caused a severe nationwide recession.",
+      "Because the central bank failed to intervene quickly, a regional credit crisis developed into a nationwide recession.",
+      "The central bank intervened only after the nationwide recession had already resolved the regional credit crisis."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "התנאי ההפוך 'Had it not been for...' פירושו 'לולא...': הבנק המרכזי אכן התערב במהירות, וזה כמעט בוודאות מנע מיתון ארצי.",
+      "en": "The counterfactual inversion 'Had it not been for...' means the central bank did intervene swiftly, which almost certainly prevented a nationwide recession."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "conditionals"
+    ]
+  },
+  {
+    "id": "rs_048",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.3,
+    "stem": "Seldom has an oceanographic survey documented coral bleaching on a scale comparable to that observed in the western Pacific this decade.",
+    "options": [
+      "Oceanographic surveys rarely investigate coral bleaching in the western Pacific because it occurs on a small scale.",
+      "Most coral bleaching events recorded this decade were far more extensive than the one in the western Pacific.",
+      "This decade's survey in the western Pacific found unusually low levels of coral bleaching compared with past studies.",
+      "The extent of coral bleaching recorded in the western Pacific this decade is rarely matched in oceanographic research."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "ההיפוך 'Seldom has...' פירושו 'לעיתים רחוקות תועד...': היקף הלבנת האלמוגים שנצפה בעשור הזה במערב האוקיינוס השקט נדיר בהשוואה למחקרים אחרים.",
+      "en": "The negative inversion 'Seldom has...' means such a scale is rarely documented, so the western Pacific bleaching extent is unusually large."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_049",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.4,
+    "stem": "It is not uncommon for promising pharmaceutical compounds to fail in late-stage trials despite having shown no adverse effects in preliminary studies.",
+    "options": [
+      "Promising drugs rarely fail in late-stage trials once they pass preliminary safety studies without side effects.",
+      "Candidate drugs frequently prove unsuccessful in final testing even though early studies detected no harmful side effects.",
+      "Pharmaceutical compounds that cause adverse effects in preliminary studies are usually approved in late-stage trials.",
+      "Preliminary studies are unable to identify promising pharmaceutical compounds unless late-stage trials fail first."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "השלילה הכפולה 'not uncommon' פירושה 'שכיח / קורה לעיתים קרובות': תרופות מבטיחות נכשלות לא מעט בשלבים מתקדמים למרות שלא נמצאו תופעות לוואי בשלבים מוקדמים.",
+      "en": "The double negative 'not uncommon' means 'fairly frequent': promising compounds often fail in late-stage trials despite showing no harmful effects earlier."
+    },
+    "skill": [
+      "restatement",
+      "double-negative",
+      "concession"
+    ]
+  },
+  {
+    "id": "rs_050",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.4,
+    "stem": "Little did nineteenth-century astronomers who cataloged faint nebulae realize that they were observing entire galaxies far beyond the Milky Way.",
+    "options": [
+      "The nineteenth-century astronomers who mapped dim nebulae were completely unaware that those objects were distant galaxies outside our own.",
+      "Nineteenth-century astronomers knew that faint nebulae were distant galaxies, yet they chose not to catalog them.",
+      "Only a few nineteenth-century astronomers doubted that faint nebulae lay well beyond the boundaries of the Milky Way.",
+      "Because they realized they were viewing other galaxies, nineteenth-century astronomers stopped cataloging faint nebulae."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "ההיפוך 'Little did... realize' פירושו 'הם כלל לא העלו בדעתם / לא היו מודעים כלל': האסטרונומים לא ידעו שהם צופים בגלקסיות שלמות מחוץ לשביל החלב.",
+      "en": "'Little did... realize' is an emphatic negative inversion meaning the astronomers were completely unaware of what they were actually observing."
+    },
+    "skill": [
+      "restatement",
+      "inversion"
+    ]
+  },
+  {
+    "id": "rs_051",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.5,
+    "stem": "Few consumers read the fine print of digital service agreements, let alone grasp the legal consequences of waiving their arbitration rights.",
+    "options": [
+      "A fair number of consumers carefully study digital agreements, though they rarely understand arbitration clauses.",
+      "Most consumers understand the legal impact of waiving arbitration rights without needing to read the fine print.",
+      "Consumers who read digital service agreements usually waive their arbitration rights on purpose.",
+      "Hardly any users read the detailed terms of digital contracts, and even fewer understand what giving up arbitration rights entails."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "'Few' (בלי 'a') פירושו 'כמעט אף אחד / מעטים מאוד', ו-'let alone' מחזק ('קל וחומר שפחות מכך מבינים...').",
+      "en": "'Few' (without 'a') means 'hardly any', and 'let alone' intensifies the negation: even fewer grasp the legal implications."
+    },
+    "skill": [
+      "restatement",
+      "quantifiers",
+      "negation"
+    ]
+  },
+  {
+    "id": "rs_052",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.5,
+    "stem": "Compelling though the analogy between artificial neural networks and the human brain may appear, it obscures fundamental differences in how biological organisms learn.",
+    "options": [
+      "Because the comparison between neural networks and the brain is so persuasive, researchers agree that both learn in the same way.",
+      "Even though comparing neural networks to the human brain seems appealing, the comparison hides core distinctions in biological learning.",
+      "The analogy between neural networks and the brain is unconvincing precisely because biological organisms learn faster than machines.",
+      "Artificial neural networks were designed to eliminate the fundamental differences between machine learning and human cognition."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המבנה הוויתורי 'Compelling though... may appear' פירושו 'משכנעת ככל שתיראה ההשוואה': למרות שהיא נראית מושכת, היא מטשטשת הבדלים מהותיים בלמידה ביולוגית.",
+      "en": "The concessive fronting 'Compelling though... may appear' means 'even though it seems persuasive', while 'obscures' matches 'hides'."
+    },
+    "skill": [
+      "restatement",
+      "concession",
+      "academic-nuance"
+    ]
+  },
+  {
+    "id": "rs_053",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.6,
+    "stem": "Only by integrating affordable public transit with high-density housing can metropolitan planners meaningfully curb suburban sprawl.",
+    "options": [
+      "Metropolitan planners can reduce suburban sprawl either by expanding public transit or by constructing high-density housing alone.",
+      "Combining affordable transit with dense housing is sufficient on its own to eliminate all urban planning challenges.",
+      "Unless city planners pair accessible mass transit with compact housing, they will not be able to significantly limit suburban expansion.",
+      "Curbing suburban sprawl has forced metropolitan planners to abandon investments in affordable public transit."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "היפוך 'Only by...' מציין תנאי הכרחי: ללא שילוב בין תחבורה ציבורית נגישה לבנייה צפופה, לא ניתן לבלום באופן משמעותי את הזחילה הפרברית.",
+      "en": "'Only by... can' expresses a necessary condition: without pairing both elements, planners cannot significantly curb suburban sprawl."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "conditionals"
+    ]
+  },
+  {
+    "id": "rs_054",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.6,
+    "stem": "Far from being an isolated outpost, the Bronze Age settlement appears to have served as a vital hub linking maritime and overland trade routes.",
+    "options": [
+      "Because the Bronze Age settlement was so remote, it struggled to connect with maritime and overland trade networks.",
+      "Historians once believed the Bronze Age settlement was a major trading hub, but new evidence shows it was an isolated outpost.",
+      "The Bronze Age settlement remained an isolated outpost until maritime trade routes replaced overland commerce.",
+      "Rather than existing in isolation, the Bronze Age site seems to have functioned as a key junction connecting sea and land commerce."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי 'Far from being...' שולל את התפיסה שהיישוב היה מבודד ('במקום להיות...'), ומציג אותו כצומת מרכזי ('vital hub') בין דרכי סחר ימיות ויבשתיות.",
+      "en": "'Far from being...' emphatically negates isolation and contrasts it with the settlement's apparent role as a central junction for sea and land trade."
+    },
+    "skill": [
+      "restatement",
+      "contrast",
+      "academic-nuance"
+    ]
+  },
+  {
+    "id": "rs_055",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.7,
+    "stem": "No sooner had the parliament enacted stricter data-privacy rules than major software vendors began redesigning their analytics platforms.",
+    "options": [
+      "Immediately after the legislature passed tougher data-privacy regulations, leading software companies started overhauling their analytics systems.",
+      "Major software vendors redesigned their analytics platforms long before parliament considered stricter data-privacy rules.",
+      "Parliament delayed enacting stricter data-privacy rules until major software vendors finished updating their analytics platforms.",
+      "Leading software companies refused to modify their analytics systems even after tougher data-privacy regulations took effect."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המבנה 'No sooner had... than...' מציין סמיכות זמנים מיידית ('לא הספיקו ל... וכבר...'): מיד לאחר חקיקת הכללים החדשים, חברות התוכנה החלו לעצב מחדש את המערכות.",
+      "en": "'No sooner had... than...' indicates immediate succession: right after the rules were enacted, vendors began redesigning their platforms."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "time-sequence"
+    ]
+  },
+  {
+    "id": "rs_056",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.7,
+    "stem": "Decades of intensive trawling have all but wiped out the native sturgeon population, leaving conservationists with a narrow window for recovery.",
+    "options": [
+      "Intensive trawling has completely extinguished every species in the region except for the native sturgeon.",
+      "Years of heavy trawling have nearly eliminated the local sturgeon, giving conservationists very little time to restore the species.",
+      "Although decades of trawling have reduced sturgeon numbers slightly, conservationists have ample time to ensure recovery.",
+      "Conservationists have all but abandoned efforts to protect the native sturgeon because trawling has already ceased."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הביטוי 'all but' פירושו 'כמעט לגמרי' (ולא 'הכול חוץ מ...' במקרה הזה): הדיג האינטנסיבי כמעט הכחיד את החדקן המקומי והותיר חלון זמן צר לשיקום.",
+      "en": "'All but' here is an idiom meaning 'nearly' or 'almost completely', matching 'nearly eliminated' and leaving very little time for recovery."
+    },
+    "skill": [
+      "restatement",
+      "idioms",
+      "quantifiers"
+    ]
+  },
+  {
+    "id": "rs_057",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.8,
+    "stem": "The role of printing-press networks in fueling early modern political dissent can hardly be overstated, even if literacy remained largely confined to urban elites.",
+    "options": [
+      "Historians have greatly exaggerated the impact of printing presses on early modern dissent because so few people could read.",
+      "Printing-press networks became politically influential only after literacy spread well beyond urban elites.",
+      "Despite readership being mostly restricted to city elites, the printing press had an enormously important impact on early modern political opposition.",
+      "Urban elites used printing-press networks primarily to suppress political dissent during the early modern period."
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי 'can hardly be overstated' פירושו 'קשה להפריז בחשיבותו' — כלומר ההשפעה הייתה עצומה, למרות שהאוריינות הייתה מוגבלת בעיקר לאליטות העירוניות.",
+      "en": "'Can hardly be overstated' is a litotes meaning 'is enormously important' (not 'is exaggerated'), qualified by the concession about urban elites."
+    },
+    "skill": [
+      "restatement",
+      "double-negative",
+      "academic-nuance"
+    ]
+  },
+  {
+    "id": "rs_058",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.8,
+    "stem": "Were it not for Earth's protective magnetic field, charged particles from the solar wind would gradually strip away much of the upper atmosphere.",
+    "options": [
+      "Earth's magnetic field is gradually losing its ability to shield the upper atmosphere from solar wind particles.",
+      "Charged particles from the solar wind are responsible for generating Earth's protective magnetic field.",
+      "Even with Earth's magnetic field in place, the solar wind steadily strips away most of the upper atmosphere.",
+      "Earth's magnetic field prevents solar wind particles from slowly eroding a large portion of the upper atmosphere."
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "תנאי היפוך בהווה 'Were it not for...' פירושו 'לולא היה קיים...': השדה המגנטי של כדור הארץ אכן קיים ומונע מרוח השמש לשחוק בהדרגה חלק גדול מהאטמוספירה העליונה.",
+      "en": "The present counterfactual inversion 'Were it not for...' means Earth's magnetic field does exist and prevents the solar wind from slowly eroding the upper atmosphere."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "conditionals"
+    ]
+  },
+  {
+    "id": "rs_059",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.9,
+    "stem": "Nowhere is the divergence between spoken dialects and formal written norms more pronounced than in the legal and administrative documents of the period.",
+    "options": [
+      "The gap between everyday speech and formal writing during that era appears most sharply in legal and administrative records.",
+      "Legal and administrative documents of the period show less difference between spoken and written language than any other genre.",
+      "Spoken dialects and formal written norms diverged only inside the legal and administrative offices of the period.",
+      "Nowhere in the legal and administrative records of the period can scholars find evidence of formal written norms."
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "היפוך השוואתי 'Nowhere is... more pronounced than in...' פירושו 'בשום מקום הפער אינו בולט יותר מאשר ב...' — כלומר שם הפער הוא החד ביותר.",
+      "en": "'Nowhere is... more pronounced than in...' is an inverted superlative meaning the divergence is sharpest in legal and administrative records."
+    },
+    "skill": [
+      "restatement",
+      "inversion",
+      "comparison"
+    ]
+  },
+  {
+    "id": "rs_060",
+    "type": "RS",
+    "unitId": "unit_4_level3",
+    "difficulty": 2,
+    "stem": "That a correlation fails to establish causation does not mean it is devoid of diagnostic value, provided researchers refrain from mistaking statistical association for proof.",
+    "options": [
+      "Because statistical correlation cannot prove causation, it offers no diagnostic utility to careful researchers.",
+      "Even though correlation does not prove cause and effect, it can still serve a useful diagnostic role as long as researchers do not treat it as conclusive proof.",
+      "Researchers who mistake statistical association for proof are usually able to uncover stronger diagnostic value in their data.",
+      "Establishing causation requires researchers to ignore all statistical correlations that lack immediate diagnostic value."
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "השלילה הכפולה 'does not mean it is devoid of value' פירושה 'יש לו ערך אבחוני', בתנאי ('provided') שהחוקרים נמנעים מלהתבלבל בין מתאם סטטיסטי להוכחה.",
+      "en": "The double negative 'does not mean it is devoid of diagnostic value' affirms its usefulness, subject to the condition ('provided' / 'as long as') that researchers do not equate correlation with proof."
+    },
+    "skill": [
+      "restatement",
+      "double-negative",
+      "conditionals",
+      "academic-nuance"
+    ]
+  }
+]
