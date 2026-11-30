@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { Bug, Cloud, CloudOff, Download, ExternalLink, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
+import { Bug, Cloud, CloudOff, Download, ExternalLink, ImagePlus, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
 import { t } from '../../i18n/translations';
 import { saveFirebaseConfig, type FirebaseWebConfig } from '../../services/firebase';
 import { buildBugIssueUrl, buildFlagsIssueUrl } from '../../services/githubIssues';
@@ -24,6 +24,7 @@ export function ProfileView() {
   const lang = profile.lang;
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const screenshotInputRef = useRef<HTMLInputElement | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
   const [fbModalOpen, setFbModalOpen] = useState(false);
   const [fbJson, setFbJson] = useState('');
@@ -31,6 +32,7 @@ export function ProfileView() {
   const [bugModalOpen, setBugModalOpen] = useState(false);
   const [bugTitle, setBugTitle] = useState('');
   const [bugDetails, setBugDetails] = useState('');
+  const [bugImage, setBugImage] = useState<{ file: File; previewUrl: string } | null>(null);
 
   const handleExport = async () => {
     const payload = await exportBackup();
@@ -303,6 +305,55 @@ export function ProfileView() {
               value={bugDetails}
               onChange={(e) => setBugDetails(e.target.value)}
             />
+            <input
+              ref={screenshotInputRef}
+              type="file"
+              accept="image/*"
+              style={{ display: 'none' }}
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (!file) return;
+                if (bugImage) URL.revokeObjectURL(bugImage.previewUrl);
+                setBugImage({ file, previewUrl: URL.createObjectURL(file) });
+              }}
+            />
+            {bugImage ? (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                  <img
+                    src={bugImage.previewUrl}
+                    alt="Screenshot preview"
+                    style={{ width: 56, height: 56, objectFit: 'cover', borderRadius: 8, border: '1px solid var(--border)' }}
+                  />
+                  <div style={{ flex: 1, minWidth: 0 }}>
+                    <div className="en-text" style={{ fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                      {bugImage.file.name}
+                    </div>
+                    <div className="muted" style={{ fontSize: '0.76rem' }}>{t(lang, 'screenshotHint')}</div>
+                  </div>
+                  <button
+                    type="button"
+                    className="chip-btn"
+                    onClick={() => {
+                      URL.revokeObjectURL(bugImage.previewUrl);
+                      setBugImage(null);
+                    }}
+                  >
+                    {t(lang, 'removeScreenshot')}
+                  </button>
+                </div>
+              </div>
+            ) : (
+              <button
+                type="button"
+                className="btn btn-secondary"
+                style={{ justifyContent: 'flex-start' }}
+                onClick={() => screenshotInputRef.current?.click()}
+              >
+                <ImagePlus size={16} />
+                {t(lang, 'attachScreenshot')}
+              </button>
+            )}
             <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
               <button type="button" className="btn btn-secondary" onClick={() => setBugModalOpen(false)}>
                 {t(lang, 'cancel')}
@@ -310,7 +361,16 @@ export function ProfileView() {
               <button
                 type="button"
                 className="btn btn-primary"
-                onClick={() => {
+                onClick={async () => {
+                  if (bugImage && typeof ClipboardItem !== 'undefined' && navigator.clipboard?.write) {
+                    try {
+                      await navigator.clipboard.write([
+                        new ClipboardItem({ [bugImage.file.type || 'image/png']: bugImage.file }),
+                      ]);
+                    } catch {
+                      // Browser may restrict clipboard image write; user can still attach in GitHub
+                    }
+                  }
                   const url = buildBugIssueUrl({
                     title: bugTitle,
                     details: bugDetails,
@@ -318,8 +378,11 @@ export function ProfileView() {
                     theme: profile.theme,
                     screen: `${window.innerWidth}x${window.innerHeight}`,
                     userAgent: navigator.userAgent,
+                    hasScreenshot: Boolean(bugImage),
                   });
                   window.open(url, '_blank', 'noopener,noreferrer');
+                  if (bugImage) URL.revokeObjectURL(bugImage.previewUrl);
+                  setBugImage(null);
                   setBugTitle('');
                   setBugDetails('');
                   setBugModalOpen(false);

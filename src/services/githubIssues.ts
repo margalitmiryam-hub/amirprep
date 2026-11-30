@@ -9,6 +9,7 @@ export interface BugReportInput {
   theme: AppTheme;
   screen?: string;
   userAgent?: string;
+  hasScreenshot?: boolean;
 }
 
 export function buildBugIssueUrl(input: BugReportInput): string {
@@ -16,6 +17,7 @@ export function buildBugIssueUrl(input: BugReportInput): string {
   const bodyLines = [
     '### Description',
     input.details.trim() || '_No details provided._',
+    ...(input.hasScreenshot ? ['', '### Screenshot', '<!-- Paste or attach your screenshot here -->'] : []),
     '',
     '### Environment',
     `- Language: \`${input.lang}\``,

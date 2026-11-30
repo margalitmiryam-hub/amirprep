@@ -10,11 +10,13 @@ describe('GitHub Issue URL builders', () => {
       theme: 'dark',
       screen: '390x844',
       userAgent: 'Android Chrome',
+      hasScreenshot: true,
     });
     expect(url).toContain('https://github.com/margalitmiryam-hub/amirprep/issues/new?');
     expect(url).toContain('labels=bug');
     expect(url).toContain('Audio+silent+on+flashcard');
     expect(url).toContain('390x844');
+    expect(url).toContain('Screenshot');
   });
 
   it('builds a content feedback issue URL listing flagged items', () => {
