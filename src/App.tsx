@@ -69,10 +69,16 @@ export function App() {
   return (
     <div className="app-shell">
       <header className="top-bar">
-        <div className="brand">
+        <button
+          id="btn-brand-home"
+          type="button"
+          className="brand"
+          onClick={() => setTab('home')}
+          aria-label={t(lang, 'backToHome')}
+        >
           <span className="brand-mark">A</span>
           <span className="en-text">{t(lang, 'appName')}</span>
-        </div>
+        </button>
         <div className="top-actions">
           <button
             id="btn-toggle-lang"
