@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { Gamepad2, Globe, Moon, Sun } from 'lucide-react';
+import { useCallback, useEffect, useState } from 'react';
+import { ArrowLeft, ArrowRight, Gamepad2, Globe, Moon, Sun } from 'lucide-react';
 import { BottomNav, type MainTab } from './components/BottomNav';
 import type { Milestone, RoadmapUnit } from './engines/roadmap';
 import { HomeView, type StudyStartMode } from './features/home/HomeView';
@@ -15,6 +15,13 @@ interface BeforeInstallPromptEvent extends Event {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
 }
 
+interface NavSnapshot {
+  tab: MainTab;
+  vocabSubTab: VocabSubTab;
+  studyMode: FlashcardMode;
+  hasTask: boolean;
+}
+
 export function App() {
   const { ready, profile, init, updateProfile } = useAppStore();
   const [tab, setTab] = useState<MainTab>('home');
@@ -25,9 +32,35 @@ export function App() {
   const [installEvent, setInstallEvent] = useState<BeforeInstallPromptEvent | null>(null);
   const [installDismissed, setInstallDismissed] = useState(false);
 
+  const pushNav = useCallback((snap: NavSnapshot) => {
+    window.history.pushState({ amirprepNav: snap }, '');
+  }, []);
+
   useEffect(() => {
     void init();
+    // Seed initial history state so Android swipe-back navigates inside the app first
+    window.history.replaceState(
+      { amirprepNav: { tab: 'home', vocabSubTab: 'study', studyMode: 'new', hasTask: false } satisfies NavSnapshot },
+      '',
+    );
   }, [init]);
+
+  useEffect(() => {
+    const onPopState = (e: PopStateEvent) => {
+      const snap = (e.state as { amirprepNav?: NavSnapshot } | null)?.amirprepNav;
+      if (!snap) {
+        setActiveTask(null);
+        setTab('home');
+        return;
+      }
+      if (!snap.hasTask) setActiveTask(null);
+      setTab(snap.tab);
+      setVocabSubTab(snap.vocabSubTab);
+      setStudyMode(snap.studyMode);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
   useEffect(() => {
     document.documentElement.lang = profile.lang;
@@ -44,21 +77,29 @@ export function App() {
     return () => window.removeEventListener('beforeinstallprompt', handler);
   }, []);
 
+  const navigateTab = (next: MainTab) => {
+    setActiveTask(null);
+    setTab(next);
+    if (next !== 'home') {
+      pushNav({ tab: next, vocabSubTab, studyMode, hasTask: false });
+    }
+  };
+
   const handleStartStudy = (mode: StudyStartMode) => {
     setActiveTask(null);
-    if (mode === 'placement') {
-      setVocabSubTab('placement');
-    } else {
-      setStudyMode(mode);
-      setVocabSubTab('study');
-    }
+    const nextSub: VocabSubTab = mode === 'placement' ? 'placement' : 'study';
+    const nextMode: FlashcardMode = mode === 'placement' ? studyMode : mode;
+    setVocabSubTab(nextSub);
+    setStudyMode(nextMode);
     setTab('learn');
+    pushNav({ tab: 'learn', vocabSubTab: nextSub, studyMode: nextMode, hasTask: false });
   };
 
   const handleLaunchMilestone = (milestone: Milestone, nextUnitId?: string) => {
     setActiveTask({ milestone, nextUnitId });
     setVocabSubTab('study');
     setTab('learn');
+    pushNav({ tab: 'learn', vocabSubTab: 'study', studyMode, hasTask: true });
   };
 
   const handleTestOutUnit = (unit: RoadmapUnit) => {
@@ -76,6 +117,7 @@ export function App() {
     });
     setVocabSubTab('study');
     setTab('learn');
+    pushNav({ tab: 'learn', vocabSubTab: 'study', studyMode, hasTask: true });
   };
 
   const handleInstall = async () => {
@@ -93,23 +135,39 @@ export function App() {
   }
 
   const lang = profile.lang;
+  const showBackBtn = Boolean(activeTask) || tab !== 'home';
+  const BackIcon = lang === 'he' ? ArrowRight : ArrowLeft;
 
   return (
     <div className="app-shell">
       <header className="top-bar">
-        <button
-          id="btn-brand-home"
-          type="button"
-          className="brand"
-          onClick={() => {
-            setActiveTask(null);
-            setTab('home');
-          }}
-          aria-label={t(lang, 'backToHome')}
-        >
-          <span className="brand-mark">A</span>
-          <span className="en-text">{t(lang, 'appName')}</span>
-        </button>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+          {showBackBtn && (
+            <button
+              id="btn-nav-back"
+              type="button"
+              className="icon-btn"
+              style={{ width: 34, height: 34 }}
+              aria-label={t(lang, 'backToHome')}
+              onClick={() => window.history.back()}
+            >
+              <BackIcon size={18} />
+            </button>
+          )}
+          <button
+            id="btn-brand-home"
+            type="button"
+            className="brand"
+            onClick={() => {
+              setActiveTask(null);
+              setTab('home');
+            }}
+            aria-label={t(lang, 'backToHome')}
+          >
+            <span className="brand-mark">A</span>
+            <span className="en-text">{t(lang, 'appName')}</span>
+          </button>
+        </div>
         <div className="top-actions">
           <button
             id="btn-toggle-lang"
@@ -178,14 +236,7 @@ export function App() {
         {tab === 'me' && <ProfileView />}
       </main>
 
-      <BottomNav
-        active={tab}
-        lang={lang}
-        onChange={(next) => {
-          setActiveTask(null);
-          setTab(next);
-        }}
-      />
+      <BottomNav active={tab} lang={lang} onChange={navigateTab} />
     </div>
   );
 }

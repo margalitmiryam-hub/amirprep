@@ -29,6 +29,25 @@ export function PracticeHub() {
   const [mistakeIds, setMistakeIds] = useState<string[]>([]);
   const [solvedCount, setSolvedCount] = useState(0);
 
+  const startDrill = (drill: ActiveDrill) => {
+    window.history.pushState({ amirprep: 'practice-drill' }, '');
+    setActiveDrill(drill);
+  };
+
+  const exitDrill = () => {
+    setActiveDrill(null);
+  };
+
+  useEffect(() => {
+    const onPop = () => {
+      if (activeDrill) {
+        setActiveDrill(null);
+      }
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, [activeDrill]);
+
   const loadStats = async () => {
     const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.count()]);
     setMistakeIds(mistakes.map((m) => m.qid));
@@ -46,7 +65,7 @@ export function PracticeHub() {
         mode={activeDrill.mode}
         title={activeDrill.title}
         timeLimitSec={activeDrill.timeLimitSec}
-        onExit={() => setActiveDrill(null)}
+        onExit={exitDrill}
       />
     );
   }
@@ -71,7 +90,7 @@ export function PracticeHub() {
           type="button"
           className="action-card primary-action"
           onClick={() =>
-            setActiveDrill({
+            startDrill({
               questions: sampleRandom(SC_QUESTIONS, 4),
               mode: 'timed',
               title: t(lang, 'scTimedTitle'),
@@ -96,7 +115,7 @@ export function PracticeHub() {
           type="button"
           className="action-card"
           onClick={() =>
-            setActiveDrill({
+            startDrill({
               questions: sampleRandom(SC_QUESTIONS, 10),
               mode: 'learn',
               title: t(lang, 'scLearnTitle'),
@@ -121,7 +140,7 @@ export function PracticeHub() {
             type="button"
             className="action-card"
             onClick={() =>
-              setActiveDrill({
+              startDrill({
                 questions: mistakeQuestions.slice(0, 10),
                 mode: 'learn',
                 title: t(lang, 'mistakesDeckTitle'),
