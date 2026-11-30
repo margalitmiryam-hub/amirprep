@@ -214,6 +214,15 @@ export function FlashcardSession({ mode, onExit }: FlashcardSessionProps) {
                 {current.exampleHe && <span className="example-he">{current.exampleHe}</span>}
               </div>
 
+              {current.note && (
+                <div
+                  className="example-box"
+                  style={{ background: 'var(--amber-soft)', border: '1px solid color-mix(in srgb, var(--amber) 30%, transparent)' }}
+                >
+                  <span style={{ fontSize: '0.84rem' }}>💡 {current.note}</span>
+                </div>
+              )}
+
               <div className="meta-chips">
                 {current.root && (
                   <span className="meta-chip">

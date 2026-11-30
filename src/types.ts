@@ -11,6 +11,7 @@ export interface Word {
   root?: string;
   synonyms?: string[];
   antonyms?: string[];
+  note?: string;
   tags: string[];
   isCustom?: boolean;
 }

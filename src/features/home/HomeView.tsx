@@ -27,8 +27,9 @@ export function HomeView({
   const masteredCount = Object.values(cards).filter((c) => cardStatus(c) === 'mastered').length;
   const myWordsCount = Object.values(cards).filter((c) => c.inMyWords).length;
   const newRemainingToday = Math.max(0, profile.dailyNewGoal - todayLog.newLearned);
-  const dailyTargetTotal = profile.dailyNewGoal + Math.min(dueCount, profile.dailyReviewGoal);
+  const dailyTarget = profile.dailyNewGoal;
   const dailyDone = todayLog.reviews;
+  const goalReached = dailyDone >= dailyTarget;
 
   return (
     <>
@@ -54,13 +55,19 @@ export function HomeView({
         <div>
           <h1 className="hero-title">{t(lang, 'greeting')}</h1>
           <p className="muted" style={{ margin: '0 0 8px' }}>{t(lang, 'tagline')}</p>
-          <span className="badge-level">
-            {todayLog.reviews} / {Math.max(profile.dailyNewGoal, dailyTargetTotal)} {t(lang, 'dailyGoal')}
+          <span
+            className="badge-level"
+            style={goalReached ? { background: 'var(--green-soft)', color: 'var(--green)' } : undefined}
+          >
+            {goalReached ? `✓ ${t(lang, 'dailyGoalDone')} ` : `${t(lang, 'dailyGoal')}: `}
+            <span className="en-text">
+              {Math.min(dailyDone, dailyTarget)}/{dailyTarget}
+            </span>
           </span>
         </div>
         <ProgressRing
           value={dailyDone}
-          max={Math.max(profile.dailyNewGoal, dailyTargetTotal)}
+          max={dailyTarget}
           label={t(lang, 'dailyGoal')}
         />
       </section>

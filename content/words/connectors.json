@@ -8,9 +8,19 @@
     "example": "The sample size was small; however, the psychological findings were statistically significant.",
     "exampleHe": "גודל המדגם היה קטן; עם זאת, הממצאים הפסיכולוגיים היו מובהקים סטטיסטית.",
     "root": "how + ever",
-    "synonyms": ["nevertheless", "yet", "nonetheless"],
-    "antonyms": ["therefore", "consequently"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "nevertheless",
+      "yet",
+      "nonetheless"
+    ],
+    "antonyms": [
+      "therefore",
+      "consequently"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0002",
@@ -21,9 +31,18 @@
     "example": "Short-term memory holds information briefly, whereas long-term memory can store it for decades.",
     "exampleHe": "זיכרון לטווח קצר מחזיק מידע לזמן קצר, ואילו זיכרון לטווח ארוך יכול לאחסן אותו לעשורים.",
     "root": "where + as",
-    "synonyms": ["while", "in contrast"],
-    "antonyms": ["similarly", "likewise"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "while",
+      "in contrast"
+    ],
+    "antonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0003",
@@ -34,9 +53,19 @@
     "example": "The therapy required months of effort; nevertheless, most patients reported lasting relief.",
     "exampleHe": "הטיפול דרש חודשים של מאמץ; אף על פי כן, רוב המטופלים דיווחו על הקלה מתמשכת.",
     "root": "never + the + less",
-    "synonyms": ["nonetheless", "however", "even so"],
-    "antonyms": ["therefore", "accordingly"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "nonetheless",
+      "however",
+      "even so"
+    ],
+    "antonyms": [
+      "therefore",
+      "accordingly"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0004",
@@ -47,9 +76,19 @@
     "example": "The experiment had minor limitations; nonetheless, its conclusions remain widely accepted.",
     "exampleHe": "לניסוי היו מגבלות קלות; עם זאת, מסקנותיו נותרות מקובלות באופן נרחב.",
     "root": "none + the + less",
-    "synonyms": ["nevertheless", "still", "however"],
-    "antonyms": ["hence", "thus"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "nevertheless",
+      "still",
+      "however"
+    ],
+    "antonyms": [
+      "hence",
+      "thus"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0005",
@@ -60,8 +99,14 @@
     "example": "The cognitive decline was measurable, albeit very gradual over the five-year period.",
     "exampleHe": "הירידה הקוגניטיבית הייתה מדידה, אם כי הדרגתית מאוד לאורך תקופת חמש השנים.",
     "root": "all + be + it",
-    "synonyms": ["although", "though"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "although",
+      "though"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0006",
@@ -72,9 +117,19 @@
     "example": "Notwithstanding early skepticism, neuroplasticity is now a cornerstone of modern neuroscience.",
     "exampleHe": "על אף הספקנות המוקדמת, גמישות מוחית היא כיום אבן יסוד במדעי המוח המודרניים.",
     "root": "not + with + standing",
-    "synonyms": ["despite", "in spite of", "regardless of"],
-    "antonyms": ["due to", "because of"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "despite",
+      "in spite of",
+      "regardless of"
+    ],
+    "antonyms": [
+      "due to",
+      "because of"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0007",
@@ -85,9 +140,18 @@
     "example": "Chronic stress impairs memory; conversely, regular aerobic exercise enhances cognitive function.",
     "exampleHe": "לחץ כרוני פוגע בזיכרון; לעומת זאת, פעילות אירובית סדירה משפרת את התפקוד הקוגניטיבי.",
     "root": "con- (together) + vers (turn) + -ly",
-    "synonyms": ["on the contrary", "in contrast"],
-    "antonyms": ["similarly", "likewise"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "on the contrary",
+      "in contrast"
+    ],
+    "antonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0008",
@@ -97,9 +161,18 @@
     "level": 2,
     "example": "Bilingualism does not confuse young children; on the contrary, it strengthens executive control.",
     "exampleHe": "דו-לשוניות אינה מבלבלת ילדים צעירים; להיפך, היא מחזקת את השליטה הניהולית.",
-    "synonyms": ["conversely", "in contrast"],
-    "antonyms": ["similarly", "likewise"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "conversely",
+      "in contrast"
+    ],
+    "antonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0009",
@@ -110,9 +183,18 @@
     "example": "Despite the lack of sleep, the participants completed the reaction-time task accurately.",
     "exampleHe": "למרות המחסור בשינה, המשתתפים השלימו את משימת זמן התגובה במדויק.",
     "root": "de- + specere (look down on)",
-    "synonyms": ["in spite of", "notwithstanding"],
-    "antonyms": ["because of", "due to"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "in spite of",
+      "notwithstanding"
+    ],
+    "antonyms": [
+      "because of",
+      "due to"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0010",
@@ -122,9 +204,18 @@
     "level": 1,
     "example": "In spite of strict controls, several confounding variables affected the survey results.",
     "exampleHe": "למרות הבקרה הקפדנית, כמה משתנים מתערבים השפיעו על תוצאות הסקר.",
-    "synonyms": ["despite", "notwithstanding"],
-    "antonyms": ["owing to", "due to"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "despite",
+      "notwithstanding"
+    ],
+    "antonyms": [
+      "owing to",
+      "due to"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0011",
@@ -135,9 +226,19 @@
     "example": "Although the hypothesis seemed plausible, the longitudinal data failed to support it.",
     "exampleHe": "למרות שההשערה נראתה סבירה, נתוני מחקר האורך לא תמכו בה.",
     "root": "all + though",
-    "synonyms": ["even though", "though", "albeit"],
-    "antonyms": ["because", "since"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "even though",
+      "though",
+      "albeit"
+    ],
+    "antonyms": [
+      "because",
+      "since"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0012",
@@ -147,9 +248,18 @@
     "level": 1,
     "example": "Participants conformed to the group answer even though they knew it was incorrect.",
     "exampleHe": "המשתתפים נכנעו לתשובת הקבוצה אף על פי שידעו שהיא שגויה.",
-    "synonyms": ["although", "though"],
-    "antonyms": ["since", "given that"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "although",
+      "though"
+    ],
+    "antonyms": [
+      "since",
+      "given that"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0013",
@@ -159,9 +269,17 @@
     "level": 1,
     "example": "The researchers measured brain activity directly rather than relying on self-reports.",
     "exampleHe": "החוקרים מדדו את פעילות המוח ישירות במקום להסתמך על דיווח עצמי.",
-    "synonyms": ["instead of"],
-    "antonyms": ["as well as", "in addition to"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "instead of"
+    ],
+    "antonyms": [
+      "as well as",
+      "in addition to"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0014",
@@ -171,21 +289,40 @@
     "level": 1,
     "example": "Instead of punishing errors, the behavioral program rewarded incremental progress.",
     "exampleHe": "במקום להעניש על טעויות, התוכנית ההתנהגותית תגמלה התקדמות הדרגתית.",
-    "synonyms": ["rather than"],
-    "antonyms": ["in addition to", "as well as"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "rather than"
+    ],
+    "antonyms": [
+      "in addition to",
+      "as well as"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0015",
     "en": "yet",
-    "he": "ועם זאת / אולם",
+    "he": "ועם זאת / אולם (קישור) · עדיין (בשלילה/שאלה)",
     "pos": "conn",
     "level": 1,
     "example": "The theory is over a century old, yet it still shapes clinical practice today.",
     "exampleHe": "התיאוריה בת יותר ממאה שנה, ועם זאת היא עדיין מעצבת את הפרקטיקה הקלינית כיום.",
-    "synonyms": ["however", "still", "nevertheless"],
-    "antonyms": ["therefore", "so"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "however",
+      "still",
+      "nevertheless"
+    ],
+    "antonyms": [
+      "therefore",
+      "so"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ],
+    "note": "שתי משמעויות חשובות לאמירנט: 1) כמילת קישור בין משפטים = אולם/ועם זאת (The test was hard, yet she passed). 2) בסוף משפט שלילה או שאלה = עדיין (I haven't finished yet)."
   },
   {
     "id": "w_0016",
@@ -195,8 +332,16 @@
     "level": 1,
     "example": "While genetics plays a major role in temperament, environmental factors are equally influential.",
     "exampleHe": "בעוד שלגנטיקה יש תפקיד מרכזי במזג, גורמים סביבתיים משפיעים באותה מידה.",
-    "synonyms": ["whereas", "although"],
-    "tags": ["connector", "contrast", "time"]
+    "synonyms": [
+      "whereas",
+      "although"
+    ],
+    "tags": [
+      "connector",
+      "contrast",
+      "time"
+    ],
+    "note": "שתי משמעויות: 1) ניגוד = בעוד ש-/לעומת זאת (נפוץ מאוד באמירנט). 2) זמן = בזמן ש-."
   },
   {
     "id": "w_0017",
@@ -206,9 +351,18 @@
     "level": 1,
     "example": "Group A showed rapid improvement; in contrast, the control group remained unchanged.",
     "exampleHe": "קבוצה א' הציגה שיפור מהיר; בניגוד לכך, קבוצת הביקורת נותרה ללא שינוי.",
-    "synonyms": ["conversely", "on the other hand"],
-    "antonyms": ["similarly", "likewise"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "conversely",
+      "on the other hand"
+    ],
+    "antonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0018",
@@ -218,9 +372,18 @@
     "level": 1,
     "example": "Online surveys reach large populations; on the other hand, they often suffer from selection bias.",
     "exampleHe": "סקרים מקוונים מגיעים לאוכלוסיות גדולות; מצד שני, הם סובלים לעיתים קרובות מהטיית בחירה.",
-    "synonyms": ["in contrast", "conversely"],
-    "antonyms": ["similarly", "likewise"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "in contrast",
+      "conversely"
+    ],
+    "antonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0019",
@@ -231,9 +394,18 @@
     "example": "Regardless of cultural background, humans recognize basic facial expressions of fear and joy.",
     "exampleHe": "ללא קשר לרקע תרבותי, בני אדם מזהים הבעות פנים בסיסיות של פחד ושמחה.",
     "root": "regard + -less (without)",
-    "synonyms": ["despite", "notwithstanding"],
-    "antonyms": ["depending on", "due to"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "despite",
+      "notwithstanding"
+    ],
+    "antonyms": [
+      "depending on",
+      "due to"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0020",
@@ -244,9 +416,17 @@
     "example": "Unlike classical conditioning, operant conditioning focuses on voluntary behaviors and consequences.",
     "exampleHe": "שלא כמו התניה קלאסית, התניה אופרנטית מתמקדת בהתנהגויות רצוניות ובתוצאותיהן.",
     "root": "un- (not) + like",
-    "synonyms": ["in contrast to"],
-    "antonyms": ["like", "similarly"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "in contrast to"
+    ],
+    "antonyms": [
+      "like",
+      "similarly"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0021",
@@ -256,9 +436,19 @@
     "level": 2,
     "example": "The correlation between the two variables was weak; even so, it warranted further investigation.",
     "exampleHe": "המתאם בין שני המשתנים היה חלש; אף על פי כן, הוא הצדיק חקירה נוספת.",
-    "synonyms": ["nevertheless", "nonetheless", "still"],
-    "antonyms": ["therefore", "consequently"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "nevertheless",
+      "nonetheless",
+      "still"
+    ],
+    "antonyms": [
+      "therefore",
+      "consequently"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0022",
@@ -268,9 +458,18 @@
     "level": 1,
     "example": "The medication has mild side effects; still, physicians prescribe it for severe anxiety.",
     "exampleHe": "לתרופה יש תופעות לוואי קלות; בכל זאת, רופאים רושמים אותה לחרדה חמורה.",
-    "synonyms": ["yet", "nevertheless", "even so"],
-    "antonyms": ["therefore"],
-    "tags": ["connector", "contrast"]
+    "synonyms": [
+      "yet",
+      "nevertheless",
+      "even so"
+    ],
+    "antonyms": [
+      "therefore"
+    ],
+    "tags": [
+      "connector",
+      "contrast"
+    ]
   },
   {
     "id": "w_0023",
@@ -281,9 +480,19 @@
     "example": "The experiment lacked a control group; therefore, no causal claim can be made.",
     "exampleHe": "הניסוי חסר קבוצת ביקורת; לכן, לא ניתן לטעון טענה סיבתית.",
     "root": "there + fore",
-    "synonyms": ["consequently", "thus", "hence"],
-    "antonyms": ["however", "nevertheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "consequently",
+      "thus",
+      "hence"
+    ],
+    "antonyms": [
+      "however",
+      "nevertheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0024",
@@ -294,9 +503,19 @@
     "example": "Funding for the laboratory was cut; consequently, the longitudinal study was postponed.",
     "exampleHe": "המימון למעבדה קוצץ; כתוצאה מכך, מחקר האורך נדחה.",
     "root": "con- (with) + sequ (follow) + -ent + -ly",
-    "synonyms": ["therefore", "as a result", "accordingly"],
-    "antonyms": ["nevertheless", "nonetheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "as a result",
+      "accordingly"
+    ],
+    "antonyms": [
+      "nevertheless",
+      "nonetheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0025",
@@ -306,9 +525,18 @@
     "level": 2,
     "example": "The brain consumes roughly twenty percent of the body's energy, hence its sensitivity to oxygen loss.",
     "exampleHe": "המוח צורך כעשרים אחוז מהאנרגיה של הגוף, ומכאן רגישותו למחסור בחמצן.",
-    "synonyms": ["therefore", "thus", "consequently"],
-    "antonyms": ["however"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "thus",
+      "consequently"
+    ],
+    "antonyms": [
+      "however"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0026",
@@ -318,9 +546,18 @@
     "level": 2,
     "example": "The participants were randomly assigned to groups, thus minimizing selection bias.",
     "exampleHe": "המשתתפים שובצו באקראי לקבוצות, ובאופן זה צומצמה הטיית הבחירה.",
-    "synonyms": ["therefore", "hence", "thereby"],
-    "antonyms": ["however"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "hence",
+      "thereby"
+    ],
+    "antonyms": [
+      "however"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0027",
@@ -331,9 +568,17 @@
     "example": "The preliminary results were inconclusive; accordingly, the researchers revised their protocol.",
     "exampleHe": "התוצאות הראשוניות לא היו חד-משמעיות; בהתאם לכך, החוקרים עדכנו את הפרוטוקול שלהם.",
     "root": "ad- (to) + cord (heart/agreement) + -ingly",
-    "synonyms": ["therefore", "consequently"],
-    "antonyms": ["nevertheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "consequently"
+    ],
+    "antonyms": [
+      "nevertheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0028",
@@ -343,9 +588,19 @@
     "level": 1,
     "example": "The delay in language acquisition was partly due to untreated hearing loss.",
     "exampleHe": "העיכוב ברכישת השפה נבע בחלקו מאובדן שמיעה שלא טופל.",
-    "synonyms": ["owing to", "because of", "on account of"],
-    "antonyms": ["despite", "in spite of"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "owing to",
+      "because of",
+      "on account of"
+    ],
+    "antonyms": [
+      "despite",
+      "in spite of"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0029",
@@ -355,9 +610,19 @@
     "level": 2,
     "example": "Owing to recent advances in neuroimaging, scientists can observe real-time neural networks.",
     "exampleHe": "עקב ההתקדמות האחרונה בדימות מוחי, מדענים יכולים לצפות ברשתות עצביות בזמן אמת.",
-    "synonyms": ["due to", "because of", "on account of"],
-    "antonyms": ["despite", "notwithstanding"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "due to",
+      "because of",
+      "on account of"
+    ],
+    "antonyms": [
+      "despite",
+      "notwithstanding"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0030",
@@ -367,9 +632,18 @@
     "level": 1,
     "example": "Sleep deprivation disrupts prefrontal activity; as a result, decision-making becomes more impulsive.",
     "exampleHe": "מחסור בשינה משבש את הפעילות הקדם-מצחית; כתוצאה מכך, קבלת ההחלטות הופכת לאימפולסיבית יותר.",
-    "synonyms": ["consequently", "therefore", "as a consequence"],
-    "antonyms": ["nevertheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "consequently",
+      "therefore",
+      "as a consequence"
+    ],
+    "antonyms": [
+      "nevertheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0031",
@@ -380,8 +654,14 @@
     "example": "The drug blocks serotonin reuptake, thereby increasing its availability in the synapse.",
     "exampleHe": "התרופה חוסמת ספיגה חוזרת של סרוטונין, ובכך מגדילה את זמינותו בסינפסה.",
     "root": "there + by",
-    "synonyms": ["thus", "consequently"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "thus",
+      "consequently"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0032",
@@ -391,9 +671,21 @@
     "level": 1,
     "example": "Since the data were not normally distributed, the statistician used a nonparametric test.",
     "exampleHe": "מאחר שהנתונים לא התפלגו באופן נורמלי, הסטטיסטיקאי השתמש במבחן א-פרמטרי.",
-    "synonyms": ["because", "as", "given that"],
-    "antonyms": ["although", "even though"],
-    "tags": ["connector", "cause", "time"]
+    "synonyms": [
+      "because",
+      "as",
+      "given that"
+    ],
+    "antonyms": [
+      "although",
+      "even though"
+    ],
+    "tags": [
+      "connector",
+      "cause",
+      "time"
+    ],
+    "note": "שתי משמעויות: 1) סיבה = מאחר ש-/כיוון ש- (נפוץ מאוד באמירנט). 2) זמן = מאז (since 2020)."
   },
   {
     "id": "w_0033",
@@ -403,9 +695,19 @@
     "level": 1,
     "example": "Several participants withdrew from the trial because of scheduling conflicts.",
     "exampleHe": "כמה משתתפים פרשו מהניסוי בגלל התנגשויות בלוח הזמנים.",
-    "synonyms": ["due to", "owing to", "on account of"],
-    "antonyms": ["despite", "in spite of"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "due to",
+      "owing to",
+      "on account of"
+    ],
+    "antonyms": [
+      "despite",
+      "in spite of"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0034",
@@ -416,8 +718,14 @@
     "example": "The model is useful inasmuch as it accurately predicts consumer behavior under uncertainty.",
     "exampleHe": "המודל שימושי במידה שהוא חוזה במדויק התנהגות צרכנים בתנאי אי-ודאות.",
     "root": "in + as + much + as",
-    "synonyms": ["since", "insofar as"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "since",
+      "insofar as"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0035",
@@ -428,8 +736,15 @@
     "example": "Insofar as self-report measures reflect subjective perception, they remain valuable in psychology.",
     "exampleHe": "במידה שמדדי דיווח עצמי משקפים תפיסה סובייקטיבית, הם נותרים בעלי ערך בפסיכולוגיה.",
     "root": "in + so + far + as",
-    "synonyms": ["inasmuch as", "to the extent that"],
-    "tags": ["connector", "cause", "condition"]
+    "synonyms": [
+      "inasmuch as",
+      "to the extent that"
+    ],
+    "tags": [
+      "connector",
+      "cause",
+      "condition"
+    ]
   },
   {
     "id": "w_0036",
@@ -440,9 +755,18 @@
     "example": "Urban noise levels have risen steadily; as a consequence, residents experience higher stress.",
     "exampleHe": "רמות הרעש העירוני עלו בהתמדה; כתוצאה מכך, התושבים חווים רמות לחץ גבוהות יותר.",
     "root": "con- + sequ (follow)",
-    "synonyms": ["consequently", "as a result", "therefore"],
-    "antonyms": ["nevertheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "consequently",
+      "as a result",
+      "therefore"
+    ],
+    "antonyms": [
+      "nevertheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0037",
@@ -452,9 +776,19 @@
     "level": 2,
     "example": "The ethics committee rejected the proposal on account of insufficient privacy safeguards.",
     "exampleHe": "ועדת האתיקה דחתה את ההצעה מחמת אמצעי הגנה לא מספקים על פרטיות.",
-    "synonyms": ["due to", "owing to", "because of"],
-    "antonyms": ["despite", "regardless of"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "due to",
+      "owing to",
+      "because of"
+    ],
+    "antonyms": [
+      "despite",
+      "regardless of"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0038",
@@ -464,9 +798,19 @@
     "level": 2,
     "example": "Given that memory is reconstructive, eyewitness testimony is often unreliable.",
     "exampleHe": "בהינתן שהזיכרון הוא משחזר, עדות ראייה היא לעיתים קרובות לא אמינה.",
-    "synonyms": ["since", "considering that"],
-    "antonyms": ["although", "despite"],
-    "tags": ["connector", "cause", "condition"]
+    "synonyms": [
+      "since",
+      "considering that"
+    ],
+    "antonyms": [
+      "although",
+      "despite"
+    ],
+    "tags": [
+      "connector",
+      "cause",
+      "condition"
+    ]
   },
   {
     "id": "w_0039",
@@ -476,9 +820,18 @@
     "level": 1,
     "example": "Placebo effects can skew clinical outcomes; for this reason, double-blind trials are standard.",
     "exampleHe": "אפקט פלצבו עלול להטות תוצאות קליניות; מסיבה זו, ניסויים כפולי-סמיות הם הסטנדרט.",
-    "synonyms": ["therefore", "consequently", "hence"],
-    "antonyms": ["nevertheless"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "consequently",
+      "hence"
+    ],
+    "antonyms": [
+      "nevertheless"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0040",
@@ -489,8 +842,15 @@
     "example": "All mammals possess a neocortex; dolphins are mammals, ergo they possess a neocortex.",
     "exampleHe": "לכל היונקים יש נאו-קורטקס; דולפינים הם יונקים, לפיכך יש להם נאו-קורטקס.",
     "root": "Latin ergo (therefore)",
-    "synonyms": ["therefore", "hence", "thus"],
-    "tags": ["connector", "cause"]
+    "synonyms": [
+      "therefore",
+      "hence",
+      "thus"
+    ],
+    "tags": [
+      "connector",
+      "cause"
+    ]
   },
   {
     "id": "w_0041",
@@ -501,9 +861,19 @@
     "example": "The intervention reduced depressive symptoms; furthermore, it improved overall sleep quality.",
     "exampleHe": "ההתערבות הפחיתה תסמיני דיכאון; יתר על כן, היא שיפרה את איכות השינה הכללית.",
     "root": "further + more",
-    "synonyms": ["moreover", "in addition", "besides"],
-    "antonyms": ["however", "conversely"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "moreover",
+      "in addition",
+      "besides"
+    ],
+    "antonyms": [
+      "however",
+      "conversely"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0042",
@@ -514,9 +884,19 @@
     "example": "The test is quick to administer; moreover, it demonstrates high cross-cultural validity.",
     "exampleHe": "המבחן מהיר להעברה; יתרה מכך, הוא מציג תוקף בין-תרבותי גבוה.",
     "root": "more + over",
-    "synonyms": ["furthermore", "additionally", "what is more"],
-    "antonyms": ["however", "on the other hand"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "furthermore",
+      "additionally",
+      "what is more"
+    ],
+    "antonyms": [
+      "however",
+      "on the other hand"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0043",
@@ -527,9 +907,19 @@
     "example": "In addition to behavioral measures, the team collected salivary cortisol samples.",
     "exampleHe": "בנוסף למדדים התנהגותיים, הצוות אסף דגימות קורטיזול מהרוק.",
     "root": "ad- (to) + dere (give)",
-    "synonyms": ["furthermore", "moreover", "besides"],
-    "antonyms": ["instead of", "rather than"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "furthermore",
+      "moreover",
+      "besides"
+    ],
+    "antonyms": [
+      "instead of",
+      "rather than"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0044",
@@ -540,9 +930,19 @@
     "example": "Infants respond strongly to their mother's voice; likewise, they recognize rhythmic speech patterns early.",
     "exampleHe": "תינוקות מגיבים בעוצמה לקול אמם; בדומה לכך, הם מזהים דפוסי דיבור קצביים מוקדם.",
     "root": "like + -wise (manner)",
-    "synonyms": ["similarly", "equally", "in the same vein"],
-    "antonyms": ["conversely", "in contrast"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "similarly",
+      "equally",
+      "in the same vein"
+    ],
+    "antonyms": [
+      "conversely",
+      "in contrast"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0045",
@@ -553,9 +953,18 @@
     "example": "Visual illusions reveal perceptual shortcuts; similarly, cognitive biases expose mental heuristics.",
     "exampleHe": "אשליות ראייה חושפות קיצורי דרך תפיסתיים; באופן דומה, הטיות קוגניטיביות חושפות היוריסטיקות מנטליות.",
     "root": "simil (same) + -ar + -ly",
-    "synonyms": ["likewise", "in the same vein"],
-    "antonyms": ["conversely", "in contrast"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "likewise",
+      "in the same vein"
+    ],
+    "antonyms": [
+      "conversely",
+      "in contrast"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0046",
@@ -565,8 +974,15 @@
     "level": 1,
     "example": "Besides genetic predisposition, childhood trauma strongly influences adult resilience.",
     "exampleHe": "מלבד נטייה גנטית, טראומת ילדות משפיעה באופן חזק על חוסן בבגרות.",
-    "synonyms": ["in addition", "furthermore", "moreover"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "in addition",
+      "furthermore",
+      "moreover"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0047",
@@ -577,8 +993,15 @@
     "example": "Additionally, the researchers conducted follow-up interviews six months after treatment.",
     "exampleHe": "נוסף על כך, החוקרים ערכו ראיונות מעקב שישה חודשים לאחר הטיפול.",
     "root": "add + -ition + -al + -ly",
-    "synonyms": ["furthermore", "moreover", "in addition"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "furthermore",
+      "moreover",
+      "in addition"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0048",
@@ -588,9 +1011,18 @@
     "level": 1,
     "example": "Social support improves emotional well-being as well as immune system functioning.",
     "exampleHe": "תמיכה חברתית משפרת את הרווחה הרגשית וכן את תפקוד מערכת החיסון.",
-    "synonyms": ["in addition to", "along with"],
-    "antonyms": ["rather than", "instead of"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "in addition to",
+      "along with"
+    ],
+    "antonyms": [
+      "rather than",
+      "instead of"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0049",
@@ -600,8 +1032,14 @@
     "level": 2,
     "example": "The new curriculum boosted reading scores; what is more, student engagement rose sharply.",
     "exampleHe": "תוכנית הלימודים החדשה העלתה את ציוני הקריאה; יתרה מזאת, מעורבות התלמידים עלתה בחדות.",
-    "synonyms": ["moreover", "furthermore"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "moreover",
+      "furthermore"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0050",
@@ -611,8 +1049,14 @@
     "level": 2,
     "example": "Chronic insomnia causes daytime fatigue, not to mention elevated risks of cardiovascular disease.",
     "exampleHe": "נדודי שינה כרוניים גורמים לעייפות ביום, שלא לדבר על סיכונים מוגברים למחלות לב וכלי דם.",
-    "synonyms": ["let alone", "in addition to"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "let alone",
+      "in addition to"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0051",
@@ -623,9 +1067,17 @@
     "example": "Intrinsic motivation drives persistence; equally, clear feedback sustains learners' confidence.",
     "exampleHe": "מוטיבציה פנימית מניעה התמדה; באותה מידה, משוב ברור משמר את ביטחון הלומדים.",
     "root": "equ (equal) + -al + -ly",
-    "synonyms": ["likewise", "similarly"],
-    "antonyms": ["conversely"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "likewise",
+      "similarly"
+    ],
+    "antonyms": [
+      "conversely"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0052",
@@ -635,9 +1087,18 @@
     "level": 3,
     "example": "Piaget emphasized active exploration; in the same vein, Vygotsky stressed social interaction in learning.",
     "exampleHe": "פיאז'ה הדגיש חקירה פעילה; ברוח דומה, ויגוצקי הדגיש אינטראקציה חברתית בלמידה.",
-    "synonyms": ["similarly", "likewise"],
-    "antonyms": ["in contrast", "conversely"],
-    "tags": ["connector", "addition"]
+    "synonyms": [
+      "similarly",
+      "likewise"
+    ],
+    "antonyms": [
+      "in contrast",
+      "conversely"
+    ],
+    "tags": [
+      "connector",
+      "addition"
+    ]
   },
   {
     "id": "w_0053",
@@ -648,9 +1109,17 @@
     "example": "The findings can be generalized to wider populations, provided that the sample is representative.",
     "exampleHe": "ניתן להכליל את הממצאים לאוכלוסיות רחבות יותר, בתנאי שהמדגם מייצג.",
     "root": "pro- (before) + vid (see)",
-    "synonyms": ["as long as", "on condition that"],
-    "antonyms": ["unless"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "as long as",
+      "on condition that"
+    ],
+    "antonyms": [
+      "unless"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0054",
@@ -660,9 +1129,17 @@
     "level": 1,
     "example": "A scientific claim remains tentative unless independent laboratories can replicate the results.",
     "exampleHe": "טענה מדעית נותרת זמנית אלא אם כן מעבדות עצמאיות יכולות לשחזר את התוצאות.",
-    "synonyms": ["except if"],
-    "antonyms": ["provided that", "if"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "except if"
+    ],
+    "antonyms": [
+      "provided that",
+      "if"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0055",
@@ -673,8 +1150,13 @@
     "example": "Researchers must obtain informed consent; otherwise, the study violates ethical guidelines.",
     "exampleHe": "חוקרים חייבים לקבל הסכמה מדעת; אחרת, המחקר מפר הנחיות אתיות.",
     "root": "other + -wise (manner)",
-    "synonyms": ["or else"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "or else"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0056",
@@ -684,9 +1166,17 @@
     "level": 1,
     "example": "As long as participants remain anonymous, they tend to answer sensitive questions more honestly.",
     "exampleHe": "כל עוד המשתתפים נשארים אנונימיים, הם נוטים לענות על שאלות רגישות בכנות רבה יותר.",
-    "synonyms": ["provided that", "on condition that"],
-    "antonyms": ["unless"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "provided that",
+      "on condition that"
+    ],
+    "antonyms": [
+      "unless"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0057",
@@ -697,8 +1187,14 @@
     "example": "Assuming that environmental conditions stay constant, the species should recover within a decade.",
     "exampleHe": "בהנחה שתנאי הסביבה יישארו קבועים, המין אמור להתאושש בתוך עשור.",
     "root": "ad- (to) + sumere (take)",
-    "synonyms": ["supposing", "provided that"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "supposing",
+      "provided that"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0058",
@@ -708,8 +1204,13 @@
     "level": 1,
     "example": "The lab recorded backup audio in case the primary microphone malfunctioned during interviews.",
     "exampleHe": "המעבדה הקליטה שמע גיבוי למקרה שהמיקרופון הראשי יתקלקל במהלך הראיונות.",
-    "synonyms": ["in the event that"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "in the event that"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0059",
@@ -719,9 +1220,17 @@
     "level": 2,
     "example": "The hospital granted access to medical records on condition that all patient names were removed.",
     "exampleHe": "בית החולים העניק גישה לתיקים רפואיים בתנאי שכל שמות המטופלים יוסרו.",
-    "synonyms": ["provided that", "as long as"],
-    "antonyms": ["regardless of"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "provided that",
+      "as long as"
+    ],
+    "antonyms": [
+      "regardless of"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0060",
@@ -731,8 +1240,14 @@
     "level": 3,
     "example": "Barring unforeseen technical delays, the clinical trial will conclude by early autumn.",
     "exampleHe": "למעט עיכובים טכניים בלתי צפויים, הניסוי הקליני יסתיים בתחילת הסתיו.",
-    "synonyms": ["except for", "unless"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "except for",
+      "unless"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0061",
@@ -743,8 +1258,14 @@
     "example": "Supposing the hypothesis is correct, how would it explain the anomaly in older adults?",
     "exampleHe": "נניח שההשערה נכונה, כיצד היא תסביר את החריגה אצל מבוגרים יותר?",
     "root": "sub- (under) + ponere (place)",
-    "synonyms": ["assuming that", "if"],
-    "tags": ["connector", "condition"]
+    "synonyms": [
+      "assuming that",
+      "if"
+    ],
+    "tags": [
+      "connector",
+      "condition"
+    ]
   },
   {
     "id": "w_0062",
@@ -754,8 +1275,14 @@
     "level": 1,
     "example": "Even if a correlation is very strong, it does not automatically prove causation.",
     "exampleHe": "גם אם מתאם הוא חזק מאוד, הוא אינו מוכיח אוטומטית סיבתיות.",
-    "synonyms": ["regardless of whether"],
-    "tags": ["connector", "condition", "contrast"]
+    "synonyms": [
+      "regardless of whether"
+    ],
+    "tags": [
+      "connector",
+      "condition",
+      "contrast"
+    ]
   },
   {
     "id": "w_0063",
@@ -766,8 +1293,14 @@
     "example": "The placebo group improved; indeed, their brain scans showed genuine changes in pain centers.",
     "exampleHe": "קבוצת הפלצבו השתפרה; אכן, סריקות המוח שלהם הראו שינויים אמיתיים במרכזי הכאב.",
     "root": "in + deed",
-    "synonyms": ["in fact", "truly"],
-    "tags": ["connector", "emphasis"]
+    "synonyms": [
+      "in fact",
+      "truly"
+    ],
+    "tags": [
+      "connector",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0064",
@@ -778,8 +1311,16 @@
     "example": "Several cognitive abilities decline with age, notably processing speed and working memory.",
     "exampleHe": "כמה יכולות קוגניטיביות פוחתות עם הגיל, במיוחד מהירות עיבוד וזיכרון עבודה.",
     "root": "not (mark/know) + -able + -ly",
-    "synonyms": ["in particular", "specifically", "especially"],
-    "tags": ["connector", "emphasis", "example"]
+    "synonyms": [
+      "in particular",
+      "specifically",
+      "especially"
+    ],
+    "tags": [
+      "connector",
+      "emphasis",
+      "example"
+    ]
   },
   {
     "id": "w_0065",
@@ -790,9 +1331,20 @@
     "example": "The study examined adolescent risk-taking, specifically how peer presence alters impulse control.",
     "exampleHe": "המחקר בחן נטילת סיכונים אצל מתבגרים, ובאופן ספציפי כיצד נוכחות עמיתים משנה שליטה בדחפים.",
     "root": "spec (kind/look) + -ific + -ally",
-    "synonyms": ["namely", "in particular", "notably"],
-    "antonyms": ["generally", "broadly"],
-    "tags": ["connector", "example", "emphasis"]
+    "synonyms": [
+      "namely",
+      "in particular",
+      "notably"
+    ],
+    "antonyms": [
+      "generally",
+      "broadly"
+    ],
+    "tags": [
+      "connector",
+      "example",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0066",
@@ -803,8 +1355,14 @@
     "example": "Two neurotransmitters were closely monitored, namely dopamine and norepinephrine.",
     "exampleHe": "שני מוליכים עצביים נוטרו מקרוב, דהיינו דופמין ונוראפינפרין.",
     "root": "name + -ly",
-    "synonyms": ["specifically", "that is to say"],
-    "tags": ["connector", "example"]
+    "synonyms": [
+      "specifically",
+      "that is to say"
+    ],
+    "tags": [
+      "connector",
+      "example"
+    ]
   },
   {
     "id": "w_0067",
@@ -814,8 +1372,14 @@
     "level": 1,
     "example": "Contextual cues aid recall; for instance, returning to a childhood home often triggers forgotten memories.",
     "exampleHe": "רמזים הקשריים מסייעים לשליפה; למשל, חזרה לבית הילדות מעוררת לעיתים קרובות זיכרונות נשכחים.",
-    "synonyms": ["for example", "such as"],
-    "tags": ["connector", "example"]
+    "synonyms": [
+      "for example",
+      "such as"
+    ],
+    "tags": [
+      "connector",
+      "example"
+    ]
   },
   {
     "id": "w_0068",
@@ -825,9 +1389,19 @@
     "level": 1,
     "example": "Sleep supports learning; in particular, deep sleep consolidates newly acquired factual memories.",
     "exampleHe": "שינה תומכת בלמידה; בפרט, שינה עמוקה מגבשת זיכרונות עובדתיים שנרכשו לאחרונה.",
-    "synonyms": ["specifically", "notably", "especially"],
-    "antonyms": ["in general"],
-    "tags": ["connector", "emphasis", "example"]
+    "synonyms": [
+      "specifically",
+      "notably",
+      "especially"
+    ],
+    "antonyms": [
+      "in general"
+    ],
+    "tags": [
+      "connector",
+      "emphasis",
+      "example"
+    ]
   },
   {
     "id": "w_0069",
@@ -837,8 +1411,14 @@
     "level": 1,
     "example": "Multitasking seems efficient; in fact, rapid task-switching slows down performance and increases errors.",
     "exampleHe": "ריבוי משימות נראה יעיל; למעשה, מעבר מהיר בין משימות מאט את הביצוע ומגביר טעויות.",
-    "synonyms": ["indeed", "actually"],
-    "tags": ["connector", "emphasis"]
+    "synonyms": [
+      "indeed",
+      "actually"
+    ],
+    "tags": [
+      "connector",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0070",
@@ -848,8 +1428,14 @@
     "level": 1,
     "example": "The findings are correlational; in other words, we cannot be sure which factor caused the other.",
     "exampleHe": "הממצאים הם מתאמיים; במילים אחרות, איננו יכולים להיות בטוחים איזה גורם גרם לאחר.",
-    "synonyms": ["that is to say", "namely"],
-    "tags": ["connector", "emphasis"]
+    "synonyms": [
+      "that is to say",
+      "namely"
+    ],
+    "tags": [
+      "connector",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0071",
@@ -859,8 +1445,14 @@
     "level": 2,
     "example": "The measure showed high reliability, that is to say, it produced consistent scores across repeated tests.",
     "exampleHe": "המדד הציג מהימנות גבוהה, כלומר, הוא הפיק ציונים עקביים במבחנים חוזרים.",
-    "synonyms": ["in other words", "namely"],
-    "tags": ["connector", "emphasis"]
+    "synonyms": [
+      "in other words",
+      "namely"
+    ],
+    "tags": [
+      "connector",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0072",
@@ -870,8 +1462,14 @@
     "level": 2,
     "example": "Effective therapy requires training, structure, and, above all, a trusting alliance with the client.",
     "exampleHe": "טיפול יעיל דורש הכשרה, מבנה, ומעל לכל, ברית של אמון עם המטופל.",
-    "synonyms": ["most importantly", "primarily"],
-    "tags": ["connector", "emphasis"]
+    "synonyms": [
+      "most importantly",
+      "primarily"
+    ],
+    "tags": [
+      "connector",
+      "emphasis"
+    ]
   },
   {
     "id": "w_0073",
@@ -881,8 +1479,15 @@
     "level": 1,
     "example": "Environmental stressors, such as poverty and chronic noise, can impair early cognitive development.",
     "exampleHe": "גורמי לחץ סביבתיים, כגון עוני ורעש כרוני, עלולים לפגוע בהתפתחות קוגניטיבית מוקדמת.",
-    "synonyms": ["for instance", "for example", "like"],
-    "tags": ["connector", "example"]
+    "synonyms": [
+      "for instance",
+      "for example",
+      "like"
+    ],
+    "tags": [
+      "connector",
+      "example"
+    ]
   },
   {
     "id": "w_0074",
@@ -893,8 +1498,16 @@
     "example": "In essence, the dual-process theory argues that humans rely on both fast intuition and slow reasoning.",
     "exampleHe": "במהותה, תיאוריית העיבוד הכפול טוענת שבני אדם מסתמכים הן על אינטואיציה מהירה והן על חשיבה איטית.",
     "root": "ess (be) + -ence",
-    "synonyms": ["essentially", "fundamentally", "in other words"],
-    "tags": ["connector", "emphasis", "summary"]
+    "synonyms": [
+      "essentially",
+      "fundamentally",
+      "in other words"
+    ],
+    "tags": [
+      "connector",
+      "emphasis",
+      "summary"
+    ]
   },
   {
     "id": "w_0075",
@@ -905,9 +1518,19 @@
     "example": "The participants viewed a brief video and were subsequently asked to recall specific details.",
     "exampleHe": "המשתתפים צפו בסרטון קצר ולאחר מכן התבקשו להיזכר בפרטים ספציפיים.",
     "root": "sub- (after) + sequ (follow) + -ent + -ly",
-    "synonyms": ["thereafter", "afterward", "later"],
-    "antonyms": ["previously", "initially"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "thereafter",
+      "afterward",
+      "later"
+    ],
+    "antonyms": [
+      "previously",
+      "initially"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0076",
@@ -918,8 +1541,15 @@
     "example": "The experimental group received cognitive training; meanwhile, the control group read neutral articles.",
     "exampleHe": "קבוצת הניסוי קיבלה אימון קוגניטיבי; בינתיים, קבוצת הביקורת קראה מאמרים ניטרליים.",
     "root": "mean (middle) + while (time)",
-    "synonyms": ["simultaneously", "concurrently", "in the meantime"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "simultaneously",
+      "concurrently",
+      "in the meantime"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0077",
@@ -930,9 +1560,18 @@
     "example": "Two auditory tones were presented simultaneously to test selective attention.",
     "exampleHe": "שני צלילים שמיעתיים הוצגו בו-זמנית כדי לבחון קשב סלקטיבי.",
     "root": "simul (at the same time) + -aneous + -ly",
-    "synonyms": ["concurrently", "at the same time"],
-    "antonyms": ["subsequently", "sequentially"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "concurrently",
+      "at the same time"
+    ],
+    "antonyms": [
+      "subsequently",
+      "sequentially"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0078",
@@ -943,9 +1582,19 @@
     "example": "Initially, the researchers hypothesized that reward size alone would determine motivation.",
     "exampleHe": "בתחילה, החוקרים שיערו שגודל התגמול לבדו יקבע את המוטיבציה.",
     "root": "in- + it (go/begin) + -ial + -ly",
-    "synonyms": ["at first", "originally"],
-    "antonyms": ["ultimately", "eventually", "finally"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "at first",
+      "originally"
+    ],
+    "antonyms": [
+      "ultimately",
+      "eventually",
+      "finally"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0079",
@@ -956,9 +1605,20 @@
     "example": "Several competing explanations were tested, and the biological model ultimately proved most accurate.",
     "exampleHe": "כמה הסברים מתחרים נבדקו, והמודל הביולוגי הוכח בסופו של דבר כמדויק ביותר.",
     "root": "ultim (last/farthest) + -ate + -ly",
-    "synonyms": ["eventually", "finally", "in the end"],
-    "antonyms": ["initially", "originally"],
-    "tags": ["connector", "time", "summary"]
+    "synonyms": [
+      "eventually",
+      "finally",
+      "in the end"
+    ],
+    "antonyms": [
+      "initially",
+      "originally"
+    ],
+    "tags": [
+      "connector",
+      "time",
+      "summary"
+    ]
   },
   {
     "id": "w_0080",
@@ -969,9 +1629,18 @@
     "example": "With repeated exposure, the phobic response eventually weakened and disappeared.",
     "exampleHe": "עם חשיפה חוזרת, התגובה הפובית נחלשה לבסוף ונעלמה.",
     "root": "e- (out) + vent (come) + -ual + -ly",
-    "synonyms": ["ultimately", "finally"],
-    "antonyms": ["initially", "immediately"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "ultimately",
+      "finally"
+    ],
+    "antonyms": [
+      "initially",
+      "immediately"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0081",
@@ -982,9 +1651,18 @@
     "example": "The new imaging technique revealed neural pathways that had previously gone undetected.",
     "exampleHe": "טכניקת הדימות החדשה חשפה מסלולים עצביים שקודם לכן לא זוהו.",
     "root": "pre- (before) + vi (way) + -ous + -ly",
-    "synonyms": ["formerly", "earlier"],
-    "antonyms": ["subsequently", "thereafter"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "formerly",
+      "earlier"
+    ],
+    "antonyms": [
+      "subsequently",
+      "thereafter"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0082",
@@ -995,9 +1673,17 @@
     "example": "Prior to entering the scanner, each volunteer completed a baseline anxiety questionnaire.",
     "exampleHe": "לפני הכניסה לסורק, כל מתנדב מילא שאלון חרדה בסיסי.",
     "root": "Latin prior (former/earlier)",
-    "synonyms": ["before"],
-    "antonyms": ["subsequent to", "after"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "before"
+    ],
+    "antonyms": [
+      "subsequent to",
+      "after"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0083",
@@ -1008,9 +1694,18 @@
     "example": "Subjects completed the memory test on Monday and were retested weekly thereafter.",
     "exampleHe": "הנבדקים השלימו את מבחן הזיכרון ביום שני ונבחנו מחדש מדי שבוע לאחר מכן.",
     "root": "there + after",
-    "synonyms": ["subsequently", "afterward"],
-    "antonyms": ["previously", "beforehand"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "subsequently",
+      "afterward"
+    ],
+    "antonyms": [
+      "previously",
+      "beforehand"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0084",
@@ -1021,9 +1716,17 @@
     "example": "The two clinical trials ran concurrently at hospitals in Tel Aviv and Boston.",
     "exampleHe": "שני הניסויים הקליניים התנהלו במקביל בבתי חולים בתל אביב ובבוסטון.",
     "root": "con- (together) + curr (run) + -ent + -ly",
-    "synonyms": ["simultaneously", "meanwhile"],
-    "antonyms": ["subsequently"],
-    "tags": ["connector", "time"]
+    "synonyms": [
+      "simultaneously",
+      "meanwhile"
+    ],
+    "antonyms": [
+      "subsequently"
+    ],
+    "tags": [
+      "connector",
+      "time"
+    ]
   },
   {
     "id": "w_0085",
@@ -1033,9 +1736,19 @@
     "level": 2,
     "example": "On the whole, the meta-analysis confirms that mindfulness reduces workplace burnout.",
     "exampleHe": "באופן כללי, המטא-אנליזה מאשרת שמיינדפולנס מפחית שחיקה במקום העבודה.",
-    "synonyms": ["overall", "by and large", "in general"],
-    "antonyms": ["specifically", "in particular"],
-    "tags": ["connector", "summary"]
+    "synonyms": [
+      "overall",
+      "by and large",
+      "in general"
+    ],
+    "antonyms": [
+      "specifically",
+      "in particular"
+    ],
+    "tags": [
+      "connector",
+      "summary"
+    ]
   },
   {
     "id": "w_0086",
@@ -1045,9 +1758,19 @@
     "level": 1,
     "example": "The university team plans to carry out a five-year study on adolescent sleep patterns.",
     "exampleHe": "צוות האוניברסיטה מתכנן לבצע מחקר בן חמש שנים על דפוסי שינה של מתבגרים.",
-    "synonyms": ["conduct", "execute", "perform"],
-    "antonyms": ["abandon", "call off"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "conduct",
+      "execute",
+      "perform"
+    ],
+    "antonyms": [
+      "abandon",
+      "call off"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0087",
@@ -1057,9 +1780,19 @@
     "level": 2,
     "example": "Early behavioral interventions can bring about substantial improvements in communication skills.",
     "exampleHe": "התערבויות התנהגותיות מוקדמות יכולות להביא לשיפורים משמעותיים במיומנויות תקשורת.",
-    "synonyms": ["cause", "generate", "give rise to"],
-    "antonyms": ["prevent", "impede"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "cause",
+      "generate",
+      "give rise to"
+    ],
+    "antonyms": [
+      "prevent",
+      "impede"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0088",
@@ -1069,8 +1802,14 @@
     "level": 2,
     "example": "Genetic factors account for roughly half of the variance in this personality trait.",
     "exampleHe": "גורמים גנטיים מסבירים כמחצית מהשונות בתכונת אישיות זו.",
-    "synonyms": ["explain", "constitute"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "explain",
+      "constitute"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0089",
@@ -1080,9 +1819,19 @@
     "level": 2,
     "example": "Prolonged social isolation can give rise to heightened vigilance and anxiety.",
     "exampleHe": "בידוד חברתי ממושך עלול לעורר דריכות מוגברת וחרדה.",
-    "synonyms": ["bring about", "trigger", "lead to"],
-    "antonyms": ["stem from", "suppress"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "bring about",
+      "trigger",
+      "lead to"
+    ],
+    "antonyms": [
+      "stem from",
+      "suppress"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0090",
@@ -1092,8 +1841,13 @@
     "level": 1,
     "example": "While reviewing historical archives, the researcher came across an unpublished manuscript.",
     "exampleHe": "במהלך סקירת ארכיונים היסטוריים, החוקר נתקל בכתב יד שלא פורסם.",
-    "synonyms": ["encounter", "stumble upon"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "encounter",
+      "stumble upon"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0091",
@@ -1103,9 +1857,18 @@
     "level": 1,
     "example": "Perfectionism often causes students to put off writing difficult academic assignments.",
     "exampleHe": "פרפקציוניזם גורם לעיתים קרובות לסטודנטים לדחות כתיבה של מטלות אקדמיות קשות.",
-    "synonyms": ["postpone", "delay", "defer"],
-    "antonyms": ["advance", "expedite"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "postpone",
+      "delay",
+      "defer"
+    ],
+    "antonyms": [
+      "advance",
+      "expedite"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0092",
@@ -1115,8 +1878,13 @@
     "level": 1,
     "example": "What initially seemed like a minor error turned out to be a crucial discovery.",
     "exampleHe": "מה שנראה בתחילה כטעות שולית התברר כתגלית מכרעת.",
-    "synonyms": ["prove to be", "transpire"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "prove to be",
+      "transpire"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0093",
@@ -1126,9 +1894,19 @@
     "level": 1,
     "example": "Critics were quick to point out that the survey excluded rural populations.",
     "exampleHe": "מבקרים מיהרו לציין שהסקר הדיר אוכלוסיות כפריות.",
-    "synonyms": ["indicate", "highlight", "note"],
-    "antonyms": ["overlook", "ignore"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "indicate",
+      "highlight",
+      "note"
+    ],
+    "antonyms": [
+      "overlook",
+      "ignore"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0094",
@@ -1138,9 +1916,19 @@
     "level": 2,
     "example": "Blood tests were performed to rule out thyroid disorders as a cause of fatigue.",
     "exampleHe": "בדיקות דם בוצעו כדי לשלול הפרעות בבלוטת התריס כגורם לעייפות.",
-    "synonyms": ["exclude", "eliminate", "preclude"],
-    "antonyms": ["include", "confirm"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "exclude",
+      "eliminate",
+      "preclude"
+    ],
+    "antonyms": [
+      "include",
+      "confirm"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0095",
@@ -1150,9 +1938,18 @@
     "level": 1,
     "example": "Cognitive behavioral therapy teaches patients practical strategies to cope with chronic stress.",
     "exampleHe": "טיפול קוגניטיבי-התנהגותי מלמד מטופלים אסטרטגיות מעשיות להתמודדות עם לחץ כרוני.",
-    "synonyms": ["deal with", "handle", "manage"],
-    "antonyms": ["succumb to"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "deal with",
+      "handle",
+      "manage"
+    ],
+    "antonyms": [
+      "succumb to"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0096",
@@ -1162,8 +1959,14 @@
     "level": 1,
     "example": "Modern diagnostics rely on both clinical interviews and standardized rating scales.",
     "exampleHe": "אבחון מודרני מסתמך הן על ראיונות קליניים והן על סולמות דירוג מתוקננים.",
-    "synonyms": ["depend on", "count on"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "depend on",
+      "count on"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0097",
@@ -1173,9 +1976,19 @@
     "level": 2,
     "example": "Many phobias stem from a single frightening experience during early childhood.",
     "exampleHe": "פוביות רבות נובעות מחוויה מפחידה אחת במהלך הילדות המוקדמת.",
-    "synonyms": ["arise from", "originate in", "derive from"],
-    "antonyms": ["lead to", "result in"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "arise from",
+      "originate in",
+      "derive from"
+    ],
+    "antonyms": [
+      "lead to",
+      "result in"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0098",
@@ -1185,9 +1998,18 @@
     "level": 1,
     "example": "Repeated sleep disruption can lead to measurable deficits in attention and mood.",
     "exampleHe": "שיבוש חוזר של השינה עלול להוביל לחסרים מדידים בקשב ובמצב הרוח.",
-    "synonyms": ["result in", "cause", "give rise to"],
-    "antonyms": ["stem from"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "result in",
+      "cause",
+      "give rise to"
+    ],
+    "antonyms": [
+      "stem from"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0099",
@@ -1197,9 +2019,19 @@
     "level": 1,
     "example": "Damage to the hippocampus typically results in difficulty forming new declarative memories.",
     "exampleHe": "נזק להיפוקמפוס גורם בדרך כלל לקושי ביצירת זיכרונות הצהרתיים חדשים.",
-    "synonyms": ["lead to", "bring about", "culminate in"],
-    "antonyms": ["stem from", "result from"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "lead to",
+      "bring about",
+      "culminate in"
+    ],
+    "antonyms": [
+      "stem from",
+      "result from"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0100",
@@ -1210,8 +2042,14 @@
     "example": "The assessment battery consists of three verbal subtests and two spatial reasoning tasks.",
     "exampleHe": "סוללת האבחון מורכבת משלושה תת-מבחנים מילוליים ומשתי משימות חשיבה מרחבית.",
     "root": "con- (together) + sist (stand)",
-    "synonyms": ["be composed of", "comprise"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "be composed of",
+      "comprise"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0101",
@@ -1222,9 +2060,17 @@
     "example": "Both biological vulnerability and chronic adversity contribute to the onset of depression.",
     "exampleHe": "הן פגיעות ביולוגית והן מצוקה כרונית תורמות להופעת דיכאון.",
     "root": "con- (together) + trib (give)",
-    "synonyms": ["add to", "play a role in"],
-    "antonyms": ["detract from"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "add to",
+      "play a role in"
+    ],
+    "antonyms": [
+      "detract from"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0102",
@@ -1234,9 +2080,17 @@
     "level": 1,
     "example": "Policy makers must take into account the long-term psychological effects of school closures.",
     "exampleHe": "קובעי מדיניות חייבים להביא בחשבון את ההשפעות הפסיכולוגיות ארוכות הטווח של סגירת בתי ספר.",
-    "synonyms": ["consider", "factor in"],
-    "antonyms": ["disregard", "overlook"],
-    "tags": ["academic-expression"]
+    "synonyms": [
+      "consider",
+      "factor in"
+    ],
+    "antonyms": [
+      "disregard",
+      "overlook"
+    ],
+    "tags": [
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0103",
@@ -1246,8 +2100,13 @@
     "level": 2,
     "example": "Brief daytime naps cannot fully make up for chronic nighttime sleep deprivation.",
     "exampleHe": "תנומות קצרות ביום אינן יכולות לפצות באופן מלא על מחסור כרוני בשינה בלילה.",
-    "synonyms": ["compensate for", "offset"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "compensate for",
+      "offset"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0104",
@@ -1257,9 +2116,19 @@
     "level": 1,
     "example": "To simplify the analysis, the authors broke down the data by age and education level.",
     "exampleHe": "כדי לפשט את הניתוח, המחברים פירקו את הנתונים לפי גיל ורמת השכלה.",
-    "synonyms": ["dissect", "categorize", "analyze"],
-    "antonyms": ["combine", "aggregate"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "dissect",
+      "categorize",
+      "analyze"
+    ],
+    "antonyms": [
+      "combine",
+      "aggregate"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0105",
@@ -1269,8 +2138,15 @@
     "level": 2,
     "example": "The researchers set out to determine whether bilingualism delays cognitive aging.",
     "exampleHe": "החוקרים שמו להם למטרה לקבוע האם דו-לשוניות מעכבת הזדקנות קוגניטיבית.",
-    "synonyms": ["aim", "embark on", "undertake"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "aim",
+      "embark on",
+      "undertake"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0106",
@@ -1280,8 +2156,14 @@
     "level": 1,
     "example": "Participants had five minutes to figure out the hidden rule behind the card-sorting game.",
     "exampleHe": "למשתתפים היו חמש דקות לפענח את הכלל הנסתר שמאחורי משחק מיון הקלפים.",
-    "synonyms": ["solve", "determine", "decipher"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "solve",
+      "determine",
+      "decipher"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0107",
@@ -1291,8 +2173,15 @@
     "level": 2,
     "example": "The review draws on over sixty empirical studies published in the last decade.",
     "exampleHe": "הסקירה מסתמכת על יותר משישים מחקרים אמפיריים שפורסמו בעשור האחרון.",
-    "synonyms": ["utilize", "rely on", "tap into"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "utilize",
+      "rely on",
+      "tap into"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0108",
@@ -1302,9 +2191,18 @@
     "level": 2,
     "example": "Clinics have gradually phased out older diagnostic tests in favor of more reliable tools.",
     "exampleHe": "מרפאות הוציאו בהדרגה משימוש מבחני אבחון ישנים לטובת כלים מהימנים יותר.",
-    "synonyms": ["discontinue", "eliminate gradually"],
-    "antonyms": ["introduce", "implement"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "discontinue",
+      "eliminate gradually"
+    ],
+    "antonyms": [
+      "introduce",
+      "implement"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0109",
@@ -1314,9 +2212,19 @@
     "level": 2,
     "example": "In 1957, Festinger put forward the theory of cognitive dissonance.",
     "exampleHe": "בשנת 1957, פסטינגר העלה את תיאוריית הדיסוננס הקוגניטיבי.",
-    "synonyms": ["propose", "advance", "suggest"],
-    "antonyms": ["withdraw", "retract"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "propose",
+      "advance",
+      "suggest"
+    ],
+    "antonyms": [
+      "withdraw",
+      "retract"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0110",
@@ -1326,9 +2234,19 @@
     "level": 1,
     "example": "Future studies should look into how digital media affects sustained attention in children.",
     "exampleHe": "מחקרים עתידיים צריכים לחקור כיצד מדיה דיגיטלית משפיעה על קשב מתמשך אצל ילדים.",
-    "synonyms": ["investigate", "examine", "explore"],
-    "antonyms": ["ignore", "overlook"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "investigate",
+      "examine",
+      "explore"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0111",
@@ -1338,8 +2256,15 @@
     "level": 1,
     "example": "The third chapter deals with ethical dilemmas in experimental psychology.",
     "exampleHe": "הפרק השלישי עוסק בדילמות אתיות בפסיכולוגיה ניסויית.",
-    "synonyms": ["address", "handle", "cope with"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "address",
+      "handle",
+      "cope with"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0112",
@@ -1350,9 +2275,17 @@
     "example": "Many modern psychological terms derive from ancient Greek words for the mind and soul.",
     "exampleHe": "מונחים פסיכולוגיים מודרניים רבים נגזרים ממילים יווניות עתיקות לנפש ולתודעה.",
     "root": "de- (from) + riv (stream)",
-    "synonyms": ["stem from", "originate in"],
-    "antonyms": ["give rise to"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "stem from",
+      "originate in"
+    ],
+    "antonyms": [
+      "give rise to"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0113",
@@ -1363,9 +2296,19 @@
     "example": "All participating laboratories must adhere to strict data-sharing standards.",
     "exampleHe": "כל המעבדות המשתתפות חייבות לציית לסטנדרטים מחמירים של שיתוף נתונים.",
     "root": "ad- (to) + haer (stick)",
-    "synonyms": ["comply with", "follow", "abide by"],
-    "antonyms": ["violate", "disregard"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "comply with",
+      "follow",
+      "abide by"
+    ],
+    "antonyms": [
+      "violate",
+      "disregard"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0114",
@@ -1375,9 +2318,19 @@
     "level": 3,
     "example": "Subsequent neuroimaging studies bore out the psychologist's original prediction.",
     "exampleHe": "מחקרי דימות מוחי מאוחרים יותר איששו את התחזית המקורית של הפסיכולוג.",
-    "synonyms": ["confirm", "corroborate", "substantiate"],
-    "antonyms": ["refute", "contradict"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "confirm",
+      "corroborate",
+      "substantiate"
+    ],
+    "antonyms": [
+      "refute",
+      "contradict"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0115",
@@ -1387,9 +2340,17 @@
     "level": 2,
     "example": "The pilot program fell short of its goal to cut dropout rates by twenty percent.",
     "exampleHe": "תוכנית הפיילוט לא עמדה ביעד שלה להפחית את שיעורי הנשירה בעשרים אחוז.",
-    "synonyms": ["fail to meet", "miss"],
-    "antonyms": ["exceed", "surpass"],
-    "tags": ["academic-expression"]
+    "synonyms": [
+      "fail to meet",
+      "miss"
+    ],
+    "antonyms": [
+      "exceed",
+      "surpass"
+    ],
+    "tags": [
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0116",
@@ -1399,8 +2360,15 @@
     "level": 3,
     "example": "The validity of the entire argument hinges on a single untested assumption.",
     "exampleHe": "תקפותו של הטיעון כולו תלויה בהנחה אחת שלא נבדקה.",
-    "synonyms": ["depend on", "rest on", "rely on"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "depend on",
+      "rest on",
+      "rely on"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0117",
@@ -1410,9 +2378,19 @@
     "level": 2,
     "example": "It is rarely possible to single out one gene as the sole cause of a complex behavior.",
     "exampleHe": "לעיתים נדירות ניתן לבודד גן אחד כגורם הבלעדי להתנהגות מורכבת.",
-    "synonyms": ["isolate", "identify", "select"],
-    "antonyms": ["generalize", "lump together"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "isolate",
+      "identify",
+      "select"
+    ],
+    "antonyms": [
+      "generalize",
+      "lump together"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0118",
@@ -1422,9 +2400,18 @@
     "level": 3,
     "example": "Regular mental stimulation may help older adults ward off premature cognitive decline.",
     "exampleHe": "גירוי מנטלי סדיר עשוי לסייע למבוגרים למנוע ירידה קוגניטיבית מוקדמת.",
-    "synonyms": ["fend off", "avert", "prevent"],
-    "antonyms": ["invite", "trigger"],
-    "tags": ["phrasal-verb"]
+    "synonyms": [
+      "fend off",
+      "avert",
+      "prevent"
+    ],
+    "antonyms": [
+      "invite",
+      "trigger"
+    ],
+    "tags": [
+      "phrasal-verb"
+    ]
   },
   {
     "id": "w_0119",
@@ -1434,9 +2421,19 @@
     "level": 1,
     "example": "The author cited three independent meta-analyses to back up her central claim.",
     "exampleHe": "המחברת ציטטה שלוש מטא-אנליזות עצמאיות כדי לגבות את טענתה המרכזית.",
-    "synonyms": ["support", "substantiate", "corroborate"],
-    "antonyms": ["undermine", "refute"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "support",
+      "substantiate",
+      "corroborate"
+    ],
+    "antonyms": [
+      "undermine",
+      "refute"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   },
   {
     "id": "w_0120",
@@ -1446,7 +2443,14 @@
     "level": 2,
     "example": "The report calls for stricter ethical oversight in artificial intelligence research.",
     "exampleHe": "הדוח קורא לפיקוח אתי מחמיר יותר במחקר בינה מלאכותית.",
-    "synonyms": ["require", "demand", "warrant"],
-    "tags": ["phrasal-verb", "academic-expression"]
+    "synonyms": [
+      "require",
+      "demand",
+      "warrant"
+    ],
+    "tags": [
+      "phrasal-verb",
+      "academic-expression"
+    ]
   }
 ]
