@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react';
-import { Cloud, CloudOff, Download, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
+import { Bug, Cloud, CloudOff, Download, ExternalLink, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
 import { t } from '../../i18n/translations';
 import { saveFirebaseConfig, type FirebaseWebConfig } from '../../services/firebase';
+import { buildBugIssueUrl, buildFlagsIssueUrl } from '../../services/githubIssues';
 import { useAppStore } from '../../store/useAppStore';
 import type { BackupPayload } from '../../types';
 
@@ -27,6 +28,9 @@ export function ProfileView() {
   const [fbModalOpen, setFbModalOpen] = useState(false);
   const [fbJson, setFbJson] = useState('');
   const [authErr, setAuthErr] = useState<string | null>(null);
+  const [bugModalOpen, setBugModalOpen] = useState(false);
+  const [bugTitle, setBugTitle] = useState('');
+  const [bugDetails, setBugDetails] = useState('');
 
   const handleExport = async () => {
     const payload = await exportBackup();
@@ -232,9 +236,21 @@ export function ProfileView() {
       </section>
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-        <strong>
-          {t(lang, 'flaggedTitle')} ({flags.length})
-        </strong>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
+          <strong>
+            {t(lang, 'flaggedTitle')} ({flags.length})
+          </strong>
+          {flags.length > 0 && (
+            <button
+              type="button"
+              className="chip-btn"
+              onClick={() => window.open(buildFlagsIssueUrl(flags, lang), '_blank', 'noopener,noreferrer')}
+            >
+              <ExternalLink size={14} />
+              {t(lang, 'sendFlagsToGithub')}
+            </button>
+          )}
+        </div>
         {flags.length === 0 ? (
           <span className="muted" style={{ fontSize: '0.86rem' }}>{t(lang, 'noFlags')}</span>
         ) : (
@@ -248,6 +264,16 @@ export function ProfileView() {
       </section>
 
       <button
+        id="btn-report-bug"
+        type="button"
+        className="btn btn-secondary"
+        onClick={() => setBugModalOpen(true)}
+      >
+        <Bug size={16} />
+        {t(lang, 'reportBugBtn')}
+      </button>
+
+      <button
         type="button"
         className="btn btn-danger"
         onClick={() => {
@@ -259,6 +285,53 @@ export function ProfileView() {
         <Trash2 size={16} />
         {t(lang, 'resetProgress')}
       </button>
+
+      {bugModalOpen && (
+        <div className="modal-backdrop" onClick={() => setBugModalOpen(false)}>
+          <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
+            <h3 style={{ margin: 0 }}>{t(lang, 'reportBugTitle')}</h3>
+            <input
+              className="field-input"
+              placeholder={t(lang, 'reportBugSummaryPlaceholder')}
+              value={bugTitle}
+              onChange={(e) => setBugTitle(e.target.value)}
+            />
+            <textarea
+              className="field-input"
+              rows={4}
+              placeholder={t(lang, 'reportBugDetailsPlaceholder')}
+              value={bugDetails}
+              onChange={(e) => setBugDetails(e.target.value)}
+            />
+            <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
+              <button type="button" className="btn btn-secondary" onClick={() => setBugModalOpen(false)}>
+                {t(lang, 'cancel')}
+              </button>
+              <button
+                type="button"
+                className="btn btn-primary"
+                onClick={() => {
+                  const url = buildBugIssueUrl({
+                    title: bugTitle,
+                    details: bugDetails,
+                    lang,
+                    theme: profile.theme,
+                    screen: `${window.innerWidth}x${window.innerHeight}`,
+                    userAgent: navigator.userAgent,
+                  });
+                  window.open(url, '_blank', 'noopener,noreferrer');
+                  setBugTitle('');
+                  setBugDetails('');
+                  setBugModalOpen(false);
+                }}
+              >
+                <ExternalLink size={15} />
+                {t(lang, 'openGithubIssue')}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {fbModalOpen && (
         <div className="modal-backdrop" onClick={() => setFbModalOpen(false)}>
