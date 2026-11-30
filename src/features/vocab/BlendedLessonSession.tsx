@@ -8,7 +8,6 @@ import { useAppStore } from '../../store/useAppStore';
 import type { Word } from '../../types';
 
 type LessonPhase =
-  | 'resume_prompt'
   | 'intro'
   | 'learn'
   | 'practice'
@@ -18,6 +17,7 @@ type LessonPhase =
 
 interface SavedLessonState {
   roundIdx: number;
+  cardIdx: number;
   carryMissedIds: string[];
   hadAnyMistake: boolean;
   savedAt: number;
@@ -76,7 +76,7 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
   const { profile, cards, allWords, recordReview, toggleMyWord, flagItem, recordLessonCompletion } = useAppStore();
   const lang = profile.lang;
 
-  const { lessonWords, skippedCount, batches } = useMemo(() => {
+  const { lessonWords, skippedCount, batches, firstUnseenRoundIdx } = useMemo(() => {
     const byId = new Map(allWords.map((w) => [w.id, w]));
     const resolved = wordIds.map((id) => byId.get(id)).filter((w): w is Word => Boolean(w));
     const unmastered = resolved.filter((w) => cardStatus(cards[w.id]) !== 'mastered');
@@ -86,17 +86,27 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     for (let i = 0; i < active.length; i += size) {
       chunks.push(active.slice(i, i + size));
     }
+    const finalBatches = chunks.length > 0 ? chunks : [active];
+    // Find first round containing a word not yet reviewed (for smart resume even without localStorage)
+    const unseenIdx = finalBatches.findIndex((b) =>
+      b.some((w) => {
+        const c = cards[w.id];
+        return !c || (c.reps === 0 && !c.known);
+      }),
+    );
     return {
       lessonWords: active,
       skippedCount: unmastered.length > 0 ? resolved.length - unmastered.length : 0,
-      batches: chunks.length > 0 ? chunks : [active],
+      batches: finalBatches,
+      firstUnseenRoundIdx: unseenIdx > 0 ? unseenIdx : 0,
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [wordIds]);
 
   const savedInitial = useMemo(() => loadSavedLesson(milestoneId), [milestoneId]);
+  const hasResumePoint = Boolean(savedInitial) || firstUnseenRoundIdx > 0;
 
-  const [phase, setPhase] = useState<LessonPhase>(() => (savedInitial ? 'resume_prompt' : 'intro'));
+  const [phase, setPhase] = useState<LessonPhase>('intro');
   const [roundIdx, setRoundIdx] = useState(0);
   const [learnBatch, setLearnBatch] = useState<Word[]>(() => batches[0] ?? []);
   const [cardIdx, setCardIdx] = useState(0);
@@ -128,7 +138,6 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [milestoneId]);
 
-  // If this lesson was completed before lessonProgress existed, lock in its completion before any replay edits cards
   useEffect(() => {
     if (alreadyCompleted && milestoneId && !profile.lessonProgress?.[milestoneId]?.completed) {
       const wasCrowned = (profile.crownedMilestones ?? []).includes(milestoneId);
@@ -136,11 +145,12 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     }
   }, [alreadyCompleted, milestoneId, profile.lessonProgress, profile.crownedMilestones, recordLessonCompletion]);
 
-  // Persist lesson progress during Learn/Practice (never during Final Quiz)
+  // Persist exact lesson spot during Learn/Practice (never during Final Quiz)
   useEffect(() => {
     if (phase === 'learn' || phase === 'practice') {
       saveLessonState(milestoneId, {
         roundIdx,
+        cardIdx: phase === 'learn' ? cardIdx : 0,
         carryMissedIds,
         hadAnyMistake,
         savedAt: Date.now(),
@@ -148,13 +158,13 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     } else if (phase === 'done') {
       saveLessonState(milestoneId, null);
     }
-  }, [phase, roundIdx, carryMissedIds, hadAnyMistake, milestoneId]);
+  }, [phase, roundIdx, cardIdx, carryMissedIds, hadAnyMistake, milestoneId]);
 
-  const startLearnRound = (rIdx: number, customWords?: Word[], goFinalAfter = false) => {
+  const startLearnRound = (rIdx: number, customWords?: Word[], goFinalAfter = false, startCardIdx = 0) => {
     const batch = customWords ?? batches[rIdx] ?? [];
     setRoundIdx(rIdx);
     setLearnBatch(batch);
-    setCardIdx(0);
+    setCardIdx(Math.min(startCardIdx, Math.max(0, batch.length - 1)));
     setRevealed(false);
     setReturnToFinalAfterLearn(goFinalAfter);
     setPhase('learn');
@@ -171,7 +181,6 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
 
   const startFinalQuiz = () => {
     setBannerNote(null);
-    // Final quiz tests all words in the lesson; leaving mid-quiz restarts fresh
     saveLessonState(milestoneId, null);
     startPracticeQuiz(lessonWords, 'final_quiz');
   };
@@ -184,43 +193,7 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
     setPhase('done');
   };
 
-  // --- Resume Prompt ---
-  if (phase === 'resume_prompt' && savedInitial) {
-    return (
-      <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14, padding: '24px 18px', textAlign: 'center' }}>
-        <RotateCcw size={42} color="var(--primary)" style={{ margin: '0 auto' }} />
-        <h2 style={{ margin: 0 }}>{sessionTitle}</h2>
-        <p className="muted" style={{ margin: 0 }}>{t(lang, 'resumeLessonPrompt')}</p>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          <button
-            type="button"
-            className="btn btn-primary"
-            onClick={() => {
-              setCarryMissedIds(savedInitial.carryMissedIds);
-              setHadAnyMistake(savedInitial.hadAnyMistake);
-              startLearnRound(Math.min(savedInitial.roundIdx, batches.length - 1));
-            }}
-          >
-            {t(lang, 'resumeContinue')}
-          </button>
-          <button
-            type="button"
-            className="btn btn-secondary"
-            onClick={() => {
-              saveLessonState(milestoneId, null);
-              setCarryMissedIds([]);
-              setHadAnyMistake(false);
-              setPhase('intro');
-            }}
-          >
-            {t(lang, 'resumeRestart')}
-          </button>
-        </div>
-      </div>
-    );
-  }
-
-  // --- Intro Screen ---
+  // --- Intro Screen (includes Continue from last point when mid-lesson progress exists) ---
   if (phase === 'intro') {
     const batchSize = batchSizeForWords(lessonWords);
     return (
@@ -253,8 +226,43 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
         )}
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8, marginTop: 4 }}>
-          <button type="button" className="btn btn-primary" style={{ padding: '13px' }} onClick={() => startLearnRound(0)}>
-            {t(lang, 'startLessonBtn')}
+          {hasResumePoint && (
+            <button
+              id="btn-resume-lesson"
+              type="button"
+              className="btn btn-primary"
+              style={{ padding: '13px' }}
+              onClick={() => {
+                if (savedInitial) {
+                  setCarryMissedIds(savedInitial.carryMissedIds);
+                  setHadAnyMistake(savedInitial.hadAnyMistake);
+                  startLearnRound(
+                    Math.min(savedInitial.roundIdx, batches.length - 1),
+                    undefined,
+                    false,
+                    savedInitial.cardIdx ?? 0,
+                  );
+                } else {
+                  startLearnRound(firstUnseenRoundIdx);
+                }
+              }}
+            >
+              <RotateCcw size={16} />
+              {t(lang, 'resumeContinue')}
+            </button>
+          )}
+          <button
+            type="button"
+            className={`btn ${hasResumePoint ? 'btn-secondary' : 'btn-primary'}`}
+            style={{ padding: '13px' }}
+            onClick={() => {
+              saveLessonState(milestoneId, null);
+              setCarryMissedIds([]);
+              setHadAnyMistake(false);
+              startLearnRound(0);
+            }}
+          >
+            {hasResumePoint ? t(lang, 'resumeRestart') : t(lang, 'startLessonBtn')}
           </button>
           <button
             id="btn-skip-step-test"
