@@ -380,7 +380,8 @@ button:disabled {
 .flashcard-wrap {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
+  padding-bottom: 108px;
 }
 
 .progress-track {
@@ -398,11 +399,11 @@ button:disabled {
 }
 
 .flashcard {
-  min-height: 320px;
+  min-height: 235px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 22px 20px;
+  padding: 16px 16px;
   box-shadow: var(--shadow-md);
   display: flex;
   flex-direction: column;
@@ -410,6 +411,33 @@ button:disabled {
   position: relative;
   cursor: pointer;
   user-select: none;
+}
+
+.flashcard-actions-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: calc(var(--nav-height) + env(safe-area-inset-bottom));
+  z-index: 25;
+  background: color-mix(in srgb, var(--bg) 94%, transparent);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--border);
+  padding: 10px 16px 12px;
+}
+
+.flashcard-actions-inner {
+  max-width: 528px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grade-prompt {
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .flashcard-header {

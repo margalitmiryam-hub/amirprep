@@ -240,35 +240,42 @@ export function FlashcardSession({ mode, onExit }: FlashcardSessionProps) {
         </div>
       </div>
 
-      {flipped ? (
-        <div className="grade-bar">
-          {([0, 1, 2, 3] as SrsGrade[]).map((g) => {
-            const labelKeys: TranslationKey[] = ['gradeAgain', 'gradeHard', 'gradeGood', 'gradeEasy'];
-            return (
-              <button
-                key={g}
-                id={`grade-btn-${g}`}
-                type="button"
-                className={`grade-btn grade-${g}`}
-                onClick={() => void handleGrade(g)}
-              >
-                <span>{t(lang, labelKeys[g])}</span>
-                <small>{previewIntervalLabel(cardState, g, lang)}</small>
-              </button>
-            );
-          })}
+      <div className="flashcard-actions-dock">
+        <div className="flashcard-actions-inner">
+          {flipped ? (
+            <>
+              <div className="grade-prompt">{t(lang, 'rateToContinue')}</div>
+              <div className="grade-bar">
+                {([0, 1, 2, 3] as SrsGrade[]).map((g) => {
+                  const labelKeys: TranslationKey[] = ['gradeAgain', 'gradeHard', 'gradeGood', 'gradeEasy'];
+                  return (
+                    <button
+                      key={g}
+                      id={`grade-btn-${g}`}
+                      type="button"
+                      className={`grade-btn grade-${g}`}
+                      onClick={() => void handleGrade(g)}
+                    >
+                      <span>{t(lang, labelKeys[g])}</span>
+                      <small>{previewIntervalLabel(cardState, g, lang)}</small>
+                    </button>
+                  );
+                })}
+              </div>
+            </>
+          ) : (
+            <button
+              id="btn-reveal-card"
+              type="button"
+              className="btn btn-primary"
+              style={{ width: '100%', padding: '14px' }}
+              onClick={() => setFlipped(true)}
+            >
+              {t(lang, 'showAnswer')}
+            </button>
+          )}
         </div>
-      ) : (
-        <button
-          id="btn-reveal-card"
-          type="button"
-          className="btn btn-primary"
-          style={{ width: '100%', padding: '14px' }}
-          onClick={() => setFlipped(true)}
-        >
-          {t(lang, 'tapToFlip')}
-        </button>
-      )}
+      </div>
 
       {flagOpen && (
         <div className="modal-backdrop" onClick={() => setFlagOpen(false)}>
