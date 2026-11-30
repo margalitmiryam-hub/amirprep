@@ -1,7 +1,7 @@
 import { cardStatus } from './srs';
 import type { SrsCard, UnitProgress, Word } from '../types';
 
-export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'unlock_exam';
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'sc_practice' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
@@ -98,7 +98,18 @@ function wrapUnitWithTests(
     }
   });
 
-  // 3. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
+  // 3. Amirnet Sentence Completion Practice for this unit
+  result.push({
+    id: `${unitId}_sc`,
+    unitId,
+    kind: 'sc_practice',
+    index: idx++,
+    titleHe: 'תרגול אמירנט — השלמת משפטים',
+    titleEn: 'Amirnet Practice — Sentence Completion',
+    wordIds: [],
+  });
+
+  // 4. Unit Unlock Exam (85% unlocks next unit, 100% = Gold Crown)
   result.push({
     id: `${unitId}_exam`,
     unitId,
@@ -303,6 +314,18 @@ export function getMilestoneProgress(
       seen: score !== null ? milestone.wordIds.length : 0,
       mastered: 0,
       total: milestone.wordIds.length,
+      pct: score ?? 0,
+      completed: score !== null,
+      score,
+    };
+  }
+
+  if (milestone.kind === 'sc_practice') {
+    const score = up?.scPracticeScore ?? null;
+    return {
+      seen: score !== null ? 8 : 0,
+      mastered: 0,
+      total: 8,
       pct: score ?? 0,
       completed: score !== null,
       score,

@@ -1,7 +1,9 @@
 import { BookOpen, ListChecks } from 'lucide-react';
+import { getUnitScQuestions } from '../../data/questionBank';
 import type { Milestone } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
+import { PracticeSession } from '../practice/PracticeSession';
 import { BlendedLessonSession } from './BlendedLessonSession';
 import { FlashcardSession, type FlashcardMode } from './FlashcardSession';
 import { PlacementQuiz } from './PlacementQuiz';
@@ -46,6 +48,7 @@ export function VocabHub({
   onBackHome,
 }: VocabHubProps) {
   const lang = useAppStore((s) => s.profile.lang);
+  const recordUnitTestResult = useAppStore((s) => s.recordUnitTestResult);
 
   // If launched directly from a Roadmap node or Test-Out, render the unified session cleanly
   if (subTab === 'study' && activeTask) {
@@ -74,6 +77,24 @@ export function VocabHub({
             key={`blended-${m.id}`}
             wordIds={m.wordIds}
             sessionTitle={title}
+            onExit={() => {
+              onClearTask();
+              onBackHome();
+            }}
+          />
+        );
+      }
+
+      if (m.kind === 'sc_practice') {
+        return (
+          <PracticeSession
+            key={`sc-${m.id}`}
+            questions={getUnitScQuestions(m.unitId).slice(0, 8)}
+            mode="roadmap"
+            title={title}
+            onComplete={(scorePct) => {
+              void recordUnitTestResult({ unitId: m.unitId, kind: 'sc_practice', scorePct });
+            }}
             onExit={() => {
               onClearTask();
               onBackHome();

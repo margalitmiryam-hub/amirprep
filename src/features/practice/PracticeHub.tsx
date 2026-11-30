@@ -1,0 +1,164 @@
+import { useEffect, useState } from 'react';
+import { BookOpen, Clock, RefreshCw, Sparkles, Timer } from 'lucide-react';
+import { SC_QUESTIONS } from '../../data/questionBank';
+import { db } from '../../db/schema';
+import { t } from '../../i18n/translations';
+import { useAppStore } from '../../store/useAppStore';
+import type { Question } from '../../types';
+import { PracticeSession, type PracticeRunMode } from './PracticeSession';
+
+interface ActiveDrill {
+  questions: Question[];
+  mode: PracticeRunMode;
+  title: string;
+  timeLimitSec?: number;
+}
+
+function sampleRandom(pool: Question[], count: number): Question[] {
+  const copy = [...pool];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, count);
+}
+
+export function PracticeHub() {
+  const lang = useAppStore((s) => s.profile.lang);
+  const [activeDrill, setActiveDrill] = useState<ActiveDrill | null>(null);
+  const [mistakeIds, setMistakeIds] = useState<string[]>([]);
+  const [solvedCount, setSolvedCount] = useState(0);
+
+  const loadStats = async () => {
+    const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.count()]);
+    setMistakeIds(mistakes.map((m) => m.qid));
+    setSolvedCount(attempts);
+  };
+
+  useEffect(() => {
+    void loadStats();
+  }, [activeDrill]);
+
+  if (activeDrill) {
+    return (
+      <PracticeSession
+        questions={activeDrill.questions}
+        mode={activeDrill.mode}
+        title={activeDrill.title}
+        timeLimitSec={activeDrill.timeLimitSec}
+        onExit={() => setActiveDrill(null)}
+      />
+    );
+  }
+
+  const mistakeQuestions = SC_QUESTIONS.filter((q) => mistakeIds.includes(q.id));
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+      <section className="hero-card">
+        <div>
+          <h1 className="hero-title">{t(lang, 'practiceHubTitle')}</h1>
+          <p className="muted" style={{ margin: '0 0 8px' }}>{t(lang, 'practiceHubSubtitle')}</p>
+          <span className="badge-level">
+            {SC_QUESTIONS.length} {t(lang, 'questionsAvailable')} · {solvedCount} {t(lang, 'attemptsDone')}
+          </span>
+        </div>
+      </section>
+
+      <section className="action-stack">
+        <button
+          id="btn-sc-timed"
+          type="button"
+          className="action-card primary-action"
+          onClick={() =>
+            setActiveDrill({
+              questions: sampleRandom(SC_QUESTIONS, 4),
+              mode: 'timed',
+              title: t(lang, 'scTimedTitle'),
+              timeLimitSec: 240,
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon">
+              <Timer size={22} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'scTimedTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'scTimedDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">4 Q · 4:00</span>
+        </button>
+
+        <button
+          id="btn-sc-learn"
+          type="button"
+          className="action-card"
+          onClick={() =>
+            setActiveDrill({
+              questions: sampleRandom(SC_QUESTIONS, 10),
+              mode: 'learn',
+              title: t(lang, 'scLearnTitle'),
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon">
+              <Sparkles size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'scLearnTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'scLearnDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">10 Q</span>
+        </button>
+
+        {mistakeQuestions.length > 0 && (
+          <button
+            id="btn-mistakes-deck"
+            type="button"
+            className="action-card"
+            onClick={() =>
+              setActiveDrill({
+                questions: mistakeQuestions.slice(0, 10),
+                mode: 'learn',
+                title: t(lang, 'mistakesDeckTitle'),
+              })
+            }
+          >
+            <div className="action-left">
+              <div className="action-icon" style={{ background: 'var(--red-soft)', color: 'var(--red)' }}>
+                <RefreshCw size={20} />
+              </div>
+              <div>
+                <div className="action-title">{t(lang, 'mistakesDeckTitle')}</div>
+                <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'mistakesDeckDesc')}</div>
+              </div>
+            </div>
+            <span className="pill">{mistakeQuestions.length}</span>
+          </button>
+        )}
+      </section>
+
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <strong style={{ fontSize: '0.92rem' }}>{t(lang, 'upcomingSectionsTitle')}</strong>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', opacity: 0.72 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Clock size={16} color="var(--blue)" />
+            <span>{t(lang, 'rsComingSoon')}</span>
+          </div>
+          <span className="pill en-text">Part 2C</span>
+        </div>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', opacity: 0.72 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <BookOpen size={16} color="var(--amber)" />
+            <span>{t(lang, 'rcComingSoon')}</span>
+          </div>
+          <span className="pill en-text">Part 2D</span>
+        </div>
+      </section>
+    </div>
+  );
+}

@@ -53,6 +53,7 @@ export interface UnitProgress {
   unitId: string;
   preTestScore: number | null; // 0-100
   midTestScore: number | null; // 0-100
+  scPracticeScore?: number | null; // 0-100
   unlockExamScore: number | null; // 0-100
   unlocked: boolean;
   goldCrown: boolean;
@@ -84,3 +85,37 @@ export interface BackupPayload {
   dailyLogs: DailyLog[];
   flags: FlaggedItem[];
 }
+
+export type QType = 'SC' | 'RS' | 'RC' | 'GRAMMAR' | 'WORDFORM' | 'LISTEN';
+
+export interface Question {
+  id: string;
+  type: QType;
+  unitId: string;
+  difficulty: number;
+  stem: string;
+  passageId?: string;
+  options: [string, string, string, string];
+  answer: 0 | 1 | 2 | 3;
+  explanation: { he: string; en: string };
+  skill: string[];
+  wordIds?: string[];
+}
+
+export interface QuestionAttempt {
+  id: string;
+  qid: string;
+  type: QType;
+  correct: boolean;
+  ms: number;
+  at: number;
+  mode: 'learn' | 'timed' | 'roadmap';
+}
+
+export interface PracticeMistake {
+  qid: string;
+  type: QType;
+  wrongCount: number;
+  lastWrongAt: number;
+}
+

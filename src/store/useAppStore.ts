@@ -57,7 +57,7 @@ interface AppState {
   recordUnitTestResult: (params: {
     unitId: string;
     nextUnitId?: string;
-    kind: 'pretest' | 'midtest' | 'unlock_exam' | 'test_out';
+    kind: 'pretest' | 'midtest' | 'sc_practice' | 'unlock_exam' | 'test_out';
     scorePct: number;
     knownWordIds?: string[];
   }) => Promise<void>;
@@ -307,6 +307,8 @@ export const useAppStore = create<AppState>((set, get) => ({
       nextUnitProg.preTestScore = Math.max(existing.preTestScore ?? 0, scorePct);
     } else if (kind === 'midtest') {
       nextUnitProg.midTestScore = Math.max(existing.midTestScore ?? 0, scorePct);
+    } else if (kind === 'sc_practice') {
+      nextUnitProg.scPracticeScore = Math.max(existing.scPracticeScore ?? 0, scorePct);
     } else if (kind === 'unlock_exam') {
       nextUnitProg.unlockExamScore = Math.max(existing.unlockExamScore ?? 0, scorePct);
       if (scorePct >= 100) nextUnitProg.goldCrown = true;

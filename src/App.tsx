@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
-import { ClipboardCheck, Gamepad2, Globe, Moon, Sun } from 'lucide-react';
+import { Gamepad2, Globe, Moon, Sun } from 'lucide-react';
 import { BottomNav, type MainTab } from './components/BottomNav';
 import type { Milestone, RoadmapUnit } from './engines/roadmap';
 import { HomeView, type StudyStartMode } from './features/home/HomeView';
+import { PracticeHub } from './features/practice/PracticeHub';
 import { ProfileView } from './features/settings/ProfileView';
 import type { FlashcardMode } from './features/vocab/FlashcardSession';
 import { VocabHub, type ActiveRoadmapTask, type StudyFormat, type VocabSubTab } from './features/vocab/VocabHub';
@@ -164,13 +165,7 @@ export function App() {
           />
         )}
 
-        {tab === 'practice' && (
-          <section className="card" style={{ textAlign: 'center', padding: '32px 20px' }}>
-            <ClipboardCheck size={42} color="var(--primary)" style={{ marginBottom: 10 }} />
-            <h1 className="hero-title">{t(lang, 'comingSoonPractice')}</h1>
-            <p className="muted" style={{ margin: '8px 0 0' }}>{t(lang, 'comingSoonPracticeDesc')}</p>
-          </section>
-        )}
+        {tab === 'practice' && <PracticeHub />}
 
         {tab === 'games' && (
           <section className="card" style={{ textAlign: 'center', padding: '32px 20px' }}>

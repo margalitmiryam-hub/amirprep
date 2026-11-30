@@ -1,5 +1,5 @@
 import Dexie, { type EntityTable } from 'dexie';
-import type { DailyLog, FlaggedItem, SrsCard, UserProfile, Word } from '../types';
+import type { DailyLog, FlaggedItem, PracticeMistake, QuestionAttempt, SrsCard, UserProfile, Word } from '../types';
 
 export interface PendingSyncItem {
   key: string; // e.g. "card:w_0001" | "profile:default" | "log:2026-11-29" | "custom:c_123" | "flag:f_123"
@@ -15,6 +15,8 @@ class AmirPrepDB extends Dexie {
   flags!: EntityTable<FlaggedItem, 'id'>;
   profile!: EntityTable<UserProfile, 'id'>;
   pendingSync!: EntityTable<PendingSyncItem, 'key'>;
+  attempts!: EntityTable<QuestionAttempt, 'id'>;
+  mistakes!: EntityTable<PracticeMistake, 'qid'>;
 
   constructor() {
     super('amirprep_db');
@@ -25,6 +27,16 @@ class AmirPrepDB extends Dexie {
       flags: 'id, itemId, createdAt',
       profile: 'id',
       pendingSync: 'key, collection, updatedAt',
+    });
+    this.version(2).stores({
+      cards: 'wordId, due, inMyWords, updatedAt',
+      customWords: 'id, en, level',
+      dailyLogs: 'date, updatedAt',
+      flags: 'id, itemId, createdAt',
+      profile: 'id',
+      pendingSync: 'key, collection, updatedAt',
+      attempts: 'id, qid, type, at',
+      mistakes: 'qid, type, lastWrongAt',
     });
   }
 }

@@ -3,6 +3,7 @@ import {
   Check,
   ChevronDown,
   ChevronUp,
+  ClipboardCheck,
   Compass,
   Crown,
   Lock,
@@ -64,6 +65,7 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
     if (completed) return <Check size={22} strokeWidth={2.8} />;
     if (m.kind === 'pretest') return <Compass size={20} />;
     if (m.kind === 'midtest') return <TrendingUp size={20} />;
+    if (m.kind === 'sc_practice') return <ClipboardCheck size={20} />;
     if (m.kind === 'unlock_exam') return <Trophy size={20} />;
     if (isCurrent) return <Sparkles size={20} />;
     return (

@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "sc_001",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1.5,
+    "stem": "____ the heavy rainfall, the outdoor archaeological excavation continued as scheduled.",
+    "options": [
+      "Despite",
+      "Because of",
+      "Due to",
+      "In addition to"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "יש כאן ניגוד בין הגשם הכבד לבין המשך החפירה כמתוכנן, ו-'Despite' (למרות) הוא מילת הקישור המתאימה לפני צירוף שמני.",
+      "en": "There is a contrast between the heavy rainfall and the excavation continuing as scheduled; 'Despite' correctly introduces a contrasting noun phrase."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_002",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1.4,
+    "stem": "____ the new medication reduces pain effectively, it can cause mild drowsiness in some patients.",
+    "options": [
+      "Because",
+      "Unless",
+      "Although",
+      "Since"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המשפט מציג ניגוד בין היתרון של התרופה (הפחתת כאב) לבין תופעת הלוואי שלה (נמנום), ולכן 'Although' (למרות ש-) היא הבחירה הנכונה לפני משפט שלם.",
+      "en": "The sentence contrasts the medication's benefit with its side effect, so 'Although' is the right concessive conjunction before a full clause."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_003",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1.3,
+    "stem": "The bridge sustained severe structural damage during the storm; ____, local authorities closed it to all traffic.",
+    "options": [
+      "however",
+      "therefore",
+      "otherwise",
+      "meanwhile"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "סגירת הגשר היא תוצאה ישירה של הנזק המבני החמור, ולכן 'therefore' (לכן) מבטא כראוי את יחס הסיבה והתוצאה.",
+      "en": "Closing the bridge is the direct result of the severe structural damage, so 'therefore' accurately expresses this cause-and-effect relationship."
+    },
+    "skill": [
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_004",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1.2,
+    "stem": "____ a sudden shortage of microchips, several automobile manufacturers had to delay production.",
+    "options": [
+      "Despite",
+      "Instead of",
+      "Regardless of",
+      "Due to"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "המחסור בשבבים הוא הסיבה לעיכוב בייצור, ו-'Due to' (בשל / עקב) מתאים להצגת סיבה לפני צירוף שמני.",
+      "en": "The microchip shortage caused the production delay, and 'Due to' properly introduces a cause before a noun phrase."
+    },
+    "skill": [
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_005",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1.1,
+    "stem": "____ the research team secures additional funding by Friday, the clinical trial will be postponed until next year.",
+    "options": [
+      "Since",
+      "Unless",
+      "Although",
+      "Whenever"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט מבטא תנאי שלילי: אם הצוות לא ישיג מימון נוסף, הניסוי יידחה. לכן 'Unless' (אלא אם כן) היא המילה המתאימה.",
+      "en": "The sentence states a negative condition: if the team does not secure funding, the trial will be postponed, making 'Unless' the only logical fit."
+    },
+    "skill": [
+      "condition-connector"
+    ]
+  },
+  {
+    "id": "sc_006",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -1,
+    "stem": "Solar energy relies on sunlight to generate electricity, ____ geothermal energy harnesses heat from beneath the Earth's crust.",
+    "options": [
+      "whereas",
+      "because",
+      "unless",
+      "until"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט משווה ומנגיד בין שני מקורות אנרגיה שונים, ו-'whereas' (בעוד ש-) משמש לחיבור בין שתי עובדות מנוגדות.",
+      "en": "The sentence directly compares and contrasts two different energy sources, which is expressed by 'whereas'."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_007",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.9,
+    "stem": "Regular aerobic exercise strengthens the cardiovascular system; ____, studies show that it significantly improves sleep quality.",
+    "options": [
+      "however",
+      "otherwise",
+      "nevertheless",
+      "moreover"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "החלק השני של המשפט מוסיף יתרון נוסף לפעילות גופנית אירובית, ולכן 'moreover' (יתר על כן) מתאים להוספת מידע תומך.",
+      "en": "The second clause adds another positive benefit of aerobic exercise, so 'moreover' is used to introduce supporting information."
+    },
+    "skill": [
+      "addition-connector"
+    ]
+  },
+  {
+    "id": "sc_008",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.8,
+    "stem": "____ the ancient manuscript was written in an undeciphered script, historians could only guess at its exact contents.",
+    "options": [
+      "Although",
+      "Unless",
+      "Since",
+      "Whereas"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "העובדה שכתב היד לא פוענח היא הסיבה לכך שההיסטוריונים יכלו רק לנחש את תוכנו, ולכן 'Since' (מאחר ש-) מתאים כאן.",
+      "en": "The undeciphered script explains why historians could only guess the contents, so 'Since' (meaning 'because') is the correct connector."
+    },
+    "skill": [
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_009",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.7,
+    "stem": "The coastal wetlands were drained to build new resorts; ____, the region lost its natural barrier against hurricane flooding.",
+    "options": [
+      "consequently",
+      "nevertheless",
+      "similarly",
+      "instead"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "אובדן המחסום הטבעי נגד הצפות הוא תוצאה של ייבוש הביצות, ולכן 'consequently' (כתוצאה מכך) הוא הקישור הלוגי הנכון.",
+      "en": "Losing the natural flood barrier is a direct outcome of draining the wetlands, which 'consequently' expresses clearly."
+    },
+    "skill": [
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_010",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.6,
+    "stem": "Early electric cars had a very limited driving range; ____, they attracted a growing number of environmentally conscious buyers.",
+    "options": [
+      "therefore",
+      "furthermore",
+      "consequently",
+      "nevertheless"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "למרות החיסרון של טווח הנסיעה המוגבל, הרכבים משכו קונים; 'nevertheless' (אף על פי כן) מבטא ניגוד מפתיע זה.",
+      "en": "Despite the drawback of limited range, the cars still attracted buyers; 'nevertheless' signals this unexpected contrast."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_011",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.5,
+    "stem": "Students may borrow rare archival books from the university library ____ they read them strictly inside the designated reading room.",
+    "options": [
+      "even though",
+      "provided that",
+      "so that",
+      "now that"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "השאלת הספרים הנדירים מותנית בכך שהסטודנטים יקראו אותם בחדר הקריאה בלבד, ולכן 'provided that' (בתנאי ש-) מתאים כאן.",
+      "en": "Borrowing the rare books is conditional upon reading them inside the reading room, so 'provided that' expresses the required condition."
+    },
+    "skill": [
+      "condition-connector"
+    ]
+  },
+  {
+    "id": "sc_012",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.5,
+    "stem": "The initial survey suggested that consumers preferred lower prices; ____, follow-up interviews revealed that product durability mattered even more.",
+    "options": [
+      "therefore",
+      "likewise",
+      "however",
+      "moreover"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "ממצאי הראיונות סותרים או מסייגים את תוצאות הסקר הראשוני, ולכן 'however' (אולם / עם זאת) הוא מילת הקישור המתאימה.",
+      "en": "The follow-up interviews contradict the initial survey results, so 'however' is needed to mark the contrast."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_013",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.4,
+    "stem": "Many chronic sleep disorders ____ irregular exposure to artificial light late at night.",
+    "options": [
+      "stem from",
+      "result in",
+      "account for",
+      "bring about"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשפט מציין שהפרעות שינה נובעות מחשיפה לאור מלאכותי בלילה, והפועל הביטויי 'stem from' פירושו 'לנבוע מ-'.",
+      "en": "The sentence states that sleep disorders originate from late-night light exposure; 'stem from' means to originate or arise from."
+    },
+    "skill": [
+      "phrasal-verb",
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_014",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.3,
+    "stem": "Renewable sources now ____ nearly forty percent of the country's annual electricity generation.",
+    "options": [
+      "rule out",
+      "stem from",
+      "carry out",
+      "account for"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי 'account for' משמש באנגלית אקדמית במשמעות של 'להוות חלק מ-' או 'להסביר', וכאן הוא מציין את חלקן של האנרגיות המתחדשות בייצור החשמל.",
+      "en": "'Account for' is used to state what proportion or share something makes up—here, nearly forty percent of electricity generation."
+    },
+    "skill": [
+      "phrasal-verb"
+    ]
+  },
+  {
+    "id": "sc_015",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.3,
+    "stem": "After reviewing the laboratory results, the physicians were able to ____ a bacterial infection as the cause of the patient's fever.",
+    "options": [
+      "bring about",
+      "rule out",
+      "carry out",
+      "point out"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הפועל 'rule out' פירושו 'לשלול' אפשרות, וזהו המובן ההגיוני של בדיקות מעבדה ששוללות זיהום חיידקי כגורם לחום.",
+      "en": "'Rule out' means to eliminate or exclude as a possibility, which fits doctors excluding a bacterial infection after reviewing test results."
+    },
+    "skill": [
+      "phrasal-verb"
+    ]
+  },
+  {
+    "id": "sc_016",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.2,
+    "stem": "The invention of the printing press helped ____ a dramatic increase in literacy rates across Europe.",
+    "options": [
+      "stem from",
+      "put off",
+      "bring about",
+      "rule out"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "המצאת הדפוס גרמה לעלייה חדה בשיעורי האוריינות, והפועל 'bring about' פירושו 'להביא ל-' או 'לגרום ל-'.",
+      "en": "The printing press caused a major rise in literacy, and 'bring about' means to cause something to happen."
+    },
+    "skill": [
+      "phrasal-verb",
+      "cause-effect-connector"
+    ]
+  },
+  {
+    "id": "sc_017",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.2,
+    "stem": "____ traditional lecture halls, the new seminar rooms are arranged in circles to encourage active debate.",
+    "options": [
+      "In contrast to",
+      "In addition to",
+      "As a result of",
+      "In accordance with"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "יש כאן ניגוד מפורש בין אולמות הרצאה מסורתיים לבין חדרי הסמינר המעגליים החדשים, ולכן 'In contrast to' (בניגוד ל-) מתאים.",
+      "en": "The sentence explicitly contrasts traditional lecture halls with the new circular seminar rooms, requiring 'In contrast to'."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_018",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.1,
+    "stem": "Marine biologists plan to ____ a three-year study on how ocean acidification affects coral reefs.",
+    "options": [
+      "give up",
+      "carry out",
+      "stem from",
+      "turn down"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הביטוי 'carry out' פירושו 'לבצע' או 'לערוך', והוא הצירוף האקדמי המקובל עם המילה 'study' (מחקר).",
+      "en": "'Carry out' means to conduct or execute, which is the standard academic phrasal verb used with 'a study'."
+    },
+    "skill": [
+      "phrasal-verb"
+    ]
+  },
+  {
+    "id": "sc_019",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": -0.1,
+    "stem": "The museum must maintain strict humidity levels inside the vault; ____, the centuries-old oil paintings will begin to crack.",
+    "options": [
+      "moreover",
+      "therefore",
+      "otherwise",
+      "likewise"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "החלק השני מתאר מה יקרה אם התנאי בחלק הראשון לא יתקיים, ולכן 'otherwise' (אחרת) הוא מילת הקישור המתאימה.",
+      "en": "The second clause describes the negative consequence if the first requirement is not met, so 'otherwise' is the right connector."
+    },
+    "skill": [
+      "condition-connector"
+    ]
+  },
+  {
+    "id": "sc_020",
+    "type": "SC",
+    "unitId": "unit_1_connectors",
+    "difficulty": 0,
+    "stem": "The scholarship committee evaluates every applicant solely on academic merit, ____ their financial background.",
+    "options": [
+      "because of",
+      "in favor of",
+      "by means of",
+      "regardless of"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הוועדה שופטת רק לפי הישגים אקדמיים ללא קשר למצב הכלכלי, ולכן 'regardless of' (ללא קשר ל- / בלי להתחשב ב-) היא התשובה הנכונה.",
+      "en": "The committee judges applicants strictly on academic merit without considering finances, which is expressed by 'regardless of'."
+    },
+    "skill": [
+      "contrast-connector"
+    ]
+  },
+  {
+    "id": "sc_021",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.5,
+    "stem": "Children naturally ____ their native language by listening to and interacting with caregivers during early childhood.",
+    "options": [
+      "acquire",
+      "abandon",
+      "neglect",
+      "oppose"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "הפועל 'acquire' פירושו 'לרכוש' (שפה או מיומנות), והוא מתאים בדיוק לרכישת שפת אם בגיל הרך.",
+      "en": "'Acquire' means to gain or learn a skill or language naturally, making it the exact fit for native language acquisition."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_022",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.4,
+    "stem": "Arctic foxes ____ to freezing winter temperatures by growing a thick white coat that also provides camouflage.",
+    "options": [
+      "object",
+      "refer",
+      "adapt",
+      "belong"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הפועל 'adapt' (להסתגל) מתאר כיצד בעלי חיים מתאימים את עצמם לתנאי סביבה קיצוניים כמו קור עז.",
+      "en": "'Adapt' means to adjust to environmental conditions, which accurately describes how Arctic foxes survive freezing winters."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_023",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.4,
+    "stem": "Although the emergency shelter was small, it had ____ supplies of clean water and food to support the evacuees for a week.",
+    "options": [
+      "hostile",
+      "adequate",
+      "fragile",
+      "obsolete"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "שם התואר 'adequate' פירושו 'מספק' או 'הולם', ומתאים לניגוד עם כך שהמקלט היה קטן אך הכיל מספיק אספקה.",
+      "en": "'Adequate' means sufficient for a specific need, fitting the contrast between the shelter's small size and its enough supplies."
+    },
+    "skill": [
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_024",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.3,
+    "stem": "Before approving the construction of a new highway, environmental engineers must ____ its potential impact on local wildlife.",
+    "options": [
+      "ignore",
+      "conceal",
+      "postpone",
+      "assess"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "מהנדסי סביבה נדרשים להעריך את ההשפעה האפשרית של הכביש לפני אישורו, והפועל 'assess' פירושו 'להעריך' או 'לאמוד'.",
+      "en": "Engineers must examine and judge the highway's possible environmental impact before approval, which is the meaning of 'assess'."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_025",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.3,
+    "stem": "Scientists should never ____ that a correlation between two variables automatically proves a cause-and-effect relationship.",
+    "options": [
+      "prevent",
+      "assume",
+      "resolve",
+      "persuade"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הפועל 'assume' פירושו 'להניח' דבר מה ללא הוכחה, ומתאים לאזהרה המדעית שלא להניח שמִתְאָם מעיד בהכרח על סיבתיות.",
+      "en": "'Assume' means to suppose something without proof, fitting the scientific caution against treating correlation as causation."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_026",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.2,
+    "stem": "During the press conference, the spokesperson offered several concrete examples to ____ the ministry's new tax regulations.",
+    "options": [
+      "clarify",
+      "complicate",
+      "distort",
+      "suppress"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "הדובר הציג דוגמאות מוחשיות כדי להבהיר את התקנות החדשות, והפועל 'clarify' פירושו 'להבהיר'.",
+      "en": "Giving concrete examples serves to make complex regulations easier to understand, which is what 'clarify' means."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_027",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.2,
+    "stem": "Independent laboratory experiments were conducted to ____ the findings reported in the original medical journal article.",
+    "options": [
+      "deny",
+      "delay",
+      "avoid",
+      "confirm"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "במדע עורכים ניסויים בלתי תלויים כדי לאשש ולאמת ממצאים קודמים, והפועל 'confirm' פירושו 'לאשר' או 'לאמת'.",
+      "en": "Independent experiments are typically performed to verify earlier results, so 'confirm' is the logical choice."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_028",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.1,
+    "stem": "A direct ____ of the prolonged drought in the region was a sharp drop in annual grain harvests.",
+    "options": [
+      "origin",
+      "method",
+      "consequence",
+      "purpose"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הירידה החדה ביבולי הדגן היא תוצאה ישירה של הבצורת הממושכת, ושם העצם 'consequence' פירושו 'תוצאה' או 'השלכה'.",
+      "en": "The drop in harvests was a direct result of the drought, and 'consequence' means a result or effect."
+    },
+    "skill": [
+      "academic-noun"
+    ]
+  },
+  {
+    "id": "sc_029",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": -0.1,
+    "stem": "Early detection plays a ____ role in improving survival rates for patients diagnosed with heart disease.",
+    "options": [
+      "crucial",
+      "trivial",
+      "random",
+      "vague"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "לגילוי מוקדם יש תפקיד מכריע בשיפור שיעורי ההישרדות, ושם התואר 'crucial' פירושו 'מכריע' או 'חיוני'.",
+      "en": "Early detection is extremely important for survival rates, and 'crucial' means critical or decisive."
+    },
+    "skill": [
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_030",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0,
+    "stem": "As digital streaming platforms gained popularity, physical DVD sales began to ____ rapidly across global markets.",
+    "options": [
+      "surge",
+      "emerge",
+      "persist",
+      "decline"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "עם עליית שירותי הסטרימינג, מכירות ה-DVD הפיזיים ירדו במהירות; הפועל 'decline' פירושו 'לרדת' או 'לפחות'.",
+      "en": "As streaming rose, physical DVD sales dropped sharply; 'decline' means to decrease in quantity or strength."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_031",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0,
+    "stem": "Recent brain-imaging studies ____ that learning a musical instrument strengthens neural connections linked to memory.",
+    "options": [
+      "contradict",
+      "demonstrate",
+      "overlook",
+      "undermine"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הפועל 'demonstrate' פירושו 'להדגים' או 'להוכיח', והוא הפועל האקדמי המתאים לתיאור ממצאי מחקרים.",
+      "en": "'Demonstrate' means to clearly show or prove through evidence, fitting how research studies present findings."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_032",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.1,
+    "stem": "The English word 'democracy' is ____ from two ancient Greek terms meaning 'people' and 'rule'.",
+    "options": [
+      "prevented",
+      "protected",
+      "derived",
+      "excluded"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי 'is derived from' פירושו 'נגזר מ-' או 'מקורו ב-', והוא הצירוף המדויק לתיאור אטימולוגיה של מילים.",
+      "en": "'Derived from' means originating or formed from a source, which is the standard term for word etymology."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_033",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.1,
+    "stem": "Over time, repeated exposure to loud industrial noise can permanently ____ a worker's ability to hear high-pitched sounds.",
+    "options": [
+      "diminish",
+      "expand",
+      "accelerate",
+      "multiply"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "חשיפה ממושכת לרעש חזק מפחיתה את יכולת השמיעה, והפועל 'diminish' פירושו 'להפחית' או 'לצמצם'.",
+      "en": "Repeated loud noise reduces hearing ability, and 'diminish' means to make smaller or less."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_034",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.2,
+    "stem": "Although the two bird species share the same forest habitat, each has a ____ mating call that prevents interbreeding.",
+    "options": [
+      "identical",
+      "distinct",
+      "ambiguous",
+      "redundant"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "כדי למנוע הכלאה בין המינים, לכל מין יש קריאת חיזור נבדלת וייחודית; 'distinct' פירושו 'מובחן' או 'נבדל'.",
+      "en": "To prevent interbreeding, each species must have a clearly different call, which is the exact meaning of 'distinct'."
+    },
+    "skill": [
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_035",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.2,
+    "stem": "Because the university attracts students from over eighty countries, its campus hosts a remarkably ____ range of cultural perspectives.",
+    "options": [
+      "uniform",
+      "scarce",
+      "diverse",
+      "rigid"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "נוכחות של סטודנטים ממעל שמונים מדינות יוצרת מגוון רחב של נקודות מבט, ושם התואר 'diverse' פירושו 'מגוון'.",
+      "en": "Students from over eighty countries create a wide variety of viewpoints, so 'diverse' is the only logical adjective."
+    },
+    "skill": [
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_036",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.3,
+    "stem": "Following the decline of the feudal system, a wealthy merchant class began to ____ as a major political force in European cities.",
+    "options": [
+      "vanish",
+      "collapse",
+      "subside",
+      "emerge"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "לאחר דעיכת הפיאודליזם, מעמד הסוחרים החל לעלות ולהופיע ככוח פוליטי משמעותי; 'emerge' פירושו 'להגיח' או 'להופיע כגורם חדש'.",
+      "en": "After feudalism declined, the merchant class rose to prominence; 'emerge' means to come into view or become prominent."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_037",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.3,
+    "stem": "Adding natural daylight and indoor plants to office spaces has been shown to ____ employee concentration and overall mood.",
+    "options": [
+      "enhance",
+      "impair",
+      "restrict",
+      "deplete"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "אור טבעי וצמחים משפרים את הריכוז ואת מצב הרוח, והפועל 'enhance' פירושו 'לשפר' או 'להעצים'.",
+      "en": "Natural light and plants improve focus and mood, and 'enhance' means to increase or improve in quality."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_038",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.4,
+    "stem": "In 1948, international delegates met to ____ a formal framework for protecting universal human rights.",
+    "options": [
+      "abolish",
+      "establish",
+      "violate",
+      "disrupt"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הנציגים התכנסו כדי להקים ולבסס מסגרת רשמית להגנה על זכויות אדם, והפועל 'establish' פירושו 'להקים' או 'לבסס'.",
+      "en": "The delegates gathered to create a formal system for human rights protection, which 'establish' accurately conveys."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_039",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.4,
+    "stem": "Peer reviewers carefully ____ the methodology and statistical analysis of a manuscript before recommending it for publication.",
+    "options": [
+      "fabricate",
+      "duplicate",
+      "evaluate",
+      "eliminate"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "תפקידם של סוקרי עמיתים הוא לבחון ולהעריך את איכות המחקר לפני פרסומו, והפועל 'evaluate' פירושו 'להעריך' או 'לבחון'.",
+      "en": "Peer reviewers examine and judge the quality of a study's methods and statistics, which is what 'evaluate' means."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_040",
+    "type": "SC",
+    "unitId": "unit_2_level1",
+    "difficulty": 0.5,
+    "stem": "The construction of a high-speed rail line between the two capitals is expected to ____ regional trade and tourism.",
+    "options": [
+      "obstruct",
+      "prohibit",
+      "complicate",
+      "facilitate"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "רכבת מהירה בין שתי ערי בירה מקלה ומקדמת מסחר ותיירות, והפועל 'facilitate' פירושו 'להקל' או 'לאפשר'.",
+      "en": "A high-speed rail link makes trade and tourism easier and smoother, which is the exact meaning of 'facilitate'."
+    },
+    "skill": [
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_041",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.5,
+    "stem": "Because the instructions were ____, participants interpreted the memory task in completely different ways.",
+    "options": [
+      "ambiguous",
+      "abundant",
+      "authentic",
+      "autonomous"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "המשתתפים פירשו את המטלה בדרכים שונות לגמרי — כלומר ההוראות היו דו-משמעיות או מעורפלות (ambiguous).",
+      "en": "Participants interpreted the task in completely different ways, showing the instructions were unclear or 'ambiguous'."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_042",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.5,
+    "stem": "Although physical therapy cannot cure the spinal injury completely, it can significantly ____ the patient's daily pain.",
+    "options": [
+      "accelerate",
+      "alleviate",
+      "allocate",
+      "accumulate"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המשפט מציב ניגוד: הפיזיותרפיה לא מרפאה לגמרי, אבל היא יכולה להקל באופן משמעותי (alleviate) על הכאב היומיומי.",
+      "en": "The contrast with 'cannot cure completely' shows the therapy eases or reduces pain, which is 'alleviate'."
+    },
+    "skill": [
+      "science-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_043",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.6,
+    "stem": "To prevent unconscious ____ from influencing the results, the evaluators did not know which candidates had written each essay.",
+    "options": [
+      "clarity",
+      "capacity",
+      "bias",
+      "balance"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הסתרת זהות המועמדים נועדה למנוע מהטיה (bias) לא-מודעת להשפיע על הערכת החיבורים.",
+      "en": "Hiding candidates' identities prevents unfair prejudice or 'bias' from affecting how essays are scored."
+    },
+    "skill": [
+      "psychology-vocab",
+      "research-methods"
+    ]
+  },
+  {
+    "id": "sc_044",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.6,
+    "stem": "Unlike a temporary bout of insomnia before an exam, ____ sleep deprivation lasts for months and severely harms cardiovascular health.",
+    "options": [
+      "casual",
+      "candid",
+      "civic",
+      "chronic"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הניגוד ל-'temporary' (זמני) והתיאור 'lasts for months' מצביעים על מצב מתמשך/כרוני (chronic).",
+      "en": "Contrasted with 'temporary' and described as lasting for months, the sleep deprivation is long-term or 'chronic'."
+    },
+    "skill": [
+      "science-vocab",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_045",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "After reorganizing her scattered notes into clear sections, the researcher presented a ____ argument that everyone could easily follow.",
+    "options": [
+      "coherent",
+      "complacent",
+      "contagious",
+      "cautious"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "ארגון הערות מפוזרות לחלקים ברורים שקל לעקוב אחריהם יוצר טיעון עקבי ובהיר (coherent).",
+      "en": "Reorganizing scattered notes so everyone can easily follow produces a logical, unified, or 'coherent' argument."
+    },
+    "skill": [
+      "academic-adj",
+      "context-clues"
+    ]
+  },
+  {
+    "id": "sc_046",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "The clinical trial produced such ____ evidence that even the most skeptical doctors agreed to adopt the new protocol.",
+    "options": [
+      "conventional",
+      "compelling",
+      "comparable",
+      "compatible"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "אם אפילו הרופאים הספקנים ביותר השתכנעו לאמץ את הפרוטוקול, הראיות היו משכנעות מאוד (compelling).",
+      "en": "Evidence strong enough to persuade even the most skeptical doctors is 'compelling'."
+    },
+    "skill": [
+      "research-methods",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_047",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.7,
+    "stem": "After reviewing decades of temperature records, climate scientists reached a broad ____ that global warming is accelerating.",
+    "options": [
+      "conflict",
+      "consequence",
+      "consensus",
+      "constraint"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הצירוף 'reached a broad ____' בהקשר של מדענים שמסכימים על ממצא מתאים להסכמה כללית/קונצנזוס (consensus).",
+      "en": "Scientists arriving at general agreement on a conclusion is referred to as reaching a 'consensus'."
+    },
+    "skill": [
+      "science-vocab",
+      "academic-noun"
+    ]
+  },
+  {
+    "id": "sc_048",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "The team's recent brain-imaging findings directly ____ the older theory that language is processed in only one hemisphere.",
+    "options": [
+      "consolidate",
+      "complement",
+      "compensate",
+      "contradict"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "ממצאים חדשים שסותרים תיאוריה ישנה יותר מתוארים באמצעות הפועל לסתור (contradict).",
+      "en": "New findings that oppose or go against an older theory 'contradict' it."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_049",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "Several longitudinal studies show that high levels of workplace stress strongly ____ with elevated blood pressure.",
+    "options": [
+      "correlate",
+      "collaborate",
+      "circulate",
+      "cultivate"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "מחקרי אורך בוחנים קשר סטטיסטי בין משתנים; הפועל 'correlate with' פירושו להיות במתאם/בקשר עם.",
+      "en": "In research, variables that rise or fall together are said to 'correlate' with one another."
+    },
+    "skill": [
+      "research-methods",
+      "science-vocab"
+    ]
+  },
+  {
+    "id": "sc_050",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.8,
+    "stem": "Before citing an online article in a psychology paper, students must verify that it comes from a ____ peer-reviewed source.",
+    "options": [
+      "curious",
+      "credible",
+      "crowded",
+      "courteous"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "לפני ציטוט מאמר בעבודה אקדמית יש לוודא שהוא מגיע ממקור אמין/מהימן (credible) שעבר ביקורת עמיתים.",
+      "en": "Peer-reviewed academic sources are checked to ensure they are trustworthy and 'credible'."
+    },
+    "skill": [
+      "research-methods",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_051",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Without regular maintenance and funding, the historic laboratory's equipment began to ____ rapidly.",
+    "options": [
+      "diversify",
+      "dominate",
+      "deteriorate",
+      "demonstrate"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "ללא תחזוקה ומימון סדירים, מצב הציוד מידרדר (deteriorate) במהירות.",
+      "en": "Lack of maintenance and funding causes equipment to decline in condition, or 'deteriorate'."
+    },
+    "skill": [
+      "academic-verb",
+      "cause-effect"
+    ]
+  },
+  {
+    "id": "sc_052",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Auditors noticed a sharp ____ between the number of hours employees reported working and the logs recorded by the security system.",
+    "options": [
+      "dedication",
+      "dependency",
+      "distribution",
+      "discrepancy"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "המבקרים הבחינו בפער/אי-התאמה (discrepancy) בין הדיווח העצמי של העובדים לבין רישומי מערכת האבטחה.",
+      "en": "An unexpected difference or mismatch between two sets of records is a 'discrepancy'."
+    },
+    "skill": [
+      "academic-noun",
+      "research-methods"
+    ]
+  },
+  {
+    "id": "sc_053",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 0.9,
+    "stem": "Neuroscientists found that familiar scents can ____ vivid childhood memories more effectively than visual cues.",
+    "options": [
+      "elicit",
+      "eliminate",
+      "endure",
+      "enforce"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "ריחות מוכרים מסוגלים לעורר/להפיק (elicit) זיכרונות ילדות חיים יותר מרמזים חזותיים.",
+      "en": "To draw out or evoke a memory or emotional response is to 'elicit' it."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_054",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "Physicians who demonstrate genuine ____ toward anxious patients tend to build stronger trust and achieve better treatment adherence.",
+    "options": [
+      "efficiency",
+      "empathy",
+      "eloquence",
+      "endurance"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "רופאים המגלים אמפתיה (empathy) — הבנה והזדהות עם רגשות מטופלים חרדים — בונים אמון חזק יותר.",
+      "en": "Understanding and sharing the feelings of anxious patients is 'empathy'."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-noun"
+    ]
+  },
+  {
+    "id": "sc_055",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "Prolonged social isolation can ____ existing symptoms of depression, making recovery far more difficult.",
+    "options": [
+      "evaluate",
+      "excavate",
+      "exacerbate",
+      "exaggerate"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "בידוד חברתי ממושך עלול להחמיר (exacerbate) תסמיני דיכאון קיימים ולהקשות על ההחלמה.",
+      "en": "Making existing symptoms worse and recovery harder is the exact meaning of 'exacerbate'."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_056",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1,
+    "stem": "While building an underground rail network sounded ideal in theory, engineers concluded it was not economically ____ given the city's limited budget.",
+    "options": [
+      "fertile",
+      "fluent",
+      "formal",
+      "feasible"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הניגוד בין 'ideal in theory' לתקציב המוגבל של העיר מראה שהפרויקט אינו ישים/בר-ביצוע (feasible) מבחינה כלכלית.",
+      "en": "Contrasted with 'ideal in theory', a project that cannot be practically carried out within budget is not 'feasible'."
+    },
+    "skill": [
+      "academic-adj",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_057",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Coral reefs are remarkably ____ ecosystems; even a one-degree rise in ocean temperature can trigger widespread bleaching.",
+    "options": [
+      "fragile",
+      "fierce",
+      "flexible",
+      "frantic"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "העובדה שאפילו עלייה של מעלה אחת גורמת להלבנה נרחבת מוכיחה ששוניות האלמוגים הן מערכות אקולוגיות שבריריות/עדינות (fragile).",
+      "en": "Being severely damaged by just a one-degree temperature change shows the ecosystem is delicate or 'fragile'."
+    },
+    "skill": [
+      "science-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_058",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.1,
+    "stem": "Because glucose levels naturally ____ throughout the day in response to meals and exercise, doctors often track them continuously.",
+    "options": [
+      "flourish",
+      "fluctuate",
+      "formulate",
+      "fabricate"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "רמות הגלוקוז עולות ויורדות/מתנדנדות (fluctuate) באופן טבעי לאורך היום בתגובה לארוחות ולפעילות גופנית.",
+      "en": "Levels that rise and fall irregularly in response to meals and activity 'fluctuate'."
+    },
+    "skill": [
+      "science-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_059",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.2,
+    "stem": "Educators emphasize that classrooms welcoming open questions ____ intellectual curiosity and independent thinking.",
+    "options": [
+      "forbid",
+      "fracture",
+      "foster",
+      "forfeit"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "כיתות שמעודדות שאלות פתוחות מטפחות ומקדמות (foster) סקרנות אינטלקטואלית וחשיבה עצמאית.",
+      "en": "Supportive classrooms encourage the growth of curiosity and independent thinking, meaning they 'foster' them."
+    },
+    "skill": [
+      "psychology-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_060",
+    "type": "SC",
+    "unitId": "unit_3_level2",
+    "difficulty": 1.2,
+    "stem": "Before collecting any survey data, the graduate student formulated a testable ____ predicting that bilingual children would outperform monolinguals on attention-switching tasks.",
+    "options": [
+      "hierarchy",
+      "heritage",
+      "habitat",
+      "hypothesis"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "לפני איסוף נתונים, החוקרת מנסחת השערה (hypothesis) שניתנת לבדיקה וחוזה את תוצאות המחקר.",
+      "en": "A testable prediction formulated before collecting data is a 'hypothesis'."
+    },
+    "skill": [
+      "research-methods",
+      "academic-noun"
+    ]
+  },
+  {
+    "id": "sc_061",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.2,
+    "stem": "Once considered a luxury reserved for executives, smartphones have become so ____ that sociologists struggle to find adults who do not own one.",
+    "options": [
+      "unanimous",
+      "ubiquitous",
+      "unwarranted",
+      "utilitarian"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המעבר ממותרות לנפוצות כזו שקשה למצוא מבוגר ללא סמארטפון מצביע על כך שהם נמצאים בכל מקום (ubiquitous).",
+      "en": "Something present everywhere—so common that almost every adult owns one—is 'ubiquitous'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_062",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.3,
+    "stem": "The committee's final ruling was ____, leaving no room for doubt about whether the pharmaceutical company had violated safety rules.",
+    "options": [
+      "unassuming",
+      "unilateral",
+      "unequivocal",
+      "unconventional"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "הביטוי 'leaving no room for doubt' (לא הותירה מקום לספק) מגדיר במדויק החלטה חד-משמעית (unequivocal).",
+      "en": "A ruling that leaves no room for doubt is completely clear and 'unequivocal'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_063",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.3,
+    "stem": "Historians described the rapid global coordination of vaccine research as ____, noting that no comparable effort had ever occurred before.",
+    "options": [
+      "unfounded",
+      "untenable",
+      "unobtrusive",
+      "unprecedented"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הביטוי 'no comparable effort had ever occurred before' מצביע על אירוע חסר תקדים (unprecedented).",
+      "en": "Something that has never happened or been done before is 'unprecedented'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "context-clues"
+    ]
+  },
+  {
+    "id": "sc_064",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.3,
+    "stem": "Relying exclusively on volunteers from a single university can ____ the validity of a study by making its results impossible to generalize.",
+    "options": [
+      "undermine",
+      "undertake",
+      "underscore",
+      "uphold"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "הסתמכות על מדגם צר שמונע הכללה מחלישה ומערערת (undermine) את תוקף המחקר.",
+      "en": "Weakening the validity of a study so its findings cannot be generalized is to 'undermine' it."
+    },
+    "skill": [
+      "exemption-vocab",
+      "research-methods"
+    ]
+  },
+  {
+    "id": "sc_065",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.4,
+    "stem": "Rather than clinging to abstract economic theories, the new minister adopted a ____ approach focused on policies that could deliver immediate relief.",
+    "options": [
+      "paradoxical",
+      "pragmatic",
+      "perpetual",
+      "pretentious"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "הניגוד לתיאוריות מופשטות והמיקוד במדיניות שמביאה תוצאות מעשיות מתארים גישה מעשית/פרגמטית (pragmatic).",
+      "en": "Focusing on practical, workable solutions instead of abstract theory describes a 'pragmatic' approach."
+    },
+    "skill": [
+      "exemption-vocab",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_066",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.4,
+    "stem": "Epidemiologists noted that vitamin D deficiency is particularly ____ in northern latitudes, where winter sunlight is scarce.",
+    "options": [
+      "peculiar",
+      "preliminary",
+      "prevalent",
+      "peripheral"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "מחסור בוויטמין D נפוץ במיוחד (prevalent) בקווי רוחב צפוניים שבהם אור השמש בחורף מועט.",
+      "en": "A condition that occurs widely in a particular region or population is 'prevalent'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "science-vocab"
+    ]
+  },
+  {
+    "id": "sc_067",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.5,
+    "stem": "Early childhood nutrition has a ____ impact on cognitive development, shaping memory and learning capacity well into adulthood.",
+    "options": [
+      "petty",
+      "placid",
+      "partial",
+      "profound"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "השפעה שמעצבת את הזיכרון ויכולת הלמידה עד לבגרות היא השפעה עמוקה ומרחיקת לכת (profound).",
+      "en": "An impact that deeply shapes cognitive capacity all the way into adulthood is 'profound'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "psychology-vocab"
+    ]
+  },
+  {
+    "id": "sc_068",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.5,
+    "stem": "An astonishingly ____ scholar, Professor Levi published over thirty monographs and two hundred peer-reviewed articles during her career.",
+    "options": [
+      "prolific",
+      "prudent",
+      "pensive",
+      "plausible"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "חוקרת שפרסמה מעל שלושים ספרים ומאתיים מאמרים היא חוקרת פורייה ביותר (prolific).",
+      "en": "A scholar who produces a very large quantity of published work is 'prolific'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_069",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.5,
+    "stem": "Every spacecraft component must pass ____ thermal and vibration tests before engineers certify it for launch.",
+    "options": [
+      "reckless",
+      "rigorous",
+      "rudimentary",
+      "reclusive"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "רכיבי חללית חייבים לעבור בדיקות קפדניות ומחמירות (rigorous) לפני אישורם לשיגור.",
+      "en": "Thorough, strict, and demanding testing standards are described as 'rigorous'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "science-vocab"
+    ]
+  },
+  {
+    "id": "sc_070",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.6,
+    "stem": "Developmental psychologists study why some children exposed to severe adversity remain remarkably ____, recovering quickly and thriving in school.",
+    "options": [
+      "remorseful",
+      "resentful",
+      "resilient",
+      "reticent"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "ילדים שמתאוששים במהירות ממצוקה קשה וממשיכים לשגשג מפגינים חוסן נפשי (resilient).",
+      "en": "Being able to recover quickly and thrive after severe adversity is the definition of 'resilient'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "psychology-vocab"
+    ]
+  },
+  {
+    "id": "sc_071",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.6,
+    "stem": "Once the hospital introduced automated digital charting, maintaining duplicate paper binders became completely ____.",
+    "options": [
+      "relevant",
+      "reputable",
+      "reluctant",
+      "redundant"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "לאחר הכנסת מערכת דיגיטלית אוטומטית, ניהול קלסרי נייר כפולים הפך למיותר (redundant).",
+      "en": "Keeping duplicate paper records after automation makes them unnecessary or 'redundant'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_072",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.7,
+    "stem": "New DNA evidence enabled archaeologists to ____ the long-standing claim that the two ancient populations had never intermarried.",
+    "options": [
+      "refute",
+      "revere",
+      "retain",
+      "replicate"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "ראיות DNA חדשות אפשרו לארכיאולוגים להפריך (refute) טענה ותיקה.",
+      "en": "To disprove a claim using new evidence is to 'refute' it."
+    },
+    "skill": [
+      "exemption-vocab",
+      "research-methods"
+    ]
+  },
+  {
+    "id": "sc_073",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.7,
+    "stem": "Because the two telescopes recorded conflicting distances for the same galaxy, astronomers spent months trying to ____ the measurements.",
+    "options": [
+      "renounce",
+      "reconcile",
+      "reprimand",
+      "relinquish"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "כאשר שתי מדידות סותרות זו את זו, החוקרים מנסים ליישב ביניהן (reconcile) ולהביאן לידי התאמה.",
+      "en": "Attempting to resolve conflicting measurements and bring them into agreement is to 'reconcile' them."
+    },
+    "skill": [
+      "exemption-vocab",
+      "science-vocab"
+    ]
+  },
+  {
+    "id": "sc_074",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.7,
+    "stem": "Independent reviewers will ____ every statistical calculation in the manuscript to ensure that no subtle errors escaped notice.",
+    "options": [
+      "speculate",
+      "summarize",
+      "scrutinize",
+      "subsidize"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "סוקרים עצמאיים בוחנים בדקדקנות (scrutinize) כל חישוב סטטיסטי כדי לוודא שלא חמקו שגיאות עדינות.",
+      "en": "Examining every calculation closely and critically to catch subtle errors is to 'scrutinize' it."
+    },
+    "skill": [
+      "exemption-vocab",
+      "research-methods"
+    ]
+  },
+  {
+    "id": "sc_075",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.8,
+    "stem": "Unlike the steady monsoon rains of southern Asia, rainfall in the Atacama Desert is extremely ____, occurring only once every few years.",
+    "options": [
+      "systematic",
+      "sustainable",
+      "synchronous",
+      "sporadic"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "בניגוד לגשמי מונסון סדירים, גשם שמתרחש רק מדי כמה שנים הוא מקוטע/אקראי ובלתי סדיר (sporadic).",
+      "en": "Contrasted with steady rain, rainfall occurring only at irregular, infrequent intervals is 'sporadic'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_076",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.8,
+    "stem": "Following the contamination scandal, health authorities imposed ____ hygiene regulations that forced dozens of factories to upgrade their equipment.",
+    "options": [
+      "stringent",
+      "superficial",
+      "sluggish",
+      "serene"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "בעקבות שערוריית הזיהום, הרשויות הטילו תקנות היגיינה מחמירות (stringent) שאילצו מפעלים לשדרג את הציוד.",
+      "en": "Strict, demanding regulations imposed after a safety scandal are 'stringent'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "academic-adj"
+    ]
+  },
+  {
+    "id": "sc_077",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.8,
+    "stem": "The author makes bold claims about ancient trade routes, yet fails to ____ them with archaeological artifacts or primary texts.",
+    "options": [
+      "subvert",
+      "substantiate",
+      "surpass",
+      "suppress"
+    ],
+    "answer": 1,
+    "explanation": {
+      "he": "המחבר מעלה טענות נועזות אך אינו מבסס/מאשש אותן (substantiate) באמצעות ממצאים ארכיאולוגיים או מקורות ראשוניים.",
+      "en": "To support bold claims with concrete evidence is to 'substantiate' them."
+    },
+    "skill": [
+      "exemption-vocab",
+      "academic-verb"
+    ]
+  },
+  {
+    "id": "sc_078",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.9,
+    "stem": "Sleep-deprived eyewitnesses are far more ____ to leading questions, often incorporating false details suggested by interviewers into their memories.",
+    "options": [
+      "skeptical",
+      "sympathetic",
+      "susceptible",
+      "subordinate"
+    ],
+    "answer": 2,
+    "explanation": {
+      "he": "עדי ראייה הסובלים מחוסר שינה פגיעים ורגישים יותר להשפעה (susceptible) של שאלות מנחות ומטמיעים פרטים שגויים.",
+      "en": "Being easily influenced or vulnerable to misleading suggestions is being 'susceptible' to them."
+    },
+    "skill": [
+      "exemption-vocab",
+      "psychology-vocab"
+    ]
+  },
+  {
+    "id": "sc_079",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 1.9,
+    "stem": "Although no formal treaty was ever signed, the neighboring tribes maintained a ____ agreement to share the mountain pastures during droughts.",
+    "options": [
+      "turbulent",
+      "tangible",
+      "tedious",
+      "tacit"
+    ],
+    "answer": 3,
+    "explanation": {
+      "he": "הסכם שמעולם לא נחתם רשמית אך מובן ומתקיים בפועל הוא הסכם שבשתיקה/משתמע (tacit).",
+      "en": "An agreement understood and followed without being formally stated or written down is 'tacit'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "contrast-clues"
+    ]
+  },
+  {
+    "id": "sc_080",
+    "type": "SC",
+    "unitId": "unit_4_level3",
+    "difficulty": 2,
+    "stem": "The mood boost produced by caffeine proved ____; within two hours, participants' alertness dropped back to baseline levels.",
+    "options": [
+      "transient",
+      "tenacious",
+      "tactful",
+      "thorough"
+    ],
+    "answer": 0,
+    "explanation": {
+      "he": "שיפור במצב הרוח שנעלם תוך שעתיים וחוזר לרמת הבסיס הוא חולף/זמני (transient).",
+      "en": "An effect that lasts only briefly before fading back to baseline is 'transient'."
+    },
+    "skill": [
+      "exemption-vocab",
+      "psychology-vocab"
+    ]
+  }
+]

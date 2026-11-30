@@ -2,21 +2,25 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const WORDS_DIR = path.resolve(process.cwd(), 'content/words');
+const QUESTIONS_DIR = path.resolve(process.cwd(), 'content/questions');
 const VALID_POS = new Set(['n', 'v', 'adj', 'adv', 'conn', 'phr']);
 const VALID_LEVELS = new Set([1, 2, 3, 4, 5]);
+const VALID_QTYPES = new Set(['SC', 'RS', 'RC', 'GRAMMAR', 'WORDFORM', 'LISTEN']);
 
-const files = fs.readdirSync(WORDS_DIR).filter((f) => f.endsWith('.json')).sort();
-if (files.length === 0) {
+const errors = [];
+
+// 1. Validate vocabulary words
+const wordFiles = fs.readdirSync(WORDS_DIR).filter((f) => f.endsWith('.json')).sort();
+if (wordFiles.length === 0) {
   console.error('No word JSON files found in', WORDS_DIR);
   process.exit(1);
 }
 
 const seenIds = new Set();
 const seenEn = new Map();
-const errors = [];
-let total = 0;
+let totalWords = 0;
 
-for (const file of files) {
+for (const file of wordFiles) {
   const fullPath = path.join(WORDS_DIR, file);
   let items;
   try {
@@ -33,7 +37,7 @@ for (const file of files) {
   for (let i = 0; i < items.length; i++) {
     const w = items[i];
     const loc = `${file}[${i}] (${w?.id || 'no-id'})`;
-    total++;
+    totalWords++;
 
     if (!w.id || typeof w.id !== 'string') errors.push(`${loc}: missing string id`);
     else if (seenIds.has(w.id)) errors.push(`${loc}: duplicate id ${w.id}`);
@@ -54,7 +58,57 @@ for (const file of files) {
   }
 }
 
-console.log(`Validated ${total} words across ${files.length} files.`);
+// 2. Validate Amirnet practice questions (if present)
+let totalQuestions = 0;
+if (fs.existsSync(QUESTIONS_DIR)) {
+  const qFiles = fs.readdirSync(QUESTIONS_DIR).filter((f) => f.endsWith('.json')).sort();
+  const seenQIds = new Set();
+  const seenStems = new Set();
+
+  for (const file of qFiles) {
+    const fullPath = path.join(QUESTIONS_DIR, file);
+    let items;
+    try {
+      items = JSON.parse(fs.readFileSync(fullPath, 'utf8'));
+    } catch (err) {
+      errors.push(`questions/${file}: invalid JSON (${err.message})`);
+      continue;
+    }
+    if (!Array.isArray(items)) {
+      errors.push(`questions/${file}: root must be an array`);
+      continue;
+    }
+
+    for (let i = 0; i < items.length; i++) {
+      const q = items[i];
+      const loc = `questions/${file}[${i}] (${q?.id || 'no-id'})`;
+      totalQuestions++;
+
+      if (!q.id || typeof q.id !== 'string') errors.push(`${loc}: missing id`);
+      else if (seenQIds.has(q.id)) errors.push(`${loc}: duplicate id ${q.id}`);
+      else seenQIds.add(q.id);
+
+      if (!VALID_QTYPES.has(q.type)) errors.push(`${loc}: invalid type "${q.type}"`);
+      if (!q.unitId || typeof q.unitId !== 'string') errors.push(`${loc}: missing unitId`);
+      if (!q.stem || typeof q.stem !== 'string') errors.push(`${loc}: missing stem`);
+      else {
+        if (q.type === 'SC' && !q.stem.includes('____')) errors.push(`${loc}: SC stem missing "____"`);
+        const sk = q.stem.trim().toLowerCase();
+        if (seenStems.has(sk)) errors.push(`${loc}: duplicate stem`);
+        else seenStems.add(sk);
+      }
+
+      if (!Array.isArray(q.options) || q.options.length !== 4 || new Set(q.options.map((o) => String(o).toLowerCase())).size !== 4) {
+        errors.push(`${loc}: options must be 4 distinct strings`);
+      }
+      if (![0, 1, 2, 3].includes(q.answer)) errors.push(`${loc}: answer must be 0..3`);
+      if (!q.explanation?.he || !q.explanation?.en) errors.push(`${loc}: missing bilingual explanation`);
+      if (!Array.isArray(q.skill) || q.skill.length === 0) errors.push(`${loc}: missing skill tags`);
+    }
+  }
+}
+
+console.log(`Validated ${totalWords} words and ${totalQuestions} questions.`);
 if (errors.length > 0) {
   console.error(`Found ${errors.length} errors (showing first 30):`);
   for (const e of errors.slice(0, 30)) console.error(' -', e);
