@@ -1,0 +1,289 @@
+import { useRef, useState } from 'react';
+import { Cloud, CloudOff, Download, LogIn, LogOut, RefreshCw, Trash2, Upload } from 'lucide-react';
+import { t } from '../../i18n/translations';
+import { saveFirebaseConfig, type FirebaseWebConfig } from '../../services/firebase';
+import { useAppStore } from '../../store/useAppStore';
+import type { BackupPayload } from '../../types';
+
+export function ProfileView() {
+  const {
+    profile,
+    flags,
+    user,
+    syncStatus,
+    firebaseReady,
+    updateProfile,
+    signIn,
+    signOut,
+    triggerSync,
+    exportBackup,
+    importBackup,
+    resetAll,
+  } = useAppStore();
+  const lang = profile.lang;
+
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
+  const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [fbModalOpen, setFbModalOpen] = useState(false);
+  const [fbJson, setFbJson] = useState('');
+  const [authErr, setAuthErr] = useState<string | null>(null);
+
+  const handleExport = async () => {
+    const payload = await exportBackup();
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `amirprep-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+  };
+
+  const handleImport = async (file: File) => {
+    try {
+      const text = await file.text();
+      const parsed = JSON.parse(text) as BackupPayload;
+      await importBackup(parsed);
+      setStatusMsg(t(lang, 'backupImported'));
+    } catch {
+      setStatusMsg(t(lang, 'backupError'));
+    }
+    setTimeout(() => setStatusMsg(null), 3000);
+  };
+
+  const handleSaveFirebase = () => {
+    try {
+      const parsed = JSON.parse(fbJson) as Partial<FirebaseWebConfig>;
+      if (!parsed.apiKey || !parsed.projectId || !parsed.authDomain) {
+        throw new Error('Missing required fields');
+      }
+      saveFirebaseConfig(parsed as FirebaseWebConfig);
+      window.location.reload();
+    } catch {
+      setAuthErr('Invalid JSON config. Required: apiKey, authDomain, projectId, appId.');
+    }
+  };
+
+  const handleSignIn = async () => {
+    setAuthErr(null);
+    try {
+      await signIn();
+    } catch (e) {
+      setAuthErr((e as Error).message || 'Sign-in failed');
+    }
+  };
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+      <h1 className="hero-title" style={{ margin: 0 }}>{t(lang, 'settingsTitle')}</h1>
+
+      <section className="card">
+        <div className="setting-row">
+          <span>{t(lang, 'languageLabel')}</span>
+          <div style={{ display: 'flex', gap: 6 }}>
+            <button
+              type="button"
+              className={`filter-chip ${lang === 'he' ? 'active' : ''}`}
+              onClick={() => void updateProfile({ lang: 'he' })}
+            >
+              עברית
+            </button>
+            <button
+              type="button"
+              className={`filter-chip ${lang === 'en' ? 'active' : ''}`}
+              onClick={() => void updateProfile({ lang: 'en' })}
+            >
+              English
+            </button>
+          </div>
+        </div>
+
+        <div className="setting-row">
+          <span>{t(lang, 'themeLabel')}</span>
+          <div style={{ display: 'flex', gap: 6 }}>
+            <button
+              type="button"
+              className={`filter-chip ${profile.theme === 'light' ? 'active' : ''}`}
+              onClick={() => void updateProfile({ theme: 'light' })}
+            >
+              {t(lang, 'themeLight')}
+            </button>
+            <button
+              type="button"
+              className={`filter-chip ${profile.theme === 'dark' ? 'active' : ''}`}
+              onClick={() => void updateProfile({ theme: 'dark' })}
+            >
+              {t(lang, 'themeDark')}
+            </button>
+          </div>
+        </div>
+
+        <div className="setting-row">
+          <span>{t(lang, 'dailyGoalLabel')}</span>
+          <div style={{ display: 'flex', gap: 6 }}>
+            {[10, 15, 20, 30].map((n) => (
+              <button
+                key={n}
+                type="button"
+                className={`filter-chip ${profile.dailyNewGoal === n ? 'active' : ''}`}
+                onClick={() => void updateProfile({ dailyNewGoal: n })}
+              >
+                {n}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="setting-row">
+          <span>{t(lang, 'ttsSpeedLabel')}</span>
+          <div style={{ display: 'flex', gap: 6 }}>
+            {[0.8, 0.95, 1.15].map((r) => (
+              <button
+                key={r}
+                type="button"
+                className={`filter-chip ${profile.ttsRate === r ? 'active' : ''}`}
+                onClick={() => void updateProfile({ ttsRate: r })}
+              >
+                {r}x
+              </button>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <strong>{t(lang, 'cloudSyncTitle')}</strong>
+          {user ? <Cloud size={18} color="var(--green)" /> : <CloudOff size={18} color="var(--text-muted)" />}
+        </div>
+
+        <div className="muted" style={{ fontSize: '0.86rem' }}>
+          {user ? (
+            <>
+              {t(lang, 'syncConnected')} <span className="en-text">{user.email}</span> ·{' '}
+              {syncStatus === 'syncing'
+                ? t(lang, 'syncStatusSyncing')
+                : syncStatus === 'error'
+                  ? t(lang, 'syncStatusError')
+                  : t(lang, 'syncStatusSynced')}
+            </>
+          ) : (
+            t(lang, 'syncStatusLocal')
+          )}
+        </div>
+
+        {authErr && <div style={{ color: 'var(--red)', fontSize: '0.84rem' }}>{authErr}</div>}
+
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          {firebaseReady ? (
+            user ? (
+              <>
+                <button type="button" className="btn btn-secondary" onClick={() => void triggerSync()}>
+                  <RefreshCw size={16} />
+                  {t(lang, 'syncNow')}
+                </button>
+                <button type="button" className="btn btn-secondary" onClick={() => void signOut()}>
+                  <LogOut size={16} />
+                  {t(lang, 'signOut')}
+                </button>
+              </>
+            ) : (
+              <button type="button" className="btn btn-primary" onClick={() => void handleSignIn()}>
+                <LogIn size={16} />
+                {t(lang, 'signInGoogle')}
+              </button>
+            )
+          ) : (
+            <button type="button" className="btn btn-primary" onClick={() => setFbModalOpen(true)}>
+              <Cloud size={16} />
+              {t(lang, 'configureFirebase')}
+            </button>
+          )}
+        </div>
+      </section>
+
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <strong>{t(lang, 'backupTitle')}</strong>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+          <button type="button" className="btn btn-secondary" onClick={() => void handleExport()}>
+            <Download size={16} />
+            {t(lang, 'exportBackup')}
+          </button>
+          <button
+            type="button"
+            className="btn btn-secondary"
+            onClick={() => fileInputRef.current?.click()}
+          >
+            <Upload size={16} />
+            {t(lang, 'importBackup')}
+          </button>
+          <input
+            ref={fileInputRef}
+            type="file"
+            accept="application/json"
+            style={{ display: 'none' }}
+            onChange={(e) => {
+              const f = e.target.files?.[0];
+              if (f) void handleImport(f);
+            }}
+          />
+        </div>
+        {statusMsg && <div style={{ fontSize: '0.86rem', color: 'var(--primary)' }}>{statusMsg}</div>}
+      </section>
+
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+        <strong>
+          {t(lang, 'flaggedTitle')} ({flags.length})
+        </strong>
+        {flags.length === 0 ? (
+          <span className="muted" style={{ fontSize: '0.86rem' }}>{t(lang, 'noFlags')}</span>
+        ) : (
+          flags.slice(0, 10).map((f) => (
+            <div key={f.id} style={{ fontSize: '0.85rem', borderBottom: '1px solid var(--border)', paddingBottom: 6 }}>
+              <span className="en-text" style={{ fontWeight: 600 }}>{f.itemId}</span>
+              {f.note && <span className="muted"> — {f.note}</span>}
+            </div>
+          ))
+        )}
+      </section>
+
+      <button
+        type="button"
+        className="btn btn-danger"
+        onClick={() => {
+          if (window.confirm(t(lang, 'resetConfirm'))) {
+            void resetAll();
+          }
+        }}
+      >
+        <Trash2 size={16} />
+        {t(lang, 'resetProgress')}
+      </button>
+
+      {fbModalOpen && (
+        <div className="modal-backdrop" onClick={() => setFbModalOpen(false)}>
+          <div className="modal-sheet" onClick={(e) => e.stopPropagation()}>
+            <h3 style={{ margin: 0 }}>{t(lang, 'firebaseModalTitle')}</h3>
+            <p className="muted" style={{ margin: 0, fontSize: '0.85rem' }}>{t(lang, 'firebaseModalDesc')}</p>
+            <textarea
+              className="field-input en-text"
+              rows={7}
+              placeholder={'{\n  "apiKey": "...",\n  "authDomain": "...",\n  "projectId": "...",\n  "appId": "..."\n}'}
+              value={fbJson}
+              onChange={(e) => setFbJson(e.target.value)}
+            />
+            {authErr && <div style={{ color: 'var(--red)', fontSize: '0.82rem' }}>{authErr}</div>}
+            <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
+              <button type="button" className="btn btn-secondary" onClick={() => setFbModalOpen(false)}>
+                {t(lang, 'cancel')}
+              </button>
+              <button type="button" className="btn btn-primary" onClick={handleSaveFirebase}>
+                {t(lang, 'save')}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

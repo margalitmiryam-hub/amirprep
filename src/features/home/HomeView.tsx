@@ -1,0 +1,171 @@
+import { Compass, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
+import { ProgressRing } from '../../components/ProgressRing';
+import { cardStatus } from '../../engines/srs';
+import { t } from '../../i18n/translations';
+import { useAppStore } from '../../store/useAppStore';
+
+export type StudyStartMode = 'review' | 'new' | 'myWords' | 'placement';
+
+interface HomeViewProps {
+  onStartStudy: (mode: StudyStartMode) => void;
+  installPromptAvailable: boolean;
+  onInstallApp: () => void;
+  onDismissInstall: () => void;
+}
+
+export function HomeView({
+  onStartStudy,
+  installPromptAvailable,
+  onInstallApp,
+  onDismissInstall,
+}: HomeViewProps) {
+  const { profile, cards, allWords, todayLog } = useAppStore();
+  const lang = profile.lang;
+  const now = Date.now();
+
+  const dueCount = Object.values(cards).filter((c) => c.reps > 0 && c.due <= now).length;
+  const masteredCount = Object.values(cards).filter((c) => cardStatus(c) === 'mastered').length;
+  const myWordsCount = Object.values(cards).filter((c) => c.inMyWords).length;
+  const newRemainingToday = Math.max(0, profile.dailyNewGoal - todayLog.newLearned);
+  const dailyTargetTotal = profile.dailyNewGoal + Math.min(dueCount, profile.dailyReviewGoal);
+  const dailyDone = todayLog.reviews;
+
+  return (
+    <>
+      {installPromptAvailable && (
+        <div className="install-banner">
+          <div>
+            <div style={{ fontWeight: 700, fontSize: '0.94rem' }}>{t(lang, 'installTitle')}</div>
+            <div className="muted" style={{ fontSize: '0.8rem' }}>{t(lang, 'installDesc')}</div>
+          </div>
+          <div style={{ display: 'flex', gap: 6, flexShrink: 0 }}>
+            <button type="button" className="btn btn-primary" style={{ padding: '7px 12px', fontSize: '0.82rem' }} onClick={onInstallApp}>
+              <Download size={15} />
+              {t(lang, 'installBtn')}
+            </button>
+            <button type="button" className="chip-btn" onClick={onDismissInstall}>
+              {t(lang, 'dismiss')}
+            </button>
+          </div>
+        </div>
+      )}
+
+      <section className="hero-card">
+        <div>
+          <h1 className="hero-title">{t(lang, 'greeting')}</h1>
+          <p className="muted" style={{ margin: '0 0 8px' }}>{t(lang, 'tagline')}</p>
+          <span className="badge-level">
+            {todayLog.reviews} / {Math.max(profile.dailyNewGoal, dailyTargetTotal)} {t(lang, 'dailyGoal')}
+          </span>
+        </div>
+        <ProgressRing
+          value={dailyDone}
+          max={Math.max(profile.dailyNewGoal, dailyTargetTotal)}
+          label={t(lang, 'dailyGoal')}
+        />
+      </section>
+
+      <section className="stats-row" aria-label="Stats">
+        <div className="stat-tile">
+          <Flame size={18} color="var(--amber)" />
+          <span className="stat-value">{profile.streak}</span>
+          <span className="stat-label">{t(lang, 'streak')}</span>
+        </div>
+        <div className="stat-tile">
+          <Trophy size={18} color="var(--primary)" />
+          <span className="stat-value">{profile.xp}</span>
+          <span className="stat-label">{t(lang, 'xp')}</span>
+        </div>
+        <div className="stat-tile">
+          <Sparkles size={18} color="var(--green)" />
+          <span className="stat-value">
+            {masteredCount}/{allWords.length}
+          </span>
+          <span className="stat-label">{t(lang, 'wordsMastered')}</span>
+        </div>
+      </section>
+
+      <section className="action-stack">
+        {!profile.placementDone && (
+          <button
+            id="btn-start-placement"
+            type="button"
+            className="action-card"
+            onClick={() => onStartStudy('placement')}
+          >
+            <div className="action-left">
+              <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+                <Compass size={22} />
+              </div>
+              <div>
+                <div className="action-title">{t(lang, 'placementTitle')}</div>
+                <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'placementDesc')}</div>
+              </div>
+            </div>
+            <span className="pill">{t(lang, 'startNow')}</span>
+          </button>
+        )}
+
+        <button
+          id="btn-review-due"
+          type="button"
+          className={`action-card ${dueCount > 0 ? 'primary-action' : ''}`}
+          onClick={() => onStartStudy('review')}
+        >
+          <div className="action-left">
+            <div className="action-icon">
+              <RotateCcw size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'reviewDue')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>
+                {dueCount > 0 ? t(lang, 'reviewDueDesc') : t(lang, 'allCaughtUp')}
+              </div>
+            </div>
+          </div>
+          <span className="pill">
+            {dueCount} {t(lang, 'cardsDue')}
+          </span>
+        </button>
+
+        <button
+          id="btn-learn-new"
+          type="button"
+          className={`action-card ${dueCount === 0 ? 'primary-action' : ''}`}
+          onClick={() => onStartStudy('new')}
+        >
+          <div className="action-left">
+            <div className="action-icon">
+              <Sparkles size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'learnNew')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'learnNewDesc')}</div>
+            </div>
+          </div>
+          <span className="pill">
+            {newRemainingToday} {t(lang, 'newLeft')}
+          </span>
+        </button>
+
+        <button
+          id="btn-my-words"
+          type="button"
+          className="action-card"
+          onClick={() => onStartStudy('myWords')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+              <Star size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'myWords')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'myWordsDesc')}</div>
+            </div>
+          </div>
+          <span className="pill">{myWordsCount}</span>
+        </button>
+      </section>
+    </>
+  );
+}

@@ -1,0 +1,5282 @@
+[
+  {
+    "id": "w_0651",
+    "en": "aberration",
+    "he": "סטייה מהנורמה / חריגה",
+    "pos": "n",
+    "level": 3,
+    "example": "The sudden drop in test scores was considered a statistical aberration rather than a lasting trend.",
+    "exampleHe": "הירידה הפתאומית בציוני המבחן נחשבה לסטייה סטטיסטית ולא למגמה מתמשכת.",
+    "root": "ab- (away) + errare (to wander)",
+    "synonyms": [
+      "anomaly",
+      "deviation",
+      "irregularity"
+    ],
+    "antonyms": [
+      "norm",
+      "regularity"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0652",
+    "en": "abstruse",
+    "he": "סתום / קשה להבנה / מעורפל",
+    "pos": "adj",
+    "level": 3,
+    "example": "Many first-year students found the philosopher's abstruse prose difficult to follow.",
+    "exampleHe": "סטודנטים רבים בשנה א' מצאו את הפרוזה הסתומה של הפילוסוף קשה להבנה.",
+    "root": "abs- (away) + trudere (to thrust)",
+    "synonyms": [
+      "obscure",
+      "recondite",
+      "arcane"
+    ],
+    "antonyms": [
+      "lucid",
+      "clear"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0653",
+    "en": "accentuate",
+    "he": "להדגיש / להבליט",
+    "pos": "v",
+    "level": 3,
+    "example": "Chronic sleep deprivation tends to accentuate symptoms of anxiety and irritability.",
+    "exampleHe": "חוסר שינה כרוני נוטה להבליט תסמינים של חרדה ועצבנות.",
+    "root": "ad- (to) + cantus (song/tone)",
+    "synonyms": [
+      "emphasize",
+      "highlight",
+      "underscore"
+    ],
+    "antonyms": [
+      "downplay",
+      "minimize"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0654",
+    "en": "acquiesce",
+    "he": "להסכים בשתיקה / להיכנע",
+    "pos": "v",
+    "level": 3,
+    "example": "Despite her reservations, she chose to acquiesce to the committee's revised protocol.",
+    "exampleHe": "למרות הסתייגויותיה, היא בחרה להסכים בשתיקה לפרוטוקול המתוקן של הוועדה.",
+    "root": "ad- (to) + quiescere (to rest)",
+    "synonyms": [
+      "comply",
+      "yield",
+      "accede"
+    ],
+    "antonyms": [
+      "resist",
+      "protest"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0655",
+    "en": "acumen",
+    "he": "חדות מחשבה / תבונה חדה",
+    "pos": "n",
+    "level": 3,
+    "example": "Her clinical acumen allowed her to recognize subtle behavioral cues during the intake interview.",
+    "exampleHe": "חדות המחשבה הקלינית שלה אפשרה לה לזהות רמזים התנהגותיים עדינים במהלך ריאיון הקבלה.",
+    "root": "acuere (to sharpen)",
+    "synonyms": [
+      "shrewdness",
+      "perspicacity",
+      "insight"
+    ],
+    "antonyms": [
+      "obtuseness",
+      "naivety"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0656",
+    "en": "adamant",
+    "he": "נחרץ / בלתי מתפשר",
+    "pos": "adj",
+    "level": 3,
+    "example": "The lead researcher remained adamant that the control group could not be omitted.",
+    "exampleHe": "החוקרת הראשית נותרה נחרצת בכך שלא ניתן לוותר על קבוצת הביקורת.",
+    "root": "a- (not) + daman (to tame)",
+    "synonyms": [
+      "unyielding",
+      "resolute",
+      "unwavering"
+    ],
+    "antonyms": [
+      "flexible",
+      "compliant"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0657",
+    "en": "admonish",
+    "he": "לנזוף / להזהיר בתקיפות",
+    "pos": "v",
+    "level": 3,
+    "example": "The ethics board admonished the team for failing to obtain written informed consent.",
+    "exampleHe": "ועדת האתיקה נזפה בצוות על כך שלא השיג הסכמה מדעת בכתב.",
+    "root": "ad- (to) + monere (to warn)",
+    "synonyms": [
+      "reprimand",
+      "rebuke",
+      "chide"
+    ],
+    "antonyms": [
+      "praise",
+      "commend"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0658",
+    "en": "alacrity",
+    "he": "נכונות נלהבת / זריזות",
+    "pos": "n",
+    "level": 3,
+    "example": "The volunteers accepted the invitation to join the longitudinal study with surprising alacrity.",
+    "exampleHe": "המתנדבים נענו להזמנה להצטרף למחקר האורך בנכונות נלהבת מפתיעה.",
+    "root": "alacer (brisk, eager)",
+    "synonyms": [
+      "eagerness",
+      "readiness",
+      "enthusiasm"
+    ],
+    "antonyms": [
+      "reluctance",
+      "apathy"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0659",
+    "en": "allude",
+    "he": "לרמוז / להזכיר בעקיפין",
+    "pos": "v",
+    "level": 3,
+    "example": "In his lecture, the professor alluded to earlier Freudian theories without naming them directly.",
+    "exampleHe": "בהרצאתו רמז הפרופסור לתיאוריות פרוידיאניות מוקדמות מבלי לציין אותן במפורש.",
+    "root": "ad- (to) + ludere (to play)",
+    "synonyms": [
+      "hint",
+      "insinuate",
+      "refer"
+    ],
+    "antonyms": [
+      "state",
+      "specify"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0660",
+    "en": "altruism",
+    "he": "זולתנות / אלטרואיזם",
+    "pos": "n",
+    "level": 3,
+    "example": "Evolutionary psychologists debate whether genuine altruism exists independently of kin selection.",
+    "exampleHe": "פסיכולוגים אבולוציוניים דנים בשאלה האם אלטרואיזם אמיתי קיים באופן בלתי תלוי בברירת שארים.",
+    "root": "alter (other)",
+    "synonyms": [
+      "selflessness",
+      "benevolence",
+      "philanthropy"
+    ],
+    "antonyms": [
+      "egoism",
+      "selfishness"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0661",
+    "en": "ambivalent",
+    "he": "דו-ערכי / אמביוולנטי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Participants expressed ambivalent attitudes toward using artificial intelligence in psychotherapy.",
+    "exampleHe": "המשתתפים הביעו עמדות אמביוולנטיות כלפי שימוש בבינה מלאכותית בפסיכותרפיה.",
+    "root": "ambi- (both) + valere (to be strong)",
+    "synonyms": [
+      "conflicted",
+      "uncertain",
+      "torn"
+    ],
+    "antonyms": [
+      "decisive",
+      "certain"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0662",
+    "en": "ameliorate",
+    "he": "לשפר / להקל מצב רע",
+    "pos": "v",
+    "level": 3,
+    "example": "Early intervention programs are designed to ameliorate the effects of childhood poverty.",
+    "exampleHe": "תוכניות התערבות מוקדמת נועדו לשפר ולהקל את השלכות העוני בילדות.",
+    "root": "melior (better)",
+    "synonyms": [
+      "improve",
+      "alleviate",
+      "mitigate"
+    ],
+    "antonyms": [
+      "exacerbate",
+      "worsen"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0663",
+    "en": "amenable",
+    "he": "פתוח להשפעה / נוח לשכנוע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Mild phobias are generally amenable to brief cognitive-behavioral exposure therapy.",
+    "exampleHe": "פוביות קלות מגיבות בדרך כלל היטב לטיפול קוגניטיבי-התנהגותי קצר בחשיפה.",
+    "root": "minari (to drive/lead)",
+    "synonyms": [
+      "receptive",
+      "responsive",
+      "compliant"
+    ],
+    "antonyms": [
+      "recalcitrant",
+      "resistant"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0664",
+    "en": "anachronism",
+    "he": "אנכרוניזם / דבר שאינו תואם את תקופתו",
+    "pos": "n",
+    "level": 3,
+    "example": "Relying solely on paper questionnaires feels like an anachronism in modern experimental labs.",
+    "exampleHe": "הסתמכות בלעדית על שאלונים מודפסים מרגישה כמו אנכרוניזם במעבדות ניסוי מודרניות.",
+    "root": "ana- (against) + chronos (time)",
+    "synonyms": [
+      "relic",
+      "throwback",
+      "archaic feature"
+    ],
+    "antonyms": [
+      "innovation",
+      "novelty"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0665",
+    "en": "animosity",
+    "he": "עוינות / איבה עמוקה",
+    "pos": "n",
+    "level": 3,
+    "example": "Prolonged competition over scarce resources can foster lasting animosity between neighboring groups.",
+    "exampleHe": "תחרות ממושכת על משאבים מוגבלים עלולה לטפח עוינות ממושכת בין קבוצות שכנות.",
+    "root": "animosus (spirited, hostile)",
+    "synonyms": [
+      "hostility",
+      "antipathy",
+      "resentment"
+    ],
+    "antonyms": [
+      "amity",
+      "goodwill"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0666",
+    "en": "anomaly",
+    "he": "חריגה / אנומליה",
+    "pos": "n",
+    "level": 3,
+    "example": "A single unexplained anomaly in the neuroimaging data prompted the lab to recalibrate the scanner.",
+    "exampleHe": "חריגה יחידה ובלתי מוסברת בנתוני הדימות המוחי הובילה את המעבדה לכייל מחדש את הסורק.",
+    "root": "an- (not) + homalos (even)",
+    "synonyms": [
+      "irregularity",
+      "aberration",
+      "outlier"
+    ],
+    "antonyms": [
+      "norm",
+      "standard"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0667",
+    "en": "antecedent",
+    "he": "גורם קודם / תקדים",
+    "pos": "n",
+    "level": 3,
+    "example": "Behavioral analysts carefully record the antecedent events that trigger a maladaptive response.",
+    "exampleHe": "מנתחי התנהגות מתעדים בקפידה את האירועים המקדימים המעוררים תגובה בלתי מסתגלת.",
+    "root": "ante- (before) + cedere (to go)",
+    "synonyms": [
+      "precursor",
+      "forerunner",
+      "precedent"
+    ],
+    "antonyms": [
+      "consequence",
+      "outcome"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0668",
+    "en": "antipathy",
+    "he": "סלידה / איבה טבעית",
+    "pos": "n",
+    "level": 3,
+    "example": "His deep antipathy toward rigid bureaucracy led him to pursue independent research.",
+    "exampleHe": "סלידתו העמוקה מבירוקרטיה נוקשה הובילה אותו לעסוק במחקר עצמאי.",
+    "root": "anti- (against) + pathos (feeling)",
+    "synonyms": [
+      "aversion",
+      "hostility",
+      "animosity"
+    ],
+    "antonyms": [
+      "affinity",
+      "sympathy"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0669",
+    "en": "banal",
+    "he": "בנאלי / שגרתי וחסר מקוריות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Critics dismissed the self-help book as a collection of banal platitudes lacking scientific support.",
+    "exampleHe": "מבקרים פסלו את ספר העזרה העצמית כאוסף של קלישאות בנאליות ללא בסיס מדעי.",
+    "synonyms": [
+      "trite",
+      "hackneyed",
+      "commonplace"
+    ],
+    "antonyms": [
+      "original",
+      "novel"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0670",
+    "en": "bastion",
+    "he": "מעוז / מבצר",
+    "pos": "n",
+    "level": 3,
+    "example": "The university department has long served as a bastion of rigorous empirical research.",
+    "exampleHe": "המחלקה האוניברסיטאית שימשה זמן רב כמעוז של מחקר אמפירי קפדני.",
+    "synonyms": [
+      "stronghold",
+      "bulwark",
+      "citadel"
+    ],
+    "antonyms": [
+      "weakness",
+      "vulnerability"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0671",
+    "en": "belie",
+    "he": "לסתור / להציג רושם מטעה",
+    "pos": "v",
+    "level": 3,
+    "example": "Her calm demeanor belied the intense physiological stress measured by the heart-rate monitor.",
+    "exampleHe": "התנהגותה השלווה סתרה את המתח הפיזיולוגי העז שנמדד במד הדופק.",
+    "synonyms": [
+      "contradict",
+      "misrepresent",
+      "disguise"
+    ],
+    "antonyms": [
+      "confirm",
+      "reveal"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0672",
+    "en": "belittle",
+    "he": "להמעיט בערך / לזלזל",
+    "pos": "v",
+    "level": 3,
+    "example": "Repeatedly belittling a child's efforts can erode intrinsic motivation and self-efficacy.",
+    "exampleHe": "זלזול חוזר ונשנה במאמציו של ילד עלול לשחוק את המוטיבציה הפנימית ואת המסוגלות העצמית שלו.",
+    "synonyms": [
+      "disparage",
+      "denigrate",
+      "demean"
+    ],
+    "antonyms": [
+      "praise",
+      "extol"
+    ],
+    "tags": [
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0673",
+    "en": "belligerent",
+    "he": "תוקפני / לוחמני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Alcohol intoxication frequently increases belligerent behavior in provocative social settings.",
+    "exampleHe": "שכרות מאלכוהול מגבירה לעיתים קרובות התנהגות תוקפנית במצבים חברתיים מתגרים.",
+    "root": "bellum (war) + gerere (to wage)",
+    "synonyms": [
+      "aggressive",
+      "hostile",
+      "combative"
+    ],
+    "antonyms": [
+      "peaceful",
+      "conciliatory"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0674",
+    "en": "benevolent",
+    "he": "נדיב / שוחר טוב / מיטיב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Benevolent leadership styles are consistently associated with higher employee trust and well-being.",
+    "exampleHe": "סגנונות מנהיגות מיטיבים קשורים בעקביות לרמות גבוהות יותר של אמון ורווחה בקרב עובדים.",
+    "root": "bene (well) + volens (wishing)",
+    "synonyms": [
+      "kind",
+      "altruistic",
+      "charitable"
+    ],
+    "antonyms": [
+      "malevolent",
+      "malicious"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0675",
+    "en": "benign",
+    "he": "שפיר / בלתי מזיק / עדין",
+    "pos": "adj",
+    "level": 3,
+    "example": "The biopsy confirmed that the tumor was completely benign and required no further surgery.",
+    "exampleHe": "הביופסיה אישרה שהגידול שפיר לחלוטין ואינו דורש ניתוח נוסף.",
+    "root": "bene (well) + genus (born)",
+    "synonyms": [
+      "harmless",
+      "gentle",
+      "innocuous"
+    ],
+    "antonyms": [
+      "malignant",
+      "harmful"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0676",
+    "en": "blatant",
+    "he": "בוטה / גלוי וצורם",
+    "pos": "adj",
+    "level": 3,
+    "example": "Data fabrication represents a blatant violation of scientific integrity.",
+    "exampleHe": "זיוף נתונים מהווה הפרה בוטה של היושרה המדעית.",
+    "synonyms": [
+      "flagrant",
+      "glaring",
+      "brazen"
+    ],
+    "antonyms": [
+      "subtle",
+      "covert"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0677",
+    "en": "brevity",
+    "he": "קיצור / תמציתיות",
+    "pos": "n",
+    "level": 3,
+    "example": "Abstracts in scientific journals demand brevity without sacrificing methodological precision.",
+    "exampleHe": "תקצירים בכתבי עת מדעיים דורשים תמציתיות מבלי לוותר על דיוק מתודולוגי.",
+    "root": "brevis (short)",
+    "synonyms": [
+      "conciseness",
+      "succinctness",
+      "terseness"
+    ],
+    "antonyms": [
+      "verbosity",
+      "lengthiness"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0678",
+    "en": "burgeon",
+    "he": "לשגשג / לצמוח במהירות",
+    "pos": "v",
+    "level": 3,
+    "example": "Interest in neuropsychology has burgeoned over the past two decades thanks to brain imaging.",
+    "exampleHe": "העניין בנוירופסיכולוגיה צמח במהירות בשני העשורים האחרונים בזכות דימות מוחי.",
+    "synonyms": [
+      "flourish",
+      "proliferate",
+      "expand"
+    ],
+    "antonyms": [
+      "decline",
+      "wane"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0679",
+    "en": "buttress",
+    "he": "לחזק / לתמוך בטענה",
+    "pos": "v",
+    "level": 3,
+    "example": "The authors cited three meta-analyses to buttress their central hypothesis.",
+    "exampleHe": "המחברים ציטטו שלוש מטה-אנליזות כדי לחזק את ההשערה המרכזית שלהם.",
+    "synonyms": [
+      "reinforce",
+      "support",
+      "substantiate"
+    ],
+    "antonyms": [
+      "undermine",
+      "weaken"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0680",
+    "en": "cacophony",
+    "he": "צרימה / בליל צלילים צורם",
+    "pos": "n",
+    "level": 3,
+    "example": "The constant cacophony of urban traffic can impair concentration and elevate cortisol levels.",
+    "exampleHe": "הבליל הצורם והמתמיד של התנועה העירונית עלול לפגוע בריכוז ולהעלות את רמות הקורטיזול.",
+    "root": "kakos (bad) + phone (sound)",
+    "synonyms": [
+      "discord",
+      "clamor",
+      "din"
+    ],
+    "antonyms": [
+      "harmony",
+      "euphony"
+    ],
+    "tags": [
+      "science",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0681",
+    "en": "cajole",
+    "he": "לשדל בחנופה / לפתות בדברי חלקות",
+    "pos": "v",
+    "level": 3,
+    "example": "Ethical guidelines prohibit researchers from attempting to cajole reluctant individuals into participating.",
+    "exampleHe": "הנחיות אתיות אוסרות על חוקרים לנסות לשדל אנשים מהססים להשתתף במחקר.",
+    "synonyms": [
+      "coax",
+      "persuade",
+      "wheedle"
+    ],
+    "antonyms": [
+      "coerce",
+      "bully"
+    ],
+    "tags": [
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0682",
+    "en": "callous",
+    "he": "קהה רגשות / אכזרי ואדיש",
+    "pos": "adj",
+    "level": 3,
+    "example": "A callous disregard for the suffering of others is a hallmark of antisocial personality traits.",
+    "exampleHe": "אדישות קהה לסבלם של אחרים היא סימן היכר של קווי אישיות אנטי-חברתיים.",
+    "root": "callum (hard skin)",
+    "synonyms": [
+      "insensitive",
+      "unfeeling",
+      "heartless"
+    ],
+    "antonyms": [
+      "compassionate",
+      "empathetic"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0683",
+    "en": "candor",
+    "he": "כנות גלויה / יושר לב",
+    "pos": "n",
+    "level": 3,
+    "example": "Therapeutic alliance relies heavily on mutual trust and the client's candor.",
+    "exampleHe": "הברית הטיפולית נשענת במידה רבה על אמון הדדי ועל כנותו הגלויה של המטופל.",
+    "root": "candere (to shine, be white)",
+    "synonyms": [
+      "frankness",
+      "honesty",
+      "sincerity"
+    ],
+    "antonyms": [
+      "deceit",
+      "evasiveness"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0684",
+    "en": "capricious",
+    "he": "גחמני / הפכפך",
+    "pos": "adj",
+    "level": 3,
+    "example": "Inconsistent and capricious parenting styles often produce insecure attachment in infants.",
+    "exampleHe": "סגנונות הורות לא עקביים וגחמניים מובילים לעיתים קרובות להתקשרות לא בטוחה אצל תינוקות.",
+    "root": "capra (goat — leaping unpredictably)",
+    "synonyms": [
+      "fickle",
+      "erratic",
+      "impulsive"
+    ],
+    "antonyms": [
+      "consistent",
+      "steadfast"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0685",
+    "en": "castigate",
+    "he": "להוכיח בחריפות / לנזוף קשות",
+    "pos": "v",
+    "level": 3,
+    "example": "Peer reviewers castigated the manuscript for drawing sweeping conclusions from a tiny sample.",
+    "exampleHe": "מבקרי העמיתים נזפו קשות בכתב היד על הסקת מסקנות גורפות ממדגם זעיר.",
+    "root": "castus (pure) + agere (to drive)",
+    "synonyms": [
+      "chastise",
+      "berate",
+      "reprimand"
+    ],
+    "antonyms": [
+      "praise",
+      "acclaim"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0686",
+    "en": "catharsis",
+    "he": "קתרזיס / פורקן רגשי מזכך",
+    "pos": "n",
+    "level": 3,
+    "example": "Early psychodynamic theory proposed that expressing repressed emotions brings therapeutic catharsis.",
+    "exampleHe": "התיאוריה הפסיכודינמית המוקדמת הציעה שביטוי רגשות מודחקים מביא לקתרזיס טיפולי.",
+    "root": "kathairein (to cleanse)",
+    "synonyms": [
+      "purging",
+      "emotional release",
+      "purification"
+    ],
+    "antonyms": [
+      "repression",
+      "suppression"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0687",
+    "en": "caustic",
+    "he": "עוקצני / צורב",
+    "pos": "adj",
+    "level": 3,
+    "example": "His caustic remarks during the seminar discouraged junior researchers from asking questions.",
+    "exampleHe": "הערותיו העוקצניות במהלך הסמינר הרתיעו חוקרים צעירים מלשאול שאלות.",
+    "root": "kaiein (to burn)",
+    "synonyms": [
+      "scathing",
+      "mordant",
+      "acerbic"
+    ],
+    "antonyms": [
+      "gentle",
+      "soothing"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0688",
+    "en": "caveat",
+    "he": "סייג / אזהרה חשובה",
+    "pos": "n",
+    "level": 3,
+    "example": "The study shows promising results, with the caveat that all participants were college undergraduates.",
+    "exampleHe": "המחקר מציג תוצאות מבטיחות, בסייג שכל המשתתפים היו סטודנטים לתואר ראשון.",
+    "root": "cavere (to beware)",
+    "synonyms": [
+      "warning",
+      "qualification",
+      "proviso"
+    ],
+    "antonyms": [
+      "guarantee",
+      "assurance"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0689",
+    "en": "censure",
+    "he": "גינוי רשמי / ביקורת חריפה",
+    "pos": "n",
+    "level": 3,
+    "example": "The clinician faced formal censure from the licensing board for breaching patient confidentiality.",
+    "exampleHe": "הקלינאי עמד בפני גינוי רשמי מוועדת הרישוי על הפרת סודיות רפואית.",
+    "root": "censere (to assess/judge)",
+    "synonyms": [
+      "condemnation",
+      "reprimand",
+      "criticism"
+    ],
+    "antonyms": [
+      "approval",
+      "commendation"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0690",
+    "en": "cerebral",
+    "he": "שכלתני / מוחי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Functional MRI tracks changes in cerebral blood flow during complex problem-solving tasks.",
+    "exampleHe": "דימות תהודה מגנטית תפקודי עוקב אחר שינויים בזרימת הדם המוחית במהלך מטלות פתרון בעיות מורכבות.",
+    "root": "cerebrum (brain)",
+    "synonyms": [
+      "intellectual",
+      "analytical",
+      "brain-related"
+    ],
+    "antonyms": [
+      "visceral",
+      "emotional"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0691",
+    "en": "circumspect",
+    "he": "זהיר ושקול / מכלכל צעדיו",
+    "pos": "adj",
+    "level": 3,
+    "example": "Scientists must remain circumspect when interpreting correlational findings as causal.",
+    "exampleHe": "מדענים חייבים להישאר זהירים ושקולים כשהם מפרשים ממצאים מתאמיים כסיבתיים.",
+    "root": "circum- (around) + specere (to look)",
+    "synonyms": [
+      "cautious",
+      "prudent",
+      "wary"
+    ],
+    "antonyms": [
+      "reckless",
+      "impetuous"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0692",
+    "en": "circumvent",
+    "he": "לעקוף / להתחמק ממגבלה",
+    "pos": "v",
+    "level": 3,
+    "example": "To circumvent response bias, the researchers used implicit reaction-time measures.",
+    "exampleHe": "כדי לעקוף הטיית תגובה, השתמשו החוקרים במדדים מרומזים של זמן תגובה.",
+    "root": "circum- (around) + venire (to come)",
+    "synonyms": [
+      "bypass",
+      "evade",
+      "sidestep"
+    ],
+    "antonyms": [
+      "confront",
+      "comply with"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0693",
+    "en": "clandestine",
+    "he": "חשאי / סמוי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Historical records revealed clandestine Cold War experiments on human persuasion.",
+    "exampleHe": "רשומות היסטוריות חשפו ניסויים חשאיים מתקופת המלחמה הקרה בתחום השכנוע האנושי.",
+    "root": "clam (secretly)",
+    "synonyms": [
+      "covert",
+      "secretive",
+      "surreptitious"
+    ],
+    "antonyms": [
+      "overt",
+      "open"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0694",
+    "en": "coalesce",
+    "he": "להתלכד / להתמזג יחד",
+    "pos": "v",
+    "level": 3,
+    "example": "Over several decades, scattered cognitive findings coalesced into a unified theory of memory.",
+    "exampleHe": "במהלך כמה עשורים התלכדו ממצאים קוגניטיביים מפוזרים לתיאוריה מאוחדת של הזיכרון.",
+    "root": "co- (together) + alescere (to grow)",
+    "synonyms": [
+      "merge",
+      "unite",
+      "amalgamate"
+    ],
+    "antonyms": [
+      "fragment",
+      "disperse"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0695",
+    "en": "cogent",
+    "he": "משכנע / מבוסס היטב",
+    "pos": "adj",
+    "level": 3,
+    "example": "She presented a cogent argument demonstrating why longitudinal designs outperform cross-sectional ones.",
+    "exampleHe": "היא הציגה טיעון משכנע המדגים מדוע מערכי אורך עדיפים על מערכי חתך.",
+    "root": "co- (together) + agere (to drive)",
+    "synonyms": [
+      "compelling",
+      "persuasive",
+      "convincing"
+    ],
+    "antonyms": [
+      "weak",
+      "unconvincing"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0696",
+    "en": "complacent",
+    "he": "שאנן / זחוח דעת",
+    "pos": "adj",
+    "level": 3,
+    "example": "Public health officials warned against becoming complacent after initial vaccination targets were met.",
+    "exampleHe": "גורמי בריאות הציבור הזהירו מפני שאננות לאחר שהושגו יעדי ההתחסנות הראשוניים.",
+    "root": "com- (completely) + placere (to please)",
+    "synonyms": [
+      "self-satisfied",
+      "smug",
+      "unconcerned"
+    ],
+    "antonyms": [
+      "vigilant",
+      "anxious"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0697",
+    "en": "dearth",
+    "he": "מחסור חריף / דלות",
+    "pos": "n",
+    "level": 3,
+    "example": "There remains a notable dearth of clinical trials focusing on older adults from minority groups.",
+    "exampleHe": "עדיין קיים מחסור בולט בניסויים קליניים המתמקדים במבוגרים מקבוצות מיעוט.",
+    "synonyms": [
+      "scarcity",
+      "paucity",
+      "shortage"
+    ],
+    "antonyms": [
+      "plethora",
+      "surplus"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0698",
+    "en": "debilitate",
+    "he": "להחליש קשות / למוטט",
+    "pos": "v",
+    "level": 3,
+    "example": "Severe major depression can debilitate an individual's ability to maintain daily routines.",
+    "exampleHe": "דיכאון מז'ורי חמור עלול להחליש קשות את יכולתו של אדם לשמור על שגרת יומיום.",
+    "root": "debilis (weak)",
+    "synonyms": [
+      "weaken",
+      "incapacitate",
+      "enervate"
+    ],
+    "antonyms": [
+      "strengthen",
+      "invigorate"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0699",
+    "en": "debunk",
+    "he": "להפריך / לחשוף ככוזב",
+    "pos": "v",
+    "level": 3,
+    "example": "Controlled experiments eventually debunked the popular myth that people use only ten percent of their brain.",
+    "exampleHe": "ניסויים מבוקרים הפריכו בסופו של דבר את המיתוס הנפוץ שבני אדם מנצלים רק עשרה אחוזים ממוחם.",
+    "synonyms": [
+      "refute",
+      "disprove",
+      "expose"
+    ],
+    "antonyms": [
+      "validate",
+      "confirm"
+    ],
+    "tags": [
+      "science",
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0700",
+    "en": "deference",
+    "he": "יראת כבוד / ציות מתוך הערכה",
+    "pos": "n",
+    "level": 3,
+    "example": "In hierarchical cultures, younger speakers often show deference to elders during group discussions.",
+    "exampleHe": "בתרבויות היררכיות, דוברים צעירים מפגינים לעיתים קרובות כבוד וציות למבוגרים בדיונים קבוצתיים.",
+    "root": "de- (down) + ferre (to carry)",
+    "synonyms": [
+      "respect",
+      "reverence",
+      "submission"
+    ],
+    "antonyms": [
+      "defiance",
+      "disrespect"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0701",
+    "en": "deleterious",
+    "he": "מזיק / הרסני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Prolonged exposure to elevated stress hormones has deleterious effects on hippocampal volume.",
+    "exampleHe": "חשיפה ממושכת לרמות גבוהות של הורמוני דחק גורמת להשפעות מזיקות על נפח ההיפוקמפוס.",
+    "root": "deleterios (noxious, destructive)",
+    "synonyms": [
+      "harmful",
+      "detrimental",
+      "pernicious"
+    ],
+    "antonyms": [
+      "beneficial",
+      "salutary"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0702",
+    "en": "delineate",
+    "he": "לתחום / לתאר במדויק",
+    "pos": "v",
+    "level": 3,
+    "example": "The diagnostic manual attempts to clearly delineate the boundaries between related mood disorders.",
+    "exampleHe": "המדריך האבחוני מנסה לתחום בבירור את הגבולות בין הפרעות מצב רוח קרובות.",
+    "root": "de- (completely) + linea (line)",
+    "synonyms": [
+      "outline",
+      "define",
+      "demarcate"
+    ],
+    "antonyms": [
+      "blur",
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0703",
+    "en": "denigrate",
+    "he": "להשמיץ / להכפיש",
+    "pos": "v",
+    "level": 3,
+    "example": "Rival theorists should critique methodologies without attempting to denigrate one another's integrity.",
+    "exampleHe": "תיאורטיקנים יריבים צריכים לבקר מתודולוגיות מבלי לנסות להכפיש את יושרתם זה של זה.",
+    "root": "de- (completely) + nigrare (to blacken)",
+    "synonyms": [
+      "disparage",
+      "belittle",
+      "malign"
+    ],
+    "antonyms": [
+      "praise",
+      "extol"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0704",
+    "en": "deride",
+    "he": "ללעוג / לשים ללעג",
+    "pos": "v",
+    "level": 3,
+    "example": "Early medical establishments derided the idea that handwashing could prevent surgical infections.",
+    "exampleHe": "הממסד הרפואי המוקדם לעג לרעיון ששטיפת ידיים עשויה למנוע זיהומים בניתוחים.",
+    "root": "de- (down) + ridere (to laugh)",
+    "synonyms": [
+      "mock",
+      "ridicule",
+      "scoff at"
+    ],
+    "antonyms": [
+      "respect",
+      "applaud"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0705",
+    "en": "derivative",
+    "he": "נגזר / חקייני וחסר מקוריות",
+    "pos": "adj",
+    "level": 3,
+    "example": "The committee rejected the proposal as overly derivative of last year's published framework.",
+    "exampleHe": "הוועדה דחתה את ההצעה בטענה שהיא חקיינית מדי ונגזרת מהמסגרת שפורסמה אשתקד.",
+    "root": "de- (from) + rivus (stream)",
+    "synonyms": [
+      "imitative",
+      "unoriginal",
+      "secondary"
+    ],
+    "antonyms": [
+      "original",
+      "innovative"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0706",
+    "en": "despondent",
+    "he": "מיואש / מדוכדך",
+    "pos": "adj",
+    "level": 3,
+    "example": "After repeated rejections, the graduate student felt despondent about securing research funding.",
+    "exampleHe": "לאחר דחיות חוזרות ונשנות, חשה הסטודנטית לתואר מתקדם מיואשת מהסיכוי להשיג מימון למחקר.",
+    "root": "de- (away) + spondere (to promise)",
+    "synonyms": [
+      "dejected",
+      "forlorn",
+      "disheartened"
+    ],
+    "antonyms": [
+      "hopeful",
+      "optimistic"
+    ],
+    "tags": [
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0707",
+    "en": "devoid",
+    "he": "נטול / חסר לחלוטין",
+    "pos": "adj",
+    "level": 3,
+    "example": "The control condition was deliberately designed to be devoid of emotional imagery.",
+    "exampleHe": "תנאי הביקורת תוכנן במכוון להיות נטול דימויים רגשיים.",
+    "root": "de- (completely) + void (empty)",
+    "synonyms": [
+      "lacking",
+      "bereft",
+      "empty"
+    ],
+    "antonyms": [
+      "replete",
+      "full"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0708",
+    "en": "didactic",
+    "he": "דידקטי / מטיף וחינוכי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Effective therapy avoids a didactic tone and instead encourages collaborative self-discovery.",
+    "exampleHe": "טיפול יעיל נמנע מטון דידקטי ומטיף, ובמקום זאת מעודד גילוי עצמי משותף.",
+    "root": "didaskein (to teach)",
+    "synonyms": [
+      "instructive",
+      "preachy",
+      "pedagogical"
+    ],
+    "antonyms": [
+      "nondirective",
+      "entertaining"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0709",
+    "en": "diffident",
+    "he": "ביישן / חסר ביטחון עצמי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Although diffident in large seminars, he articulated brilliant insights during one-on-one supervision.",
+    "exampleHe": "למרות שהיה ביישן וחסר ביטחון בסמינרים גדולים, הוא ביטא תובנות מבריקות בהדרכה אישית.",
+    "root": "dis- (not) + fidere (to trust)",
+    "synonyms": [
+      "shy",
+      "timid",
+      "self-effacing"
+    ],
+    "antonyms": [
+      "confident",
+      "assertive"
+    ],
+    "tags": [
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0710",
+    "en": "digress",
+    "he": "לסטות מהנושא",
+    "pos": "v",
+    "level": 3,
+    "example": "The speaker tended to digress into personal anecdotes, leaving little time for data analysis.",
+    "exampleHe": "המרצה נטה לסטות מהנושא לאנקדוטות אישיות, והותיר מעט זמן לניתוח הנתונים.",
+    "root": "di- (aside) + gradi (to step)",
+    "synonyms": [
+      "deviate",
+      "stray",
+      "ramble"
+    ],
+    "antonyms": [
+      "focus",
+      "stick to the point"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0711",
+    "en": "eclectic",
+    "he": "אקלקטי / מלוקט ממקורות שונים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Many contemporary therapists adopt an eclectic approach that blends behavioral and psychodynamic tools.",
+    "exampleHe": "מטפלים בני זמננו רבים מאמצים גישה אקלקטית המשלבת כלים התנהגותיים ופסיכודינמיים.",
+    "root": "ek- (out) + legein (to choose)",
+    "synonyms": [
+      "diverse",
+      "varied",
+      "broad-ranging"
+    ],
+    "antonyms": [
+      "narrow",
+      "dogmatic"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0712",
+    "en": "efficacy",
+    "he": "יעילות / מידת השפעה רצויה",
+    "pos": "n",
+    "level": 3,
+    "example": "Randomized controlled trials remain the gold standard for evaluating the efficacy of new treatments.",
+    "exampleHe": "ניסויים מבוקרים אקראיים נותרו תקן הזהב להערכת היעילות של טיפולים חדשים.",
+    "root": "ex- (out) + facere (to make/do)",
+    "synonyms": [
+      "effectiveness",
+      "potency",
+      "usefulness"
+    ],
+    "antonyms": [
+      "ineffectiveness",
+      "futility"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0713",
+    "en": "egregious",
+    "he": "שערורייתי / מחפיר ביותר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Omitting unfavorable trials from the final report constituted an egregious methodological flaw.",
+    "exampleHe": "השמטת ניסויים בעלי תוצאות לא רצויות מהדוח הסופי היוותה פגם מתודולוגי מחפיר.",
+    "root": "ex- (out of) + grex (flock)",
+    "synonyms": [
+      "flagrant",
+      "glaring",
+      "shocking"
+    ],
+    "antonyms": [
+      "minor",
+      "trivial"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0715",
+    "en": "elucidate",
+    "he": "להבהיר / להאיר מושג",
+    "pos": "v",
+    "level": 3,
+    "example": "Further electrophysiological studies are needed to elucidate the neural mechanisms of attention.",
+    "exampleHe": "נדרשים מחקרים אלקטרופיזיולוגיים נוספים כדי להבהיר את המנגנונים העצביים של הקשב.",
+    "root": "ex- (out) + lucidus (bright/clear)",
+    "synonyms": [
+      "clarify",
+      "illuminate",
+      "explain"
+    ],
+    "antonyms": [
+      "obfuscate",
+      "confuse"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0718",
+    "en": "endemic",
+    "he": "אנדמי / אופייני ומצוי בקביעות במקום מסוים",
+    "pos": "adj",
+    "level": 3,
+    "example": "High burnout rates have become endemic among emergency room personnel worldwide.",
+    "exampleHe": "שיעורי שחיקה גבוהים הפכו לתופעה אנדמית בקרב צוותי חדרי מיון ברחבי העולם.",
+    "root": "en- (in) + demos (people)",
+    "synonyms": [
+      "native",
+      "widespread",
+      "ingrained"
+    ],
+    "antonyms": [
+      "foreign",
+      "sporadic"
+    ],
+    "tags": [
+      "science",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0720",
+    "en": "enigmatic",
+    "he": "חידתי / מסתורי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Despite decades of research, the precise evolutionary function of dreaming remains enigmatic.",
+    "exampleHe": "למרות עשורים של מחקר, התפקיד האבולוציוני המדויק של החלימה נותר חידתי.",
+    "root": "ainigma (riddle)",
+    "synonyms": [
+      "mysterious",
+      "cryptic",
+      "puzzling"
+    ],
+    "antonyms": [
+      "transparent",
+      "straightforward"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0721",
+    "en": "ephemeral",
+    "he": "בן-חלוף / זמני ביותר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Sensory memory holds visual impressions in an ephemeral trace lasting less than a second.",
+    "exampleHe": "הזיכרון החושי מחזיק רשמים חזותיים בעקבה בת-חלוף הנמשכת פחות משנייה.",
+    "root": "epi- (upon) + hemera (day)",
+    "synonyms": [
+      "fleeting",
+      "transient",
+      "short-lived"
+    ],
+    "antonyms": [
+      "permanent",
+      "enduring"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0722",
+    "en": "equivocal",
+    "he": "דו-משמעי / משתמע לשתי פנים",
+    "pos": "adj",
+    "level": 3,
+    "example": "The pilot study yielded equivocal evidence that neither confirmed nor ruled out the theory.",
+    "exampleHe": "מחקר החלוץ הניב ראיות דו-משמעיות שלא איששו ולא שללו את התיאוריה.",
+    "root": "aequus (equal) + vox (voice)",
+    "synonyms": [
+      "ambiguous",
+      "vague",
+      "inconclusive"
+    ],
+    "antonyms": [
+      "unequivocal",
+      "explicit"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0723",
+    "en": "erudite",
+    "he": "מלומד / בעל השכלה רחבה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Her erudite commentary connected classical Greek philosophy to modern cognitive science.",
+    "exampleHe": "פרשנותה המלומדת קישרה בין הפילוסופיה היוונית הקלאסית לבין מדעי הקוגניציה המודרניים.",
+    "root": "ex- (out of) + rudis (untrained/rough)",
+    "synonyms": [
+      "scholarly",
+      "learned",
+      "knowledgeable"
+    ],
+    "antonyms": [
+      "ignorant",
+      "uneducated"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0725",
+    "en": "fallacious",
+    "he": "מוטעה לוגית / מופרך",
+    "pos": "adj",
+    "level": 3,
+    "example": "Assuming that correlation implies causation is one of the most common fallacious inferences.",
+    "exampleHe": "ההנחה שמתאם מעיד על סיבתיות היא אחת ההסקות המוטעות הנפוצות ביותר.",
+    "root": "fallere (to deceive)",
+    "synonyms": [
+      "erroneous",
+      "flawed",
+      "specious"
+    ],
+    "antonyms": [
+      "valid",
+      "sound"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0726",
+    "en": "fastidious",
+    "he": "קפדן מאוד / בררן",
+    "pos": "adj",
+    "level": 3,
+    "example": "Fastidious attention to experimental calibration minimized measurement error across sessions.",
+    "exampleHe": "תשומת לב קפדנית לכיול הניסוי צמצמה למינימום את טעות המדידה בין המפגשים.",
+    "root": "fastidium (loathing/nicety)",
+    "synonyms": [
+      "meticulous",
+      "scrupulous",
+      "finicky"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0728",
+    "en": "flagrant",
+    "he": "בוטה ומקומם / גלוי לעין",
+    "pos": "adj",
+    "level": 3,
+    "example": "Plagiarizing another scholar's findings is a flagrant breach of academic ethics.",
+    "exampleHe": "גניבה ספרותית של ממצאי חוקר אחר היא הפרה בוטה של האתיקה האקדמית.",
+    "root": "flagrare (to burn/blaze)",
+    "synonyms": [
+      "blatant",
+      "egregious",
+      "glaring"
+    ],
+    "antonyms": [
+      "subtle",
+      "discreet"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0729",
+    "en": "foment",
+    "he": "להסית / ללבות",
+    "pos": "v",
+    "level": 3,
+    "example": "Inflammatory rhetoric on social media can foment polarization between political factions.",
+    "exampleHe": "רטוריקה מתלהמת ברשתות החברתיות עלולה ללבות קיטוב בין מחנות פוליטיים.",
+    "root": "fovere (to warm/cherish)",
+    "synonyms": [
+      "instigate",
+      "incite",
+      "provoke"
+    ],
+    "antonyms": [
+      "quell",
+      "pacify"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0731",
+    "en": "fortuitous",
+    "he": "מקרי וממוזל / שקרה בצירוף מקרים",
+    "pos": "adj",
+    "level": 3,
+    "example": "The discovery of penicillin was a fortuitous event that transformed modern medicine.",
+    "exampleHe": "גילוי הפניצילין היה אירוע מקרי וממוזל ששינה את הרפואה המודרנית.",
+    "root": "fortuitus (happening by chance)",
+    "synonyms": [
+      "serendipitous",
+      "accidental",
+      "lucky"
+    ],
+    "antonyms": [
+      "deliberate",
+      "planned"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0732",
+    "en": "frivolous",
+    "he": "קל דעת / חסר חשיבות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Review panels quickly reject grant applications that appear frivolous or poorly justified.",
+    "exampleHe": "ועדות שיפוט דוחות במהירות בקשות למענקים שנראות קלות דעת או חסרות הצדקה.",
+    "root": "frivolus (silly/trifling)",
+    "synonyms": [
+      "trivial",
+      "superficial",
+      "flippant"
+    ],
+    "antonyms": [
+      "serious",
+      "weighty"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0733",
+    "en": "furtive",
+    "he": "חשאי / חמקני / גנוב",
+    "pos": "adj",
+    "level": 3,
+    "example": "The observer noted the participant's furtive glances toward the one-way mirror.",
+    "exampleHe": "הצופה רשם את מבטיו הגנובים של המשתתף לעבר המראה החד-כיוונית.",
+    "root": "fur (thief)",
+    "synonyms": [
+      "stealthy",
+      "secretive",
+      "surreptitious"
+    ],
+    "antonyms": [
+      "open",
+      "forthright"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0734",
+    "en": "galvanize",
+    "he": "להמריץ / לדרבן לפעולה",
+    "pos": "v",
+    "level": 3,
+    "example": "The alarming mental health report galvanized policymakers to expand university counseling services.",
+    "exampleHe": "הדוח המדאיג על בריאות הנפש המריץ את קובעי המדיניות להרחיב את שירותי הייעוץ באוניברסיטאות.",
+    "synonyms": [
+      "spur",
+      "energize",
+      "stimulate"
+    ],
+    "antonyms": [
+      "deter",
+      "pacify"
+    ],
+    "tags": [
+      "society",
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0735",
+    "en": "garner",
+    "he": "לצבור / לגרוף (תמיכה, מידע)",
+    "pos": "v",
+    "level": 3,
+    "example": "The replication crisis has garnered widespread attention across the behavioral sciences.",
+    "exampleHe": "משבר השחזור גרף תשומת לב נרחבת ברחבי מדעי ההתנהגות.",
+    "root": "granarium (granary)",
+    "synonyms": [
+      "accumulate",
+      "collect",
+      "amass"
+    ],
+    "antonyms": [
+      "disperse",
+      "lose"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0736",
+    "en": "garrulous",
+    "he": "פטפטן / מרבה בדיבור",
+    "pos": "adj",
+    "level": 3,
+    "example": "In group therapy, a single garrulous member can unintentionally dominate the entire session.",
+    "exampleHe": "בטיפול קבוצתי, משתתף פטפטן אחד עלול להשתלט שלא במתכוון על המפגש כולו.",
+    "root": "garrire (to chatter)",
+    "synonyms": [
+      "talkative",
+      "loquacious",
+      "verbose"
+    ],
+    "antonyms": [
+      "taciturn",
+      "laconic"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0737",
+    "en": "germane",
+    "he": "רלוונטי / נוגע ישירות לעניין",
+    "pos": "adj",
+    "level": 3,
+    "example": "Please limit your literature review to studies directly germane to adolescent identity formation.",
+    "exampleHe": "אנא הגבילו את סקירת הספרות למחקרים הנוגעים ישירות לגיבוש זהות בגיל ההתבגרות.",
+    "root": "germanus (closely related)",
+    "synonyms": [
+      "relevant",
+      "pertinent",
+      "applicable"
+    ],
+    "antonyms": [
+      "irrelevant",
+      "tangential"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0738",
+    "en": "gratuitous",
+    "he": "מיותר / בלתי מוצדק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Media researchers study how exposure to gratuitous violence affects desensitization in viewers.",
+    "exampleHe": "חוקרי תקשורת בודקים כיצד חשיפה לאלימות מיותרת משפיעה על הקהיית רגשות אצל צופים.",
+    "root": "gratus (free/uncalled for)",
+    "synonyms": [
+      "unwarranted",
+      "unnecessary",
+      "unjustified"
+    ],
+    "antonyms": [
+      "justified",
+      "necessary"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0739",
+    "en": "gregarious",
+    "he": "חברותי / אוהב חברה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Individuals scoring high on extraversion tend to be gregarious and energized by social gatherings.",
+    "exampleHe": "אנשים המקבלים ציון גבוה במוחצנות נוטים להיות חברותיים ולהיטען באנרגיה ממפגשים חברתיים.",
+    "root": "grex (flock/herd)",
+    "synonyms": [
+      "sociable",
+      "outgoing",
+      "convivial"
+    ],
+    "antonyms": [
+      "reclusive",
+      "introverted"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0740",
+    "en": "hackneyed",
+    "he": "שחוק / נדוש מרוב שימוש",
+    "pos": "adj",
+    "level": 3,
+    "example": "The essay relied on hackneyed metaphors instead of fresh analytical insights.",
+    "exampleHe": "החיבור הסתמך על מטאפורות שחוקות במקום על תובנות אנליטיות רעננות.",
+    "synonyms": [
+      "cliché",
+      "trite",
+      "banal"
+    ],
+    "antonyms": [
+      "original",
+      "fresh"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0741",
+    "en": "harbinger",
+    "he": "מבשר / אות מקדים",
+    "pos": "n",
+    "level": 3,
+    "example": "Mild memory lapses are not necessarily a harbinger of neurodegenerative disease.",
+    "exampleHe": "שכחות קלות אינן בהכרח אות מקדים למחלה נוירודגנרטיבית.",
+    "synonyms": [
+      "forerunner",
+      "precursor",
+      "omen"
+    ],
+    "antonyms": [
+      "aftermath",
+      "consequence"
+    ],
+    "tags": [
+      "science",
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0742",
+    "en": "haughty",
+    "he": "יהיר / מתנשא",
+    "pos": "adj",
+    "level": 3,
+    "example": "His haughty dismissal of qualitative research alienated colleagues from the sociology department.",
+    "exampleHe": "ביטולו המתנשא של המחקר האיכותני הרחיק ממנו עמיתים מהמחלקה לסוציולוגיה.",
+    "root": "altus (high)",
+    "synonyms": [
+      "arrogant",
+      "condescending",
+      "disdainful"
+    ],
+    "antonyms": [
+      "humble",
+      "modest"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0743",
+    "en": "hedonism",
+    "he": "הדוניזם / נהנתנות",
+    "pos": "n",
+    "level": 3,
+    "example": "Positive psychology distinguishes between short-term hedonism and deeper eudaimonic well-being.",
+    "exampleHe": "הפסיכולוגיה החיובית מבחינה בין נהנתנות קצרת טווח לבין רווחה משמעותית ועמוקה יותר.",
+    "root": "hedone (pleasure)",
+    "synonyms": [
+      "pleasure-seeking",
+      "self-indulgence",
+      "sensualism"
+    ],
+    "antonyms": [
+      "asceticism",
+      "self-denial"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0744",
+    "en": "hegemony",
+    "he": "הגמוניה / שליטה תרבותית או פוליטית",
+    "pos": "n",
+    "level": 3,
+    "example": "For decades, behaviorism maintained intellectual hegemony over American experimental psychology.",
+    "exampleHe": "במשך עשורים שמר הביהביוריזם על הגמוניה אינטלקטואלית בפסיכולוגיה הניסויית האמריקאית.",
+    "root": "hegemon (leader)",
+    "synonyms": [
+      "dominance",
+      "supremacy",
+      "predominance"
+    ],
+    "antonyms": [
+      "subordination",
+      "weakness"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0745",
+    "en": "homogeneous",
+    "he": "הומוגני / אחיד בהרכבו",
+    "pos": "adj",
+    "level": 3,
+    "example": "Drawing conclusions from a culturally homogeneous sample limits the external validity of a study.",
+    "exampleHe": "הסקת מסקנות ממדגם הומוגני תרבותית מגבילה את התוקף החיצוני של המחקר.",
+    "root": "homos (same) + genos (kind)",
+    "synonyms": [
+      "uniform",
+      "consistent",
+      "standardized"
+    ],
+    "antonyms": [
+      "heterogeneous",
+      "diverse"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0746",
+    "en": "hubris",
+    "he": "היבריס / גאווה מופרזת ויהירות",
+    "pos": "n",
+    "level": 3,
+    "example": "Overconfidence bias often stems from cognitive hubris when experts ignore disconfirming evidence.",
+    "exampleHe": "הטיית ביטחון יתר נובעת לעיתים קרובות מהיבריס קוגניטיבי כאשר מומחים מתעלמים מראיות מפריכות.",
+    "root": "hybris (excessive pride)",
+    "synonyms": [
+      "arrogance",
+      "conceit",
+      "overconfidence"
+    ],
+    "antonyms": [
+      "humility",
+      "modesty"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0747",
+    "en": "iconoclast",
+    "he": "מנפץ מוסכמות / מתנגד למסורת",
+    "pos": "n",
+    "level": 3,
+    "example": "As a scientific iconoclast, she challenged decades of accepted wisdom about infant attachment.",
+    "exampleHe": "כמנפצת מוסכמות מדעית, היא ערערה על עשורים של תפיסות מקובלות בנוגע להתקשרות תינוקות.",
+    "root": "eikon (image) + klan (to break)",
+    "synonyms": [
+      "rebel",
+      "maverick",
+      "nonconformist"
+    ],
+    "antonyms": [
+      "conformist",
+      "traditionalist"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0748",
+    "en": "idiosyncrasy",
+    "he": "מאפיין אישי ייחודי / מוזרות אופיינית",
+    "pos": "n",
+    "level": 3,
+    "example": "Clinicians learn to distinguish benign personal idiosyncrasies from clinically significant compulsions.",
+    "exampleHe": "קלינאים לומדים להבחין בין מוזרויות אישיות תמימות לבין כפייתיות בעלת משמעות קלינית.",
+    "root": "idios (own) + synkrasis (mixture)",
+    "synonyms": [
+      "quirk",
+      "peculiarity",
+      "eccentricity"
+    ],
+    "antonyms": [
+      "conformity",
+      "uniformity"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0749",
+    "en": "immutable",
+    "he": "בלתי ניתן לשינוי / קבוע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Neuroplasticity research disproved the old assumption that adult brain architecture is immutable.",
+    "exampleHe": "חקר הגמישות העצבית הפריך את ההנחה הישנה שמבנה המוח הבוגר אינו ניתן לשינוי.",
+    "root": "in- (not) + mutare (to change)",
+    "synonyms": [
+      "unchangeable",
+      "fixed",
+      "invariable"
+    ],
+    "antonyms": [
+      "malleable",
+      "mutable"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0750",
+    "en": "impartial",
+    "he": "בלתי תלוי / נטול פניות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Double-blind procedures help ensure that outcome evaluations remain strictly impartial.",
+    "exampleHe": "הליכי סמיות כפולה מסייעים להבטיח שהערכות התוצאות יישארו נטולות פניות לחלוטין.",
+    "root": "in- (not) + pars (part/side)",
+    "synonyms": [
+      "unbiased",
+      "objective",
+      "neutral"
+    ],
+    "antonyms": [
+      "biased",
+      "partisan"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0751",
+    "en": "impasse",
+    "he": "מבוי סתום",
+    "pos": "n",
+    "level": 3,
+    "example": "When couples therapy reaches an impasse, introducing a structured communication exercise can help.",
+    "exampleHe": "כאשר טיפול זוגי מגיע למבוי סתום, שילוב של תרגיל תקשורת מובנה עשוי לסייע.",
+    "root": "in- (not) + passer (to pass)",
+    "synonyms": [
+      "deadlock",
+      "stalemate",
+      "standstill"
+    ],
+    "antonyms": [
+      "breakthrough",
+      "resolution"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0752",
+    "en": "impeccable",
+    "he": "ללא דופי / מושלם",
+    "pos": "adj",
+    "level": 3,
+    "example": "The dissertation earned distinction for its impeccable statistical design and lucid prose.",
+    "exampleHe": "עבודת הדוקטורט זכתה להצטיינות בזכות המערך הסטטיסטי חסר הדופי והכתיבה הבהירה שלה.",
+    "root": "in- (not) + peccare (to sin/err)",
+    "synonyms": [
+      "flawless",
+      "faultless",
+      "exemplary"
+    ],
+    "antonyms": [
+      "flawed",
+      "defective"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0753",
+    "en": "impervious",
+    "he": "אטום / חסין בפני השפעה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Deeply entrenched ideological beliefs are often impervious to straightforward factual correction.",
+    "exampleHe": "אמונות אידיאולוגיות מושרשות עמוקות אטומות לעיתים קרובות לתיקון עובדתי ישיר.",
+    "root": "in- (not) + per- (through) + via (way)",
+    "synonyms": [
+      "immune",
+      "impermeable",
+      "unaffected"
+    ],
+    "antonyms": [
+      "susceptible",
+      "vulnerable"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0754",
+    "en": "impetuous",
+    "he": "פזיז / אימפולסיבי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Adolescents are more prone to impetuous decision-making because the prefrontal cortex is still maturing.",
+    "exampleHe": "מתבגרים נוטים יותר לקבלת החלטות פזיזה מכיוון שקליפת המוח הקדם-מצחית עדיין מבשילה.",
+    "root": "impetus (attack/impulse)",
+    "synonyms": [
+      "impulsive",
+      "rash",
+      "hasty"
+    ],
+    "antonyms": [
+      "cautious",
+      "deliberate"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0755",
+    "en": "inadvertently",
+    "he": "שלא במתכוון / בהיסח הדעת",
+    "pos": "adv",
+    "level": 3,
+    "example": "An interviewer's subtle facial cues can inadvertently steer participants toward expected answers.",
+    "exampleHe": "רמזים עדינים בהבעות פניו של מראיין עלולים להטות שלא במתכוון משתתפים לעבר תשובות צפויות.",
+    "root": "in- (not) + advertere (to turn toward)",
+    "synonyms": [
+      "unintentionally",
+      "accidentally",
+      "unwittingly"
+    ],
+    "antonyms": [
+      "deliberately",
+      "intentionally"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0756",
+    "en": "incipient",
+    "he": "מתהווה / בראשית דרכו",
+    "pos": "adj",
+    "level": 3,
+    "example": "Biomarkers may eventually allow clinicians to detect incipient Alzheimer's disease years before symptoms appear.",
+    "exampleHe": "סמנים ביולוגיים עשויים לאפשר בעתיד לקלינאים לזהות מחלת אלצהיימר מתהווה שנים לפני הופעת תסמינים.",
+    "root": "in- (in) + capere (to take/begin)",
+    "synonyms": [
+      "nascent",
+      "emerging",
+      "initial"
+    ],
+    "antonyms": [
+      "mature",
+      "advanced"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0757",
+    "en": "incisive",
+    "he": "חד ונוקב / קולע למטרה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Her incisive critique exposed a hidden confounding variable in the original experiment.",
+    "exampleHe": "ביקורתה החדה והנוקבת חשפה משתנה מתערב נסתר בניסוי המקורי.",
+    "root": "in- (into) + caedere (to cut)",
+    "synonyms": [
+      "sharp",
+      "penetrating",
+      "astute"
+    ],
+    "antonyms": [
+      "vague",
+      "superficial"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0758",
+    "en": "incongruous",
+    "he": "לא תואם / צורם בסביבתו",
+    "pos": "adj",
+    "level": 3,
+    "example": "In the Stroop task, naming the ink color of incongruous color words requires cognitive inhibition.",
+    "exampleHe": "במטלת סטרופ, שיום צבע הדיו של מילות צבע לא תואמות דורש עכבה קוגניטיבית.",
+    "root": "in- (not) + congruere (to agree/fit)",
+    "synonyms": [
+      "incompatible",
+      "mismatched",
+      "inconsistent"
+    ],
+    "antonyms": [
+      "harmonious",
+      "consistent"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0759",
+    "en": "innocuous",
+    "he": "בלתי מזיק / תמים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Patients with generalized anxiety often interpret innocuous bodily sensations as signs of serious illness.",
+    "exampleHe": "מטופלים עם חרדה מוכללת מפרשים לעיתים קרובות תחושות גופניות תמימות כסימנים למחלה קשה.",
+    "root": "in- (not) + nocere (to harm)",
+    "synonyms": [
+      "harmless",
+      "benign",
+      "inoffensive"
+    ],
+    "antonyms": [
+      "harmful",
+      "pernicious"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0760",
+    "en": "insidious",
+    "he": "ערמומי ומזיק בהדרגה / חתרני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Chronic low-grade stress has an insidious effect on cardiovascular health over many years.",
+    "exampleHe": "דחק כרוני ברמה נמוכה גורם להשפעה מזיקה והדרגתית על בריאות הלב וכלי הדם לאורך שנים רבות.",
+    "root": "in- (in) + sedere (to sit in wait)",
+    "synonyms": [
+      "stealthy",
+      "pernicious",
+      "treacherous"
+    ],
+    "antonyms": [
+      "overt",
+      "benign"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0761",
+    "en": "jaded",
+    "he": "שחוק וציני / מאס בדבר מרוב חשיפה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Repeated exposure to sensationalized headlines can leave audiences emotionally jaded.",
+    "exampleHe": "חשיפה חוזרת לכותרות סנסציוניות עלולה להותיר את הקהל שחוק וקהה רגשית.",
+    "synonyms": [
+      "wearied",
+      "cynical",
+      "blasé"
+    ],
+    "antonyms": [
+      "enthusiastic",
+      "fresh"
+    ],
+    "tags": [
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0762",
+    "en": "jargon",
+    "he": "ז'רגון / שפה מקצועית מסובכת",
+    "pos": "n",
+    "level": 3,
+    "example": "Clinicians should avoid dense diagnostic jargon when explaining treatment options to families.",
+    "exampleHe": "קלינאים צריכים להימנע מז'רגון אבחוני סבוך כשהם מסבירים אפשרויות טיפול למשפחות.",
+    "synonyms": [
+      "terminology",
+      "lingo",
+      "cant"
+    ],
+    "antonyms": [
+      "plain language",
+      "vernacular"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0763",
+    "en": "juxtapose",
+    "he": "להעמיד זה לצד זה להשוואה",
+    "pos": "v",
+    "level": 3,
+    "example": "The review article juxtaposes behavioral data with neuroimaging findings to build an integrated model.",
+    "exampleHe": "מאמר הסקירה מעמיד נתונים התנהגותיים לצד ממצאי דימות מוחי כדי לבנות מודל משולב.",
+    "root": "juxta (next to) + ponere (to place)",
+    "synonyms": [
+      "contrast",
+      "compare",
+      "place side by side"
+    ],
+    "antonyms": [
+      "separate",
+      "isolate"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0764",
+    "en": "kindred",
+    "he": "קרוב ברוחו / בעל זיקה דומה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Cognitive psychology shares kindred methodological goals with computational neuroscience.",
+    "exampleHe": "הפסיכולוגיה הקוגניטיבית חולקת מטרות מתודולוגיות קרובות עם מדעי המוח החישוביים.",
+    "synonyms": [
+      "related",
+      "akin",
+      "similar"
+    ],
+    "antonyms": [
+      "unrelated",
+      "alien"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0765",
+    "en": "kinetic",
+    "he": "קינטי / קשור לתנועה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Motor cortex neurons fire in coordinated patterns to guide precise kinetic movements.",
+    "exampleHe": "תאי עצב בקליפת המוח המוטורית יורים בדפוסים מתואמים כדי להנחות תנועות קינטיות מדויקות.",
+    "root": "kinein (to move)",
+    "synonyms": [
+      "dynamic",
+      "active",
+      "motion-related"
+    ],
+    "antonyms": [
+      "static",
+      "inert"
+    ],
+    "tags": [
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0766",
+    "en": "laconic",
+    "he": "לקוני / קצר וחסכוני במילים",
+    "pos": "adj",
+    "level": 3,
+    "example": "The peer reviewer's laconic response consisted of just two incisive sentences.",
+    "exampleHe": "תגובתו הלקונית של מבקר העמיתים הסתכמה בשני משפטים חדים בלבד.",
+    "synonyms": [
+      "terse",
+      "succinct",
+      "brief"
+    ],
+    "antonyms": [
+      "verbose",
+      "garrulous"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0767",
+    "en": "lament",
+    "he": "לקונן / להביע צער עמוק על",
+    "pos": "v",
+    "level": 3,
+    "example": "Educators frequently lament the decline in sustained reading comprehension among teenagers.",
+    "exampleHe": "מחנכים מביעים לעיתים קרובות צער על הירידה בהבנת הנקרא המתמשכת בקרב בני נוער.",
+    "root": "lamentum (weeping/wailing)",
+    "synonyms": [
+      "mourn",
+      "bemoan",
+      "deplore"
+    ],
+    "antonyms": [
+      "celebrate",
+      "rejoice"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0768",
+    "en": "languish",
+    "he": "לדעוך / להיחלש בחוסר מעש",
+    "pos": "v",
+    "level": 3,
+    "example": "Without adequate funding, promising longitudinal datasets often languish unanalyzed in archives.",
+    "exampleHe": "ללא מימון הולם, מערכי נתונים מבטיחים ממחקרי אורך דועכים לעיתים קרובות בארכיונים ללא ניתוח.",
+    "root": "languere (to be faint/weak)",
+    "synonyms": [
+      "deteriorate",
+      "wither",
+      "stagnate"
+    ],
+    "antonyms": [
+      "thrive",
+      "flourish"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0769",
+    "en": "latent",
+    "he": "חבוי / סמוי / רדום",
+    "pos": "adj",
+    "level": 3,
+    "example": "Factor analysis helps psychologists infer latent personality constructs from observable questionnaire items.",
+    "exampleHe": "ניתוח גורמים מסייע לפסיכולוגים להסיק על מבני אישיות חבויים מתוך פריטי שאלון גלויים.",
+    "root": "latere (to lie hidden)",
+    "synonyms": [
+      "dormant",
+      "hidden",
+      "underlying"
+    ],
+    "antonyms": [
+      "manifest",
+      "overt"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0770",
+    "en": "laudable",
+    "he": "ראוי לשבח",
+    "pos": "adj",
+    "level": 3,
+    "example": "Open-science initiatives that require preregistration of hypotheses are a laudable reform.",
+    "exampleHe": "יוזמות מדע פתוח המחייבות רישום מוקדם של השערות הן רפורמה ראויה לשבח.",
+    "root": "laus (praise)",
+    "synonyms": [
+      "praiseworthy",
+      "commendable",
+      "admirable"
+    ],
+    "antonyms": [
+      "reprehensible",
+      "blameworthy"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0771",
+    "en": "lethargic",
+    "he": "רדום / תשוש וחסר מרץ",
+    "pos": "adj",
+    "level": 3,
+    "example": "Patients taking certain sedative medications often report feeling lethargic throughout the morning.",
+    "exampleHe": "מטופלים הנוטלים תרופות הרגעה מסוימות מדווחים לעיתים קרובות על תחושת תשישות ורפיון לאורך הבוקר.",
+    "root": "lethe (forgetfulness) + argos (idle)",
+    "synonyms": [
+      "sluggish",
+      "torpid",
+      "listless"
+    ],
+    "antonyms": [
+      "energetic",
+      "vigorous"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0772",
+    "en": "lucid",
+    "he": "צלול / בהיר ונהיר",
+    "pos": "adj",
+    "level": 3,
+    "example": "A lucid explanation of statistical power helps students grasp why small samples yield unreliable findings.",
+    "exampleHe": "הסבר בהיר וצלול של עוצמה סטטיסטית מסייע לסטודנטים להבין מדוע מדגמים קטנים מניבים ממצאים בלתי מהימנים.",
+    "root": "lux (light)",
+    "synonyms": [
+      "clear",
+      "intelligible",
+      "perspicuous"
+    ],
+    "antonyms": [
+      "abstruse",
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0773",
+    "en": "lucrative",
+    "he": "רווחי / משתלם כלכלית",
+    "pos": "adj",
+    "level": 3,
+    "example": "Behavioral economics insights have proved highly lucrative for technology firms designing user interfaces.",
+    "exampleHe": "תובנות מכלכלה התנהגותית הוכחו כרווחיות מאוד עבור חברות טכנולוגיה המעצבות ממשקי משתמש.",
+    "root": "lucrum (gain/profit)",
+    "synonyms": [
+      "profitable",
+      "remunerative",
+      "gainful"
+    ],
+    "antonyms": [
+      "unprofitable",
+      "unrewarding"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0774",
+    "en": "magnanimous",
+    "he": "נדיב לב / רחב לב וסלחן",
+    "pos": "adj",
+    "level": 3,
+    "example": "In a magnanimous gesture, the senior scientist credited her junior rival for correcting the formula.",
+    "exampleHe": "במחווה נדיבת לב, העניקה המדענית הבכירה קרדיט ליריבה הצעיר על תיקון הנוסחה.",
+    "root": "magnus (great) + animus (spirit)",
+    "synonyms": [
+      "generous",
+      "noble",
+      "forgiving"
+    ],
+    "antonyms": [
+      "petty",
+      "vindictive"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0775",
+    "en": "malaise",
+    "he": "תחושת דכדוך כללית / חוסר נוחות עמום",
+    "pos": "n",
+    "level": 3,
+    "example": "Sociologists describe a growing sense of civic malaise linked to declining institutional trust.",
+    "exampleHe": "סוציולוגים מתארים תחושת דכדוך אזרחית גוברת הקשורה לירידה באמון במוסדות.",
+    "root": "mal (bad) + aise (ease)",
+    "synonyms": [
+      "unease",
+      "discontent",
+      "ennui"
+    ],
+    "antonyms": [
+      "well-being",
+      "vitality"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0776",
+    "en": "malevolent",
+    "he": "מרושע / שוחר רע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Paranoid ideation often involves attributing malevolent intent to neutral everyday actions.",
+    "exampleHe": "חשיבה פרנואידית כרוכה לעיתים קרובות בייחוס כוונות מרושעות לפעולות יומיומיות ניטרליות.",
+    "root": "male (ill) + volens (wishing)",
+    "synonyms": [
+      "malicious",
+      "hostile",
+      "spiteful"
+    ],
+    "antonyms": [
+      "benevolent",
+      "kind"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0777",
+    "en": "malleable",
+    "he": "גמיש / נוח לעיצוב ולשינוי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Eyewitness memory is surprisingly malleable and can be distorted by leading post-event questions.",
+    "exampleHe": "זיכרון של עדי ראייה גמיש באופן מפתיע ועלול להתעוות עקב שאלות מנחות לאחר האירוע.",
+    "root": "malleus (hammer)",
+    "synonyms": [
+      "pliable",
+      "adaptable",
+      "plastic"
+    ],
+    "antonyms": [
+      "rigid",
+      "immutable"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0778",
+    "en": "maverick",
+    "he": "עצמאי בדעותיו / נון-קונפורמיסט",
+    "pos": "n",
+    "level": 3,
+    "example": "Initially viewed as a maverick, the researcher eventually reshaped mainstream theories of emotion.",
+    "exampleHe": "החוקר, שנתפס בתחילה כנון-קונפורמיסט עצמאי, עיצב לבסוף מחדש את התיאוריות המרכזיות על רגש.",
+    "synonyms": [
+      "nonconformist",
+      "iconoclast",
+      "individualist"
+    ],
+    "antonyms": [
+      "conformist",
+      "traditionalist"
+    ],
+    "tags": [
+      "society",
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0779",
+    "en": "meager",
+    "he": "דל / זעום",
+    "pos": "adj",
+    "level": 3,
+    "example": "Only meager evidence supported the commercial claim that brain-training apps raise general intelligence.",
+    "exampleHe": "רק ראיות דלות תמכו בטענה המסחרית שאפליקציות לאימון מוחי מעלות אינטליגנציה כללית.",
+    "root": "macer (lean/thin)",
+    "synonyms": [
+      "scant",
+      "sparse",
+      "paltry"
+    ],
+    "antonyms": [
+      "copious",
+      "substantial"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0780",
+    "en": "mendacious",
+    "he": "שקרני / כוזב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Forensic psychologists evaluate verbal cues while recognizing how difficult it is to detect mendacious testimony.",
+    "exampleHe": "פסיכולוגים משפטיים מעריכים רמזים מילוליים תוך הכרה בקושי לזהות עדות כוזבת.",
+    "root": "mendax (lying)",
+    "synonyms": [
+      "untruthful",
+      "deceitful",
+      "dishonest"
+    ],
+    "antonyms": [
+      "truthful",
+      "veracious"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0781",
+    "en": "meticulous",
+    "he": "קפדני ביותר / מדוקדק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Meticulous coding of video recordings ensured high inter-rater reliability across the research team.",
+    "exampleHe": "קידוד מדוקדק של הקלטות הווידאו הבטיח מהימנות גבוהה בין מעריכים בצוות המחקר.",
+    "root": "metus (fear — fearful of error)",
+    "synonyms": [
+      "scrupulous",
+      "thorough",
+      "fastidious"
+    ],
+    "antonyms": [
+      "careless",
+      "negligent"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0782",
+    "en": "mitigate",
+    "he": "למתן / להפחית חומרה",
+    "pos": "v",
+    "level": 3,
+    "example": "Strong social support networks significantly mitigate the psychological impact of traumatic events.",
+    "exampleHe": "רשתות תמיכה חברתיות חזקות ממתנות באופן משמעותי את ההשפעה הפסיכולוגית של אירועים טראומטיים.",
+    "root": "mitis (mild/soft)",
+    "synonyms": [
+      "alleviate",
+      "lessen",
+      "ameliorate"
+    ],
+    "antonyms": [
+      "exacerbate",
+      "aggravate"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0783",
+    "en": "mundane",
+    "he": "שגרתי / יומיומי וחסר ייחוד",
+    "pos": "adj",
+    "level": 3,
+    "example": "Mindfulness interventions train individuals to pay nonjudgmental attention to mundane daily experiences.",
+    "exampleHe": "התערבויות מיינדפולנס מאמנות אנשים להקדיש קשב לא שיפוטי לחוויות יומיומיות שגרתיות.",
+    "root": "mundus (world)",
+    "synonyms": [
+      "ordinary",
+      "prosaic",
+      "everyday"
+    ],
+    "antonyms": [
+      "extraordinary",
+      "remarkable"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0784",
+    "en": "myriad",
+    "he": "אינספור / רב-מספר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Human development is shaped by myriad interactions between genetic predispositions and environmental contexts.",
+    "exampleHe": "ההתפתחות האנושית מעוצבת על ידי אינספור יחסי גומלין בין נטיות גנטיות לבין הקשרים סביבתיים.",
+    "root": "myrias (ten thousand)",
+    "synonyms": [
+      "countless",
+      "innumerable",
+      "multitudinous"
+    ],
+    "antonyms": [
+      "few",
+      "scarce"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0785",
+    "en": "nascent",
+    "he": "מתהווה / בחיתוליו",
+    "pos": "adj",
+    "level": 3,
+    "example": "Computational psychiatry is a nascent field that applies mathematical models to mental disorders.",
+    "exampleHe": "פסיכיאטריה חישובית היא תחום בחיתוליו המיישם מודלים מתמטיים לחקר הפרעות נפשיות.",
+    "root": "nasci (to be born)",
+    "synonyms": [
+      "emerging",
+      "incipient",
+      "budding"
+    ],
+    "antonyms": [
+      "mature",
+      "declining"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0786",
+    "en": "nebulous",
+    "he": "מעורפל / לא ברור",
+    "pos": "adj",
+    "level": 3,
+    "example": "Operational definitions are required to translate nebulous concepts like well-being into measurable variables.",
+    "exampleHe": "הגדרות אופרציונליות נדרשות כדי לתרגם מושגים מעורפלים כמו רווחה נפשית למשתנים מדידים.",
+    "root": "nebula (mist/cloud)",
+    "synonyms": [
+      "vague",
+      "indistinct",
+      "hazy"
+    ],
+    "antonyms": [
+      "clear",
+      "precise"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0787",
+    "en": "nefarious",
+    "he": "זדוני / מרושע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Deceptive online algorithms are sometimes deployed for nefarious purposes such as voter manipulation.",
+    "exampleHe": "אלגוריתמים מטעים ברשת מופעלים לעיתים למטרות זדוניות כגון מניפולציה של בוחרים.",
+    "root": "ne- (not) + fas (divine law)",
+    "synonyms": [
+      "wicked",
+      "villainous",
+      "sinister"
+    ],
+    "antonyms": [
+      "virtuous",
+      "honorable"
+    ],
+    "tags": [
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0788",
+    "en": "negligible",
+    "he": "זניח / חסר משמעות כמותית",
+    "pos": "adj",
+    "level": 3,
+    "example": "Although statistically significant in a massive sample, the actual effect size was clinically negligible.",
+    "exampleHe": "למרות שהתוצאה הייתה מובהקת סטטיסטית במדגם עצום, גודל האפקט בפועל היה זניח קלינית.",
+    "root": "neg- (not) + legere (to pick/choose)",
+    "synonyms": [
+      "trivial",
+      "insignificant",
+      "minute"
+    ],
+    "antonyms": [
+      "substantial",
+      "significant"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0789",
+    "en": "nuanced",
+    "he": "דק-אבחנה / מורכב ועשיר בגוונים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Qualitative interviews often reveal a more nuanced picture of grief than standardized checklists alone.",
+    "exampleHe": "ראיונות איכותניים חושפים לעיתים קרובות תמונה מורכבת ועשירה יותר של אבל מאשר רשימות תיוג תקניות בלבד.",
+    "synonyms": [
+      "subtle",
+      "refined",
+      "complex"
+    ],
+    "antonyms": [
+      "simplistic",
+      "crude"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0790",
+    "en": "obfuscate",
+    "he": "לערפל / לסבך במכוון",
+    "pos": "v",
+    "level": 3,
+    "example": "Excessive technical terminology can obfuscate simple flaws in an experimental design.",
+    "exampleHe": "שימוש מופרז במונחים טכניים עלול לערפל פגמים פשוטים במערך הניסוי.",
+    "root": "ob- (over) + fuscare (to darken)",
+    "synonyms": [
+      "obscure",
+      "muddle",
+      "cloud"
+    ],
+    "antonyms": [
+      "elucidate",
+      "clarify"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0791",
+    "en": "oblivious",
+    "he": "לא מודע / אדיש לחלוטין לסביבה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Inattentional blindness demonstrates how observers focused on one task can remain oblivious to dramatic changes.",
+    "exampleHe": "עיוורון קשבי מדגים כיצד צופים הממוקדים במטלה אחת נותרים לא מודעים לשינויים דרמטיים.",
+    "root": "oblivisci (to forget)",
+    "synonyms": [
+      "unaware",
+      "unmindful",
+      "heedless"
+    ],
+    "antonyms": [
+      "cognizant",
+      "vigilant"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0792",
+    "en": "obsolete",
+    "he": "מיושן / שיצא משימוש",
+    "pos": "adj",
+    "level": 3,
+    "example": "Rapid advances in neuroimaging have rendered several older diagnostic techniques obsolete.",
+    "exampleHe": "התקדמות מהירה בדימות מוחי הפכה כמה טכניקות אבחון ותיקות למיושנות וחסרות שימוש.",
+    "root": "obsolescere (to wear out)",
+    "synonyms": [
+      "outdated",
+      "antiquated",
+      "outmoded"
+    ],
+    "antonyms": [
+      "modern",
+      "current"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0793",
+    "en": "obstinate",
+    "he": "עקשן / סרבן",
+    "pos": "adj",
+    "level": 3,
+    "example": "Despite overwhelming counterevidence, the theorist remained obstinate in defending his outdated model.",
+    "exampleHe": "למרות ראיות סותרות מכריעות, נותר התיאורטיקן עקשן בהגנה על המודל המיושן שלו.",
+    "root": "ob- (against) + stare (to stand)",
+    "synonyms": [
+      "stubborn",
+      "obdurate",
+      "intransigent"
+    ],
+    "antonyms": [
+      "flexible",
+      "compliant"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0794",
+    "en": "obviate",
+    "he": "לייתר / למנוע צורך בדבר",
+    "pos": "v",
+    "level": 3,
+    "example": "Automated data-cleaning scripts obviate hours of tedious manual verification.",
+    "exampleHe": "תסריטים אוטומטיים לניקוי נתונים מייתרים שעות של אימות ידני מייגע.",
+    "root": "ob- (against) + via (way)",
+    "synonyms": [
+      "preclude",
+      "eliminate",
+      "render unnecessary"
+    ],
+    "antonyms": [
+      "necessitate",
+      "require"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0795",
+    "en": "ominous",
+    "he": "מבשר רעות / מאיים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Rising adolescent loneliness rates are viewed by clinicians as an ominous public health indicator.",
+    "exampleHe": "שיעורי הבדידות העולים בקרב מתבגרים נתפסים בעיני קלינאים כמדד מבשר רעות לבריאות הציבור.",
+    "root": "omen (sign/portent)",
+    "synonyms": [
+      "foreboding",
+      "menacing",
+      "sinister"
+    ],
+    "antonyms": [
+      "auspicious",
+      "promising"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0796",
+    "en": "onerous",
+    "he": "מכביד / תובעני ומעיק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Excessively onerous questionnaires increase participant dropout rates in longitudinal surveys.",
+    "exampleHe": "שאלונים תובעניים ומכבידים מדי מעלים את שיעורי הנשירה של משתתפים בסקרי אורך.",
+    "root": "onus (burden)",
+    "synonyms": [
+      "burdensome",
+      "arduous",
+      "taxing"
+    ],
+    "antonyms": [
+      "effortless",
+      "light"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0797",
+    "en": "opaque",
+    "he": "אטום / בלתי שקוף וקשה להבנה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Machine-learning models used in psychiatric risk assessment are often criticized for being opaque.",
+    "exampleHe": "מודלים של למידת מכונה המשמשים להערכת סיכון פסיכיאטרי סופגים לעיתים קרובות ביקורת על היותם אטומים ובלתי שקופים.",
+    "root": "opacus (shady/dark)",
+    "synonyms": [
+      "obscure",
+      "impenetrable",
+      "cryptic"
+    ],
+    "antonyms": [
+      "transparent",
+      "lucid"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0798",
+    "en": "ostensibly",
+    "he": "לכאורה / על פני השטח",
+    "pos": "adv",
+    "level": 3,
+    "example": "The experiment was ostensibly about visual perception, though it actually measured social conformity.",
+    "exampleHe": "הניסוי עסק לכאורה בתפיסה חזותית, אך בפועל הוא מדד קונפורמיות חברתית.",
+    "root": "ostendere (to show/display)",
+    "synonyms": [
+      "apparently",
+      "seemingly",
+      "purportedly"
+    ],
+    "antonyms": [
+      "genuinely",
+      "actually"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0799",
+    "en": "ostracize",
+    "he": "להחרים / לנדות מהחברה",
+    "pos": "v",
+    "level": 3,
+    "example": "Neuroimaging studies show that being ostracized activates brain regions associated with physical pain.",
+    "exampleHe": "מחקרי דימות מוחי מראים שנידוי חברתי מפעיל אזורי מוח הקשורים לכאב פיזי.",
+    "root": "ostrakon (potsherd used for voting exile)",
+    "synonyms": [
+      "exclude",
+      "shun",
+      "banish"
+    ],
+    "antonyms": [
+      "include",
+      "welcome"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0800",
+    "en": "paradigm",
+    "he": "פרדיגמה / תבנית מחשבה מדעית",
+    "pos": "n",
+    "level": 3,
+    "example": "The cognitive revolution triggered a major paradigm shift away from strict stimulus-response behaviorism.",
+    "exampleHe": "המהפכה הקוגניטיבית חוללה שינוי פרדיגמה משמעותי מהביהביוריזם הנוקשה של גירוי-תגובה.",
+    "root": "para- (beside) + deiknynai (to show)",
+    "synonyms": [
+      "framework",
+      "model",
+      "archetype"
+    ],
+    "antonyms": [
+      "anomaly",
+      "exception"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0801",
+    "en": "paradox",
+    "he": "פרדוקס / סתירה לכאורה",
+    "pos": "n",
+    "level": 3,
+    "example": "The paradox of choice suggests that having too many options can actually decrease satisfaction.",
+    "exampleHe": "פרדוקס הבחירה מציע שריבוי אפשרויות עלול למעשה להפחית את שביעות הרצון.",
+    "root": "para- (contrary to) + doxa (opinion)",
+    "synonyms": [
+      "contradiction",
+      "irony",
+      "enigma"
+    ],
+    "antonyms": [
+      "consistency",
+      "certainty"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0802",
+    "en": "paramount",
+    "he": "עליון / בעל חשיבות מכרעת",
+    "pos": "adj",
+    "level": 3,
+    "example": "Protecting participant privacy is of paramount importance in clinical genetics research.",
+    "exampleHe": "שמירה על פרטיות המשתתפים היא בעלת חשיבות עליונה במחקר גנטיקה קלינית.",
+    "root": "par (by) + amont (above)",
+    "synonyms": [
+      "supreme",
+      "foremost",
+      "preeminent"
+    ],
+    "antonyms": [
+      "trivial",
+      "subordinate"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0803",
+    "en": "penchant",
+    "he": "נטייה חזקה / חיבה מיוחדת",
+    "pos": "n",
+    "level": 3,
+    "example": "Humans exhibit a strong penchant for detecting meaningful patterns even in random noise.",
+    "exampleHe": "בני אדם מפגינים נטייה חזקה לזהות דפוסים משמעותיים אפילו ברעש אקראי.",
+    "root": "pendere (to incline/hang)",
+    "synonyms": [
+      "propensity",
+      "inclination",
+      "predilection"
+    ],
+    "antonyms": [
+      "aversion",
+      "antipathy"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0804",
+    "en": "perfunctory",
+    "he": "שלא מכל הלב / כלאחר יד / שטחי",
+    "pos": "adj",
+    "level": 3,
+    "example": "A perfunctory debriefing fails to address the emotional distress caused by deception in experiments.",
+    "exampleHe": "תדרוך סיום הנעשה כלאחר יד אינו נותן מענה למצוקה הרגשית שנגרמה מהטעיה בניסויים.",
+    "root": "per- (through) + fungi (to perform)",
+    "synonyms": [
+      "cursory",
+      "superficial",
+      "halfhearted"
+    ],
+    "antonyms": [
+      "thorough",
+      "meticulous"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0805",
+    "en": "pernicious",
+    "he": "מזיק והרסני באופן הדרגתי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Internalized stigma has a pernicious effect on willingness to seek psychological help.",
+    "exampleHe": "סטיגמה מופנמת גורמת להשפעה הרסנית והדרגתית על הנכונות לפנות לעזרה פסיכולוגית.",
+    "root": "per- (completely) + nex (death/ruin)",
+    "synonyms": [
+      "deleterious",
+      "insidious",
+      "destructive"
+    ],
+    "antonyms": [
+      "beneficial",
+      "benign"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0806",
+    "en": "pervasive",
+    "he": "נפוץ ומחלחל לכל תחום",
+    "pos": "adj",
+    "level": 3,
+    "example": "Confirmation bias is a pervasive cognitive tendency affecting both novices and seasoned experts.",
+    "exampleHe": "הטיית אישוש היא נטייה קוגניטיבית נפוצה המחלחלת ומשפיעה הן על מתחילים והן על מומחים מנוסים.",
+    "root": "per- (through) + vadere (to go)",
+    "synonyms": [
+      "ubiquitous",
+      "widespread",
+      "omnipresent"
+    ],
+    "antonyms": [
+      "rare",
+      "localized"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0807",
+    "en": "plausible",
+    "he": "סביר / מתקבל על הדעת",
+    "pos": "adj",
+    "level": 3,
+    "example": "The authors proposed a biologically plausible mechanism linking sleep spindles to memory consolidation.",
+    "exampleHe": "המחברים הציעו מנגנון סביר ביולוגית המקשר בין כישורי שינה לבין גיבוש זיכרון.",
+    "root": "plaudere (to applaud — deserving approval)",
+    "synonyms": [
+      "credible",
+      "believable",
+      "reasonable"
+    ],
+    "antonyms": [
+      "implausible",
+      "far-fetched"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0808",
+    "en": "plethora",
+    "he": "שפע רב / עודף",
+    "pos": "n",
+    "level": 3,
+    "example": "A plethora of longitudinal studies now links early childhood adversity to adult stress reactivity.",
+    "exampleHe": "שפע רב של מחקרי אורך מקשר כיום בין מצוקה בילדות המוקדמת לבין תגובתיות לדחק בבגרות.",
+    "root": "plethein (to be full)",
+    "synonyms": [
+      "abundance",
+      "surplus",
+      "profusion"
+    ],
+    "antonyms": [
+      "dearth",
+      "scarcity"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0809",
+    "en": "poignant",
+    "he": "נוגע ללב / צובט וכואב",
+    "pos": "adj",
+    "level": 3,
+    "example": "The patient's diary offered a poignant account of living with progressive memory loss.",
+    "exampleHe": "יומנה של המטופלת סיפק תיאור נוגע ללב של החיים עם אובדן זיכרון מתקדם.",
+    "root": "pungere (to prick/pierce)",
+    "synonyms": [
+      "moving",
+      "touching",
+      "heartfelt"
+    ],
+    "antonyms": [
+      "unemotional",
+      "indifferent"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0810",
+    "en": "polarize",
+    "he": "לקטב / לפצל לשני קטבים מנוגדים",
+    "pos": "v",
+    "level": 3,
+    "example": "Group discussion among like-minded individuals often serves to polarize their initial attitudes.",
+    "exampleHe": "דיון קבוצתי בקרב בעלי דעות דומות נוטה לעיתים קרובות לקטב את עמדותיהם הראשוניות.",
+    "root": "polus (pole/axis)",
+    "synonyms": [
+      "divide",
+      "split",
+      "fragment"
+    ],
+    "antonyms": [
+      "unify",
+      "reconcile"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0811",
+    "en": "postulate",
+    "he": "להניח כהנחת יסוד / לשער מדעית",
+    "pos": "v",
+    "level": 3,
+    "example": "Evolutionary theorists postulate that facial expressions of basic emotions evolved as adaptive signals.",
+    "exampleHe": "תיאורטיקנים אבולוציוניים מניחים כי הבעות פנים של רגשות בסיסיים התפתחו כאותות הסתגלותיים.",
+    "root": "postulare (to demand/claim)",
+    "synonyms": [
+      "hypothesize",
+      "posit",
+      "propose"
+    ],
+    "antonyms": [
+      "disprove",
+      "refute"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0812",
+    "en": "pragmatic",
+    "he": "פרגמטי / מעשי ותכליתי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Solution-focused therapy takes a pragmatic stance, emphasizing attainable goals over abstract theory.",
+    "exampleHe": "טיפול ממוקד-פתרון נוקט עמדה פרגמטית ומדגיש יעדים ברי-השגה על פני תיאוריה מופשטת.",
+    "root": "pragma (deed/action)",
+    "synonyms": [
+      "practical",
+      "realistic",
+      "matter-of-fact"
+    ],
+    "antonyms": [
+      "idealistic",
+      "impractical"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0813",
+    "en": "precarious",
+    "he": "רעוע / שברירי וחסר יציבות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Economic insecurity places families in a precarious state that heightens chronic parental stress.",
+    "exampleHe": "חוסר ביטחון כלכלי מעמיד משפחות במצב רעוע המגביר דחק הורי כרוני.",
+    "root": "precarius (obtained by begging/uncertain)",
+    "synonyms": [
+      "unstable",
+      "insecure",
+      "perilous"
+    ],
+    "antonyms": [
+      "stable",
+      "secure"
+    ],
+    "tags": [
+      "society",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0814",
+    "en": "precedent",
+    "he": "תקדים",
+    "pos": "n",
+    "level": 3,
+    "example": "The court ruling set an important legal precedent regarding confidentiality in psychotherapy.",
+    "exampleHe": "פסק הדין קבע תקדים משפטי חשוב בנוגע לסודיות בפסיכותרפיה.",
+    "root": "prae- (before) + cedere (to go)",
+    "synonyms": [
+      "model",
+      "forerunner",
+      "antecedent"
+    ],
+    "antonyms": [
+      "subsequent event",
+      "departure"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0815",
+    "en": "preclude",
+    "he": "למנוע מראש / לשלול אפשרות",
+    "pos": "v",
+    "level": 3,
+    "example": "Cross-sectional data alone preclude researchers from establishing firm causal direction.",
+    "exampleHe": "נתוני חתך בלבד מונעים מהחוקרים לקבוע כיוון סיבתי חד-משמעי.",
+    "root": "prae- (before) + claudere (to shut)",
+    "synonyms": [
+      "prevent",
+      "rule out",
+      "obviate"
+    ],
+    "antonyms": [
+      "enable",
+      "permit"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0816",
+    "en": "precursor",
+    "he": "מבשר / שלב מקדים",
+    "pos": "n",
+    "level": 3,
+    "example": "Joint attention in infancy is widely regarded as an essential precursor to language acquisition.",
+    "exampleHe": "קשב משותף בינקות נחשב באופן נרחב לשלב מקדים חיוני לרכישת שפה.",
+    "root": "prae- (before) + currere (to run)",
+    "synonyms": [
+      "forerunner",
+      "antecedent",
+      "harbinger"
+    ],
+    "antonyms": [
+      "successor",
+      "outcome"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0817",
+    "en": "propensity",
+    "he": "נטייה טבעית / מועדות",
+    "pos": "n",
+    "level": 3,
+    "example": "Twin studies indicate a moderate genetic propensity toward novelty-seeking behavior.",
+    "exampleHe": "מחקרי תאומים מצביעים על נטייה גנטית מתונה להתנהגות מחפשת חידושים.",
+    "root": "pro- (forward) + pendere (to hang/incline)",
+    "synonyms": [
+      "inclination",
+      "tendency",
+      "penchant"
+    ],
+    "antonyms": [
+      "aversion",
+      "disinclination"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0818",
+    "en": "qualitative",
+    "he": "איכותני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Qualitative thematic analysis captures lived experiences that numerical rating scales may overlook.",
+    "exampleHe": "ניתוח תמטי איכותני לוכד חוויות חיים שסולמות דירוג מספריים עלולים להחמיץ.",
+    "root": "qualis (of what kind)",
+    "synonyms": [
+      "descriptive",
+      "non-numerical",
+      "interpretive"
+    ],
+    "antonyms": [
+      "quantitative"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0819",
+    "en": "quantitative",
+    "he": "כמותני / מדיד במספרים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Quantitative research relies on statistical inference to test hypotheses across large populations.",
+    "exampleHe": "מחקר כמותני נשען על הסקה סטטיסטית כדי לבחון השערות בקרב אוכלוסיות גדולות.",
+    "root": "quantus (how much)",
+    "synonyms": [
+      "numerical",
+      "measurable",
+      "statistical"
+    ],
+    "antonyms": [
+      "qualitative"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0820",
+    "en": "quandary",
+    "he": "דילמה / מבוכה קשה",
+    "pos": "n",
+    "level": 3,
+    "example": "Psychologists face an ethical quandary when client confidentiality conflicts with a duty to warn.",
+    "exampleHe": "פסיכולוגים ניצבים בפני דילמה אתית כאשר סודיות המטופל מתנגשת עם חובת האזהרה.",
+    "synonyms": [
+      "dilemma",
+      "predicament",
+      "conundrum"
+    ],
+    "antonyms": [
+      "certainty",
+      "solution"
+    ],
+    "tags": [
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0821",
+    "en": "rationale",
+    "he": "רציונל / נימוק יסודי",
+    "pos": "n",
+    "level": 3,
+    "example": "Every grant proposal must articulate a clear theoretical rationale for its chosen methodology.",
+    "exampleHe": "כל הצעת מחקר למימון חייבת לנסח רציונל תיאורטי ברור למתודולוגיה שנבחרה.",
+    "root": "ratio (reason)",
+    "synonyms": [
+      "justification",
+      "reasoning",
+      "basis"
+    ],
+    "antonyms": [
+      "whim",
+      "guesswork"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0822",
+    "en": "recalcitrant",
+    "he": "סרבן / מרדן וקשה לשליטה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Motivational interviewing was developed specifically to engage recalcitrant clients without confrontation.",
+    "exampleHe": "הריאיון המוטיבציוני פותח במיוחד כדי לרתום מטופלים סרבנים ללא עימות ישיר.",
+    "root": "re- (back) + calcitrare (to kick)",
+    "synonyms": [
+      "uncooperative",
+      "defiant",
+      "obstinate"
+    ],
+    "antonyms": [
+      "amenable",
+      "compliant"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0823",
+    "en": "reciprocal",
+    "he": "הדדי / דו-כיווני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Parent-infant attachment develops through reciprocal emotional exchanges over the first year of life.",
+    "exampleHe": "התקשרות הורה-תינוק מתפתחת באמצעות חילופי רגשות הדדיים במהלך השנה הראשונה לחיים.",
+    "root": "reciprocus (returning the same way)",
+    "synonyms": [
+      "mutual",
+      "bidirectional",
+      "shared"
+    ],
+    "antonyms": [
+      "unilateral",
+      "one-sided"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0824",
+    "en": "reconcile",
+    "he": "ליישב סתירה / לפייס",
+    "pos": "v",
+    "level": 3,
+    "example": "Cognitive dissonance motivates people to reconcile conflicting beliefs and behaviors.",
+    "exampleHe": "דיסוננס קוגניטיבי מניע אנשים ליישב סתירות בין אמונות והתנהגויות מנוגדות.",
+    "root": "re- (again) + conciliare (to bring together)",
+    "synonyms": [
+      "harmonize",
+      "resolve",
+      "align"
+    ],
+    "antonyms": [
+      "polarize",
+      "alienate"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0825",
+    "en": "redundant",
+    "he": "מיותר / חוזר על עצמו שלא לצורך",
+    "pos": "adj",
+    "level": 3,
+    "example": "Psychometricians remove redundant items to create shorter questionnaires without losing reliability.",
+    "exampleHe": "פסיכומטריקאים מסירים פריטים מיותרים כדי ליצור שאלונים קצרים יותר מבלי לאבד מהימנות.",
+    "root": "re- (again) + unda (wave — overflowing)",
+    "synonyms": [
+      "superfluous",
+      "repetitive",
+      "unnecessary"
+    ],
+    "antonyms": [
+      "essential",
+      "indispensable"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0826",
+    "en": "refute",
+    "he": "להפריך בראיות",
+    "pos": "v",
+    "level": 3,
+    "example": "Subsequent replication attempts failed to support and ultimately refuted the original priming effect.",
+    "exampleHe": "ניסיונות שחזור מאוחרים יותר לא תמכו באפקט ההטרמה המקורי ולבסוף הפריכו אותו.",
+    "root": "refutare (to drive back/disprove)",
+    "synonyms": [
+      "disprove",
+      "debunk",
+      "rebut"
+    ],
+    "antonyms": [
+      "substantiate",
+      "confirm"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0827",
+    "en": "relegate",
+    "he": "לדחוק לשוליים / להוריד לדרגה נמוכה יותר",
+    "pos": "v",
+    "level": 3,
+    "example": "Once dominant in psychology, phrenology was rightly relegated to the history of pseudoscience.",
+    "exampleHe": "הפרנולוגיה, ששלטה בעבר בפסיכולוגיה, נדחקה בצדק אל ההיסטוריה של הפסאודו-מדע.",
+    "root": "re- (back) + legare (to send)",
+    "synonyms": [
+      "demote",
+      "downgrade",
+      "consign"
+    ],
+    "antonyms": [
+      "elevate",
+      "promote"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0828",
+    "en": "reluctant",
+    "he": "מהסס / מסויג / נרתע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Many adolescents are initially reluctant to disclose depressive symptoms to unfamiliar clinicians.",
+    "exampleHe": "מתבגרים רבים מהססים בתחילה לחשוף תסמיני דיכאון בפני קלינאים שאינם מוכרים להם.",
+    "root": "re- (against) + luctari (to struggle)",
+    "synonyms": [
+      "hesitant",
+      "unwilling",
+      "averse"
+    ],
+    "antonyms": [
+      "eager",
+      "willing"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0829",
+    "en": "repudiate",
+    "he": "להתכחש ל- / לדחות בתוקף",
+    "pos": "v",
+    "level": 3,
+    "example": "Modern geneticists completely repudiate early twentieth-century eugenic theories.",
+    "exampleHe": "גנטיקאים מודרניים דוחים בתוקף את תיאוריות האאוגניקה מראשית המאה העשרים.",
+    "root": "repudiare (to cast off/reject)",
+    "synonyms": [
+      "reject",
+      "renounce",
+      "disavow"
+    ],
+    "antonyms": [
+      "endorse",
+      "embrace"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0830",
+    "en": "resilient",
+    "he": "חסין נפשית / בעל כושר התאוששות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Longitudinal studies show that most children exposed to a single stressor prove remarkably resilient.",
+    "exampleHe": "מחקרי אורך מראים שרוב הילדים הנחשפים לגורם דחק יחיד מתגלים כבעלי חוסן נפשי מרשים.",
+    "root": "re- (back) + salire (to leap)",
+    "synonyms": [
+      "adaptable",
+      "buoyant",
+      "hardy"
+    ],
+    "antonyms": [
+      "fragile",
+      "vulnerable"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0831",
+    "en": "reticent",
+    "he": "מאופק בדיבורו / שתקן ומופנם",
+    "pos": "adj",
+    "level": 3,
+    "example": "Even reticent participants often open up when assured of strict anonymity.",
+    "exampleHe": "אפילו משתתפים מאופקים ושתקנים נפתחים לעיתים קרובות כשמובטחת להם אנונימיות מוחלטת.",
+    "root": "re- (again) + tacere (to be silent)",
+    "synonyms": [
+      "reserved",
+      "taciturn",
+      "uncommunicative"
+    ],
+    "antonyms": [
+      "garrulous",
+      "forthcoming"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0832",
+    "en": "rigorous",
+    "he": "קפדני / מחמיר ומדוקדק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Scientific journals enforce rigorous peer review to filter out methodologically weak studies.",
+    "exampleHe": "כתבי עת מדעיים אוכפים ביקורת עמיתים קפדנית כדי לסנן מחקרים בעלי מתודולוגיה חלשה.",
+    "root": "rigere (to be stiff/strict)",
+    "synonyms": [
+      "stringent",
+      "thorough",
+      "exacting"
+    ],
+    "antonyms": [
+      "lax",
+      "lenient"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0833",
+    "en": "salient",
+    "he": "בולט / משמעותי ותופס תשומת לב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Emotionally salient stimuli automatically capture visual attention faster than neutral objects.",
+    "exampleHe": "גירויים בולטים מבחינה רגשית לוכדים אוטומטית קשב חזותי מהר יותר מעצמים ניטרליים.",
+    "root": "salire (to leap — leaping out)",
+    "synonyms": [
+      "prominent",
+      "conspicuous",
+      "notable"
+    ],
+    "antonyms": [
+      "obscure",
+      "inconspicuous"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0834",
+    "en": "scrutinize",
+    "he": "לבחון בקפדנות / לחקור לעומק",
+    "pos": "v",
+    "level": 3,
+    "example": "Meta-analysts carefully scrutinize published datasets for signs of selective reporting.",
+    "exampleHe": "עורכי מטה-אנליזה בוחנים בקפדנות מערכי נתונים שפורסמו בחיפוש אחר סימנים לדיווח סלקטיבי.",
+    "root": "scrutari (to search carefully)",
+    "synonyms": [
+      "examine",
+      "inspect",
+      "dissect"
+    ],
+    "antonyms": [
+      "skim",
+      "overlook"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0835",
+    "en": "seminal",
+    "he": "מכונן / פורץ דרך ומשפיע",
+    "pos": "adj",
+    "level": 3,
+    "example": "Kahneman and Tversky's seminal 1979 paper laid the foundation for modern behavioral economics.",
+    "exampleHe": "מאמרם המכונן של כהנמן וטברסקי מ-1979 הניח את היסודות לכלכלה ההתנהגותית המודרנית.",
+    "root": "semen (seed)",
+    "synonyms": [
+      "groundbreaking",
+      "influential",
+      "foundational"
+    ],
+    "antonyms": [
+      "derivative",
+      "inconsequential"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0836",
+    "en": "skeptical",
+    "he": "ספקן / מטיל ספק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Trained scientists remain skeptical of dramatic claims until independent labs replicate the results.",
+    "exampleHe": "מדענים מיומנים נותרים ספקנים כלפי טענות דרמטיות עד שמעבדות עצמאיות משחזרות את התוצאות.",
+    "root": "skeptesthai (to examine/reflect)",
+    "synonyms": [
+      "doubtful",
+      "dubious",
+      "questioning"
+    ],
+    "antonyms": [
+      "credulous",
+      "gullible"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0837",
+    "en": "sporadic",
+    "he": "אקראי / מפוזר ולא סדיר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Sporadic attendance in therapy sessions typically slows clinical progress compared to weekly meetings.",
+    "exampleHe": "נוכחות לא סדירה במפגשים טיפוליים מאטה בדרך כלל את ההתקדמות הקלינית לעומת מפגשים שבועיים.",
+    "root": "sporas (scattered)",
+    "synonyms": [
+      "intermittent",
+      "occasional",
+      "irregular"
+    ],
+    "antonyms": [
+      "continuous",
+      "constant"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0838",
+    "en": "spurious",
+    "he": "מדומה / כוזב / מזויף",
+    "pos": "adj",
+    "level": 3,
+    "example": "Controlling for socioeconomic status revealed that the initial correlation between the variables was spurious.",
+    "exampleHe": "פיקוח על מעמד סוציו-אקונומי חשף שהמתאם הראשוני בין המשתנים היה מדומה.",
+    "root": "spurius (false/illegitimate)",
+    "synonyms": [
+      "bogus",
+      "fallacious",
+      "false"
+    ],
+    "antonyms": [
+      "genuine",
+      "authentic"
+    ],
+    "tags": [
+      "science",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0839",
+    "en": "stagnant",
+    "he": "עומד במקום / קפוא ללא התפתחות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Funding cuts left research into rare neurological disorders largely stagnant for a decade.",
+    "exampleHe": "קיצוצי תקציב הותירו את המחקר בהפרעות נוירולוגיות נדירות קפוא במידה רבה במשך עשור.",
+    "root": "stagnum (standing water)",
+    "synonyms": [
+      "static",
+      "sluggish",
+      "dormant"
+    ],
+    "antonyms": [
+      "dynamic",
+      "vibrant"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0840",
+    "en": "stringent",
+    "he": "מחמיר / נוקשה ביותר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Institutional review boards impose stringent safeguards whenever studies involve vulnerable populations.",
+    "exampleHe": "ועדות אתיקה מוסדיות מטילות אמצעי הגנה מחמירים בכל מחקר הכולל אוכלוסיות פגיעות.",
+    "root": "stringere (to draw tight)",
+    "synonyms": [
+      "strict",
+      "rigorous",
+      "severe"
+    ],
+    "antonyms": [
+      "lenient",
+      "lax"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0841",
+    "en": "subsequent",
+    "he": "שלאחר מכן / עוקב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Early phonological difficulties often predict subsequent reading challenges in elementary school.",
+    "exampleHe": "קשיים פונולוגיים מוקדמים מנבאים לעיתים קרובות אתגרי קריאה עוקבים בבית הספר היסודי.",
+    "root": "sub- (after) + sequi (to follow)",
+    "synonyms": [
+      "following",
+      "ensuing",
+      "later"
+    ],
+    "antonyms": [
+      "preceding",
+      "prior"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0842",
+    "en": "substantiate",
+    "he": "לבסס בראיות / להוכיח",
+    "pos": "v",
+    "level": 3,
+    "example": "Additional neuroimaging data are needed to substantiate the claim that both tasks share one neural network.",
+    "exampleHe": "נדרשים נתוני דימות מוחי נוספים כדי לבסס את הטענה ששתי המטלות חולקות רשת עצבית אחת.",
+    "root": "sub- (under) + stare (to stand)",
+    "synonyms": [
+      "corroborate",
+      "validate",
+      "verify"
+    ],
+    "antonyms": [
+      "refute",
+      "contradict"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0843",
+    "en": "subtle",
+    "he": "עדין / דק ולא בולט לעין",
+    "pos": "adj",
+    "level": 3,
+    "example": "Experienced clinicians notice subtle shifts in vocal tone that signal unspoken distress.",
+    "exampleHe": "קלינאים מנוסים מבחינים בשינויים עדינים בטון הדיבור המאותתים על מצוקה שלא נאמרה במפורש.",
+    "root": "subtilis (finely woven)",
+    "synonyms": [
+      "nuanced",
+      "understated",
+      "delicate"
+    ],
+    "antonyms": [
+      "blatant",
+      "obvious"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0844",
+    "en": "succinct",
+    "he": "תמציתי / קצר וקולע",
+    "pos": "adj",
+    "level": 3,
+    "example": "A succinct summary at the end of each chapter helps students consolidate complex theories.",
+    "exampleHe": "סיכום תמציתי בסוף כל פרק מסייע לסטודנטים להטמיע תיאוריות מורכבות.",
+    "root": "sub- (up) + cingere (to gird/tuck)",
+    "synonyms": [
+      "concise",
+      "terse",
+      "laconic"
+    ],
+    "antonyms": [
+      "verbose",
+      "wordy"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0845",
+    "en": "superficial",
+    "he": "שטחי / חיצוני בלבד",
+    "pos": "adj",
+    "level": 3,
+    "example": "Rote memorization promotes only superficial processing, whereas elaborative rehearsal strengthens long-term recall.",
+    "exampleHe": "שינון מכני מעודד עיבוד שטחי בלבד, בעוד ששינון מעמיק מחזק את השליפה לטווח ארוך.",
+    "root": "super- (above) + facies (face/surface)",
+    "synonyms": [
+      "shallow",
+      "cursory",
+      "perfunctory"
+    ],
+    "antonyms": [
+      "profound",
+      "thorough"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0846",
+    "en": "superfluous",
+    "he": "מיותר / עודף על הנדרש",
+    "pos": "adj",
+    "level": 3,
+    "example": "Occam's razor advises scientists to discard superfluous assumptions when a simpler explanation suffices.",
+    "exampleHe": "תערו של אוקאם מנחה מדענים להסיר הנחות מיותרות כאשר הסבר פשוט יותר מספיק.",
+    "root": "super- (over) + fluere (to flow)",
+    "synonyms": [
+      "redundant",
+      "excessive",
+      "unnecessary"
+    ],
+    "antonyms": [
+      "essential",
+      "necessary"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0847",
+    "en": "supersede",
+    "he": "להחליף / לבוא במקום דבר מיושן",
+    "pos": "v",
+    "level": 3,
+    "example": "Updated editions of the diagnostic manual periodically supersede earlier classification criteria.",
+    "exampleHe": "מהדורות מעודכנות של המדריך האבחוני מחליפות מעת לעת קריטריונים קודמים לסיווג.",
+    "root": "super- (above) + sedere (to sit)",
+    "synonyms": [
+      "replace",
+      "supplant",
+      "displace"
+    ],
+    "antonyms": [
+      "retain",
+      "preserve"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0848",
+    "en": "susceptible",
+    "he": "פגיע / חשוף ונוטה להשפעה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Sleep-deprived individuals are significantly more susceptible to false memories during questioning.",
+    "exampleHe": "אנשים הסובלים מחוסר שינה חשופים ופגיעים הרבה יותר לזיכרונות שווא במהלך חקירה.",
+    "root": "sub- (up) + capere (to take)",
+    "synonyms": [
+      "vulnerable",
+      "prone",
+      "liable"
+    ],
+    "antonyms": [
+      "immune",
+      "impervious"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0849",
+    "en": "synthesis",
+    "he": "סינתזה / מיזוג רעיונות לשלם חדש",
+    "pos": "n",
+    "level": 3,
+    "example": "Her review offers a clear synthesis of behavioral, genetic, and environmental findings on temperament.",
+    "exampleHe": "סקירתה מציעה סינתזה בהירה של ממצאים התנהגותיים, גנטיים וסביבתיים בנושא מזג.",
+    "root": "syn- (together) + tithenai (to place)",
+    "synonyms": [
+      "integration",
+      "amalgamation",
+      "fusion"
+    ],
+    "antonyms": [
+      "analysis",
+      "separation"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0850",
+    "en": "tacit",
+    "he": "משתמע / מובלע ללא מילים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Cultural norms often operate as tacit rules that members follow without conscious reflection.",
+    "exampleHe": "נורמות תרבותיות פועלות לעיתים קרובות ככללים מובלעים שחברי הקבוצה מצייתים להם ללא חשיבה מודעת.",
+    "root": "tacere (to be silent)",
+    "synonyms": [
+      "implicit",
+      "unspoken",
+      "understood"
+    ],
+    "antonyms": [
+      "explicit",
+      "stated"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0851",
+    "en": "tangible",
+    "he": "מוחשי / ממשי וניתן למדידה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Token economy programs reinforce desired classroom behaviors with small, tangible rewards.",
+    "exampleHe": "תוכניות כלכלת אסימונים מחזקות התנהגויות רצויות בכיתה באמצעות תגמולים קטנים ומוחשיים.",
+    "root": "tangere (to touch)",
+    "synonyms": [
+      "concrete",
+      "palpable",
+      "material"
+    ],
+    "antonyms": [
+      "intangible",
+      "abstract"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0852",
+    "en": "tedious",
+    "he": "מייגע / משעמם ומונוטוני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Sustained vigilance tasks are deliberately tedious so researchers can measure lapses in attention.",
+    "exampleHe": "מטלות דריכות מתמשכת הן מייגעות במכוון כדי שהחוקרים יוכלו למדוד נפילות בקשב.",
+    "root": "taedium (weariness)",
+    "synonyms": [
+      "monotonous",
+      "dreary",
+      "tiresome"
+    ],
+    "antonyms": [
+      "engaging",
+      "stimulating"
+    ],
+    "tags": [
+      "psychology",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0853",
+    "en": "tenacious",
+    "he": "עיקש / מתמיד ואינו מרפה",
+    "pos": "adj",
+    "level": 3,
+    "example": "Maladaptive schemas formed in childhood can be remarkably tenacious even in supportive adult relationships.",
+    "exampleHe": "סכמות בלתי מסתגלות שנוצרו בילדות עלולות להיות עיקשות להפליא גם במערכות יחסים תומכות בבגרות.",
+    "root": "tenere (to hold)",
+    "synonyms": [
+      "persistent",
+      "determined",
+      "dogged"
+    ],
+    "antonyms": [
+      "yielding",
+      "irresolute"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0854",
+    "en": "tentative",
+    "he": "הססני / ראשוני ולא סופי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Given the modest sample size, the authors offered only tentative conclusions about long-term outcomes.",
+    "exampleHe": "לאור גודל המדגם הצנוע, הציעו המחברים מסקנות ראשוניות ובלתי סופיות בלבד לגבי תוצאות ארוכות טווח.",
+    "root": "tentare (to try/test)",
+    "synonyms": [
+      "provisional",
+      "preliminary",
+      "hesitant"
+    ],
+    "antonyms": [
+      "definitive",
+      "conclusive"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0855",
+    "en": "tenuous",
+    "he": "קלוש / רופף וחסר ביסוס חזק",
+    "pos": "adj",
+    "level": 3,
+    "example": "Critics noted that the causal link between the two distant variables remained tenuous at best.",
+    "exampleHe": "מבקרים ציינו שהקשר הסיבתי בין שני המשתנים הרחוקים נותר קלוש במקרה הטוב.",
+    "root": "tenuis (thin/slender)",
+    "synonyms": [
+      "flimsy",
+      "weak",
+      "fragile"
+    ],
+    "antonyms": [
+      "strong",
+      "substantial"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0856",
+    "en": "threshold",
+    "he": "סף (תפיסתי, פיזיולוגי או סטטיסטי)",
+    "pos": "n",
+    "level": 3,
+    "example": "Psychophysics measures the absolute threshold at which a faint sensory stimulus becomes detectable.",
+    "exampleHe": "פסיכופיזיקה מודדת את הסף המוחלט שבו גירוי חושי חלש הופך לניתן לזיהוי.",
+    "synonyms": [
+      "limit",
+      "brink",
+      "cutoff"
+    ],
+    "antonyms": [
+      "ceiling",
+      "maximum"
+    ],
+    "tags": [
+      "psychology",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0857",
+    "en": "transient",
+    "he": "חולף / זמני",
+    "pos": "adj",
+    "level": 3,
+    "example": "Most side effects of the medication were mild and transient, resolving within two weeks.",
+    "exampleHe": "רוב תופעות הלוואי של התרופה היו קלות וחולפות, ונעלמו בתוך שבועיים.",
+    "root": "trans- (across) + ire (to go)",
+    "synonyms": [
+      "temporary",
+      "ephemeral",
+      "fleeting"
+    ],
+    "antonyms": [
+      "permanent",
+      "enduring"
+    ],
+    "tags": [
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0858",
+    "en": "trivial",
+    "he": "שולי / טריוויאלי וחסר חשיבות",
+    "pos": "adj",
+    "level": 3,
+    "example": "A trivial difference in wording can unexpectedly alter how respondents answer a survey question.",
+    "exampleHe": "הבדל שולי בניסוח עלול לשנות באופן בלתי צפוי את האופן שבו משיבים עונים על שאלת סקר.",
+    "root": "tri- (three) + via (road — commonplace)",
+    "synonyms": [
+      "negligible",
+      "minor",
+      "inconsequential"
+    ],
+    "antonyms": [
+      "paramount",
+      "significant"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0859",
+    "en": "turbulent",
+    "he": "סוער / סוער ובלתי יציב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Adolescence is often portrayed as a turbulent period, though many teenagers navigate it smoothly.",
+    "exampleHe": "גיל ההתבגרות מתואר לעיתים קרובות כתקופה סוערת, אם כי בני נוער רבים עוברים אותו באופן חלק.",
+    "root": "turba (tumult/crowd)",
+    "synonyms": [
+      "tumultuous",
+      "chaotic",
+      "volatile"
+    ],
+    "antonyms": [
+      "calm",
+      "tranquil"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0860",
+    "en": "ubiquitous",
+    "he": "נמצא בכל מקום / שכיח מאוד",
+    "pos": "adj",
+    "level": 3,
+    "example": "Smartphones have become ubiquitous in modern daily life, reshaping how people manage attention.",
+    "exampleHe": "סמארטפונים הפכו לנפוצים בכל מקום בחיי היומיום המודרניים ומשנים את אופן ניהול הקשב.",
+    "root": "ubique (everywhere)",
+    "synonyms": [
+      "omnipresent",
+      "pervasive",
+      "universal"
+    ],
+    "antonyms": [
+      "rare",
+      "scarce"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0861",
+    "en": "unanimous",
+    "he": "פה אחד / בהסכמה מלאה",
+    "pos": "adj",
+    "level": 3,
+    "example": "The Asch conformity experiments showed how a unanimous majority can sway individual perceptual judgments.",
+    "exampleHe": "ניסויי הקונפורמיות של אש הראו כיצד רוב הפועל פה אחד יכול להטות שיפוטים תפיסתיים אישיים.",
+    "root": "unus (one) + animus (mind)",
+    "synonyms": [
+      "united",
+      "undivided",
+      "in full agreement"
+    ],
+    "antonyms": [
+      "divided",
+      "split"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0862",
+    "en": "undermine",
+    "he": "לערער / לחתור תחת",
+    "pos": "v",
+    "level": 3,
+    "example": "Uncontrolled confounding variables can severely undermine the internal validity of an experiment.",
+    "exampleHe": "משתנים מתערבים בלתי מבוקרים עלולים לערער קשות את התוקף הפנימי של ניסוי.",
+    "synonyms": [
+      "weaken",
+      "subvert",
+      "erode"
+    ],
+    "antonyms": [
+      "buttress",
+      "strengthen"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0863",
+    "en": "underscore",
+    "he": "להדגיש / להבליט חשיבות",
+    "pos": "v",
+    "level": 3,
+    "example": "These cross-cultural findings underscore the necessity of adapting psychological assessments locally.",
+    "exampleHe": "ממצאים בין-תרבותיים אלה מדגישים את הצורך בהתאמה מקומית של אבחונים פסיכולוגיים.",
+    "synonyms": [
+      "emphasize",
+      "accentuate",
+      "highlight"
+    ],
+    "antonyms": [
+      "downplay",
+      "minimize"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0864",
+    "en": "unequivocal",
+    "he": "חד-משמעי / שאינו משתמע לשתי פנים",
+    "pos": "adj",
+    "level": 3,
+    "example": "The meta-analysis provided unequivocal evidence that regular aerobic exercise reduces depressive symptoms.",
+    "exampleHe": "המטה-אנליזה סיפקה ראיות חד-משמעיות לכך שפעילות אירובית סדירה מפחיתה תסמיני דיכאון.",
+    "root": "un- (not) + aequus (equal) + vox (voice)",
+    "synonyms": [
+      "unambiguous",
+      "explicit",
+      "clear-cut"
+    ],
+    "antonyms": [
+      "equivocal",
+      "ambiguous"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0865",
+    "en": "unprecedented",
+    "he": "חסר תקדים",
+    "pos": "adj",
+    "level": 3,
+    "example": "Large-scale digital registries now give epidemiologists unprecedented access to longitudinal health records.",
+    "exampleHe": "מאגרי מידע דיגיטליים רחבי היקף מעניקים כיום לאפידמיולוגים גישה חסרת תקדים לרשומות בריאות אורכיות.",
+    "root": "un- (not) + praecedere (to go before)",
+    "synonyms": [
+      "unparalleled",
+      "unmatched",
+      "novel"
+    ],
+    "antonyms": [
+      "familiar",
+      "routine"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0866",
+    "en": "utilitarian",
+    "he": "תועלתני / פרקטי ומכוון לתועלת מרבית",
+    "pos": "adj",
+    "level": 3,
+    "example": "Moral dilemma studies contrast utilitarian reasoning with deontological rules against harming others.",
+    "exampleHe": "מחקרי דילמות מוסריות מעמידים חשיבה תועלתנית מול כללים דאונטולוגיים האוסרים פגיעה באחרים.",
+    "root": "utilis (useful)",
+    "synonyms": [
+      "pragmatic",
+      "functional",
+      "practical"
+    ],
+    "antonyms": [
+      "impractical",
+      "idealistic"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0867",
+    "en": "vehement",
+    "he": "נמרץ ולוהט / תקיף במיוחד",
+    "pos": "adj",
+    "level": 3,
+    "example": "The proposal to revise diagnostic criteria for autism sparked vehement debate among clinicians.",
+    "exampleHe": "ההצעה לעדכן את הקריטריונים האבחוניים לאוטיזם עוררה ויכוח לוהט בקרב קלינאים.",
+    "root": "vehemens (impetuous/violent)",
+    "synonyms": [
+      "passionate",
+      "fervent",
+      "intense"
+    ],
+    "antonyms": [
+      "apathetic",
+      "mild"
+    ],
+    "tags": [
+      "society",
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0868",
+    "en": "venerable",
+    "he": "מכובד ונערץ (בשל ותק או מעמד)",
+    "pos": "adj",
+    "level": 3,
+    "example": "Even venerable theories in developmental psychology must be revised when new empirical data emerge.",
+    "exampleHe": "אפילו תיאוריות מכובדות וותיקות בפסיכולוגיה התפתחותית חייבות להתעדכן כשמתגלים נתונים אמפיריים חדשים.",
+    "root": "venerari (to revere)",
+    "synonyms": [
+      "esteemed",
+      "revered",
+      "respected"
+    ],
+    "antonyms": [
+      "disreputable",
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0869",
+    "en": "veracity",
+    "he": "אמינות / אמיתות / דיוק עובדתי",
+    "pos": "n",
+    "level": 3,
+    "example": "Self-report surveys are vulnerable to memory errors that can compromise the veracity of the data.",
+    "exampleHe": "סקרי דיווח עצמי חשופים לטעויות זיכרון העלולות לפגוע באמינות הנתונים.",
+    "root": "verus (true)",
+    "synonyms": [
+      "truthfulness",
+      "accuracy",
+      "authenticity"
+    ],
+    "antonyms": [
+      "falsity",
+      "mendacity"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0870",
+    "en": "verbose",
+    "he": "טרחני / מרבה במילים מיותרות",
+    "pos": "adj",
+    "level": 3,
+    "example": "Journal editors frequently ask authors to trim verbose introductions and focus on core hypotheses.",
+    "exampleHe": "עורכי כתבי עת מבקשים לעיתים קרובות ממחברים לקצר מבואות טרחניים ולהתמקד בהשערות הליבה.",
+    "root": "verbum (word)",
+    "synonyms": [
+      "wordy",
+      "prolix",
+      "long-winded"
+    ],
+    "antonyms": [
+      "succinct",
+      "laconic"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0871",
+    "en": "viable",
+    "he": "בר-קיימא / ישים ומעשי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Telehealth psychotherapy has proven to be a viable alternative for patients living in remote areas.",
+    "exampleHe": "פסיכותרפיה מקוונת הוכחה כחלופה ישימה ומעשית עבור מטופלים המתגוררים באזורים מרוחקים.",
+    "root": "vita (life)",
+    "synonyms": [
+      "feasible",
+      "workable",
+      "practical"
+    ],
+    "antonyms": [
+      "unworkable",
+      "impractical"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0872",
+    "en": "vicarious",
+    "he": "עקיף / שנחווה דרך אדם אחר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Trauma therapists monitor themselves for vicarious traumatization resulting from hearing clients' stories.",
+    "exampleHe": "מטפלי טראומה עוקבים אחר עצמם כדי לזהות טראומטיזציה משנית הנובעת מהאזנה לסיפורי מטופלים.",
+    "root": "vicarius (substitute)",
+    "synonyms": [
+      "indirect",
+      "secondhand",
+      "empathetic"
+    ],
+    "antonyms": [
+      "direct",
+      "firsthand"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0873",
+    "en": "vigilant",
+    "he": "דרוך / ערני וזהיר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Hyperarousal in PTSD keeps individuals perpetually vigilant for potential threats in safe environments.",
+    "exampleHe": "עוררות-יתר בהפרעת דחק פוסט-טראומטית משאירה אנשים דרוכים ללא הרף לאיומים אפשריים גם בסביבות בטוחות.",
+    "root": "vigilare (to keep awake)",
+    "synonyms": [
+      "watchful",
+      "alert",
+      "attentive"
+    ],
+    "antonyms": [
+      "oblivious",
+      "complacent"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0874",
+    "en": "vindicate",
+    "he": "להצדיק בדיעבד / לטהר מאשמה",
+    "pos": "v",
+    "level": 3,
+    "example": "Decades later, neuroimaging discoveries helped vindicate her once-dismissed theory of emotion.",
+    "exampleHe": "עשורים לאחר מכן, תגליות בדימות מוחי סייעו להצדיק בדיעבד את תיאוריית הרגש שלה שנדחתה בעבר.",
+    "root": "vindicare (to claim/avenge)",
+    "synonyms": [
+      "justify",
+      "exonerate",
+      "validate"
+    ],
+    "antonyms": [
+      "condemn",
+      "discredit"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0875",
+    "en": "volatile",
+    "he": "הפכפך / נפיץ ובלתי צפוי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Emotional dysregulation can produce volatile mood shifts within a matter of hours.",
+    "exampleHe": "חוסר ויסות רגשי עלול לגרום לתנודות מצב רוח הפכפכות בתוך שעות ספורות.",
+    "root": "volare (to fly)",
+    "synonyms": [
+      "unstable",
+      "erratic",
+      "explosive"
+    ],
+    "antonyms": [
+      "stable",
+      "steady"
+    ],
+    "tags": [
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0876",
+    "en": "wane",
+    "he": "לדעוך / לפחות בהדרגה",
+    "pos": "v",
+    "level": 3,
+    "example": "Without periodic booster sessions, the gains from brief behavioral interventions may gradually wane.",
+    "exampleHe": "ללא מפגשי חיזוק תקופתיים, ההישגים של התערבויות התנהגותיות קצרות עלולים לדעוך בהדרגה.",
+    "synonyms": [
+      "diminish",
+      "decline",
+      "subside"
+    ],
+    "antonyms": [
+      "wax",
+      "burgeon"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0877",
+    "en": "warrant",
+    "he": "להצדיק / לחייב",
+    "pos": "v",
+    "level": 3,
+    "example": "The preliminary findings are encouraging enough to warrant a larger multisite clinical trial.",
+    "exampleHe": "הממצאים הראשוניים מעודדים דיים כדי להצדיק ניסוי קליני רחב יותר בכמה מרכזים.",
+    "synonyms": [
+      "justify",
+      "merit",
+      "call for"
+    ],
+    "antonyms": [
+      "preclude",
+      "invalidate"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0878",
+    "en": "wary",
+    "he": "זהיר וחשדן / נשמר",
+    "pos": "adj",
+    "level": 3,
+    "example": "Reviewers are understandably wary of broad generalizations drawn from small convenience samples.",
+    "exampleHe": "מבקרים זהירים וחשדנים בצדק כלפי הכללות רחבות המוסקות ממדגמי נוחות קטנים.",
+    "synonyms": [
+      "cautious",
+      "circumspect",
+      "guarded"
+    ],
+    "antonyms": [
+      "reckless",
+      "trusting"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0879",
+    "en": "whimsical",
+    "he": "גחמני / שובבי ובלתי צפוי",
+    "pos": "adj",
+    "level": 3,
+    "example": "Play therapy invites children to express complex feelings through whimsical stories and drawings.",
+    "exampleHe": "טיפול במשחק מזמין ילדים לבטא רגשות מורכבים באמצעות סיפורים וציורים שובביים ומלאי דמיון.",
+    "synonyms": [
+      "playful",
+      "fanciful",
+      "capricious"
+    ],
+    "antonyms": [
+      "serious",
+      "solemn"
+    ],
+    "tags": [
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0880",
+    "en": "zealous",
+    "he": "קנאי / נלהב בלהט רב",
+    "pos": "adj",
+    "level": 3,
+    "example": "Overly zealous adherence to a single therapeutic school can blind clinicians to alternative perspectives.",
+    "exampleHe": "דבקות קנאית מדי באסכולה טיפולית אחת עלולה לעוור קלינאים מנקודות מבט חלופיות.",
+    "root": "zelos (ardor/zeal)",
+    "synonyms": [
+      "fervent",
+      "ardent",
+      "fanatical"
+    ],
+    "antonyms": [
+      "apathetic",
+      "indifferent"
+    ],
+    "tags": [
+      "psychology",
+      "society",
+      "root"
+    ]
+  }
+]

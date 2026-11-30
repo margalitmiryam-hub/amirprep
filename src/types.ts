@@ -1,0 +1,74 @@
+export type PartOfSpeech = 'n' | 'v' | 'adj' | 'adv' | 'conn' | 'phr';
+
+export interface Word {
+  id: string;
+  en: string;
+  he: string;
+  pos: PartOfSpeech;
+  level: 1 | 2 | 3 | 4 | 5;
+  example: string;
+  exampleHe?: string;
+  root?: string;
+  synonyms?: string[];
+  antonyms?: string[];
+  tags: string[];
+  isCustom?: boolean;
+}
+
+export type SrsGrade = 0 | 1 | 2 | 3; // 0=Again, 1=Hard, 2=Good, 3=Easy
+
+export interface SrsCard {
+  wordId: string;
+  ease: number;
+  interval: number; // days
+  reps: number;
+  due: number; // epoch ms
+  lapses: number;
+  inMyWords?: boolean;
+  known?: boolean; // pre-marked from placement quiz
+  updatedAt: number;
+}
+
+export interface DailyLog {
+  date: string; // YYYY-MM-DD
+  reviews: number;
+  newLearned: number;
+  xp: number;
+  updatedAt: number;
+}
+
+export interface FlaggedItem {
+  id: string;
+  itemId: string;
+  itemType: 'word' | 'question';
+  note: string;
+  createdAt: number;
+}
+
+export type AppLang = 'he' | 'en';
+export type AppTheme = 'light' | 'dark';
+
+export interface UserProfile {
+  id: 'default';
+  lang: AppLang;
+  theme: AppTheme;
+  dailyNewGoal: number;
+  dailyReviewGoal: number;
+  ttsRate: number;
+  xp: number;
+  streak: number;
+  lastStudyDate: string | null;
+  placementDone: boolean;
+  placementLevel: number | null;
+  updatedAt: number;
+}
+
+export interface BackupPayload {
+  version: 1;
+  exportedAt: number;
+  profile: UserProfile | null;
+  cards: SrsCard[];
+  customWords: Word[];
+  dailyLogs: DailyLog[];
+  flags: FlaggedItem[];
+}

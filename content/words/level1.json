@@ -1,0 +1,4636 @@
+[
+  {
+    "id": "w_0201",
+    "en": "achieve",
+    "he": "להשיג / להגיע ל-",
+    "pos": "v",
+    "level": 1,
+    "example": "Students who set clear study schedules tend to achieve higher exam scores.",
+    "exampleHe": "סטודנטים שקובעים לוחות זמנים ברורים ללמידה נוטים להשיג ציוני בחינה גבוהים יותר.",
+    "root": "a- (to) + chief (head/end)",
+    "synonyms": [
+      "accomplish",
+      "attain"
+    ],
+    "antonyms": [
+      "fail"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0202",
+    "en": "acquire",
+    "he": "לרכוש / להשיג",
+    "pos": "v",
+    "level": 1,
+    "example": "Children acquire language rapidly during early childhood.",
+    "exampleHe": "ילדים רוכשים שפה במהירות במהלך הילדות המוקדמת.",
+    "root": "ac- (to) + quir (seek)",
+    "synonyms": [
+      "obtain",
+      "gain"
+    ],
+    "antonyms": [
+      "lose"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0203",
+    "en": "adapt",
+    "he": "להסתגל / להתאים",
+    "pos": "v",
+    "level": 1,
+    "example": "Humans can adapt to new social environments remarkably quickly.",
+    "exampleHe": "בני אדם מסוגלים להסתגל לסביבות חברתיות חדשות במהירות מרשימה.",
+    "root": "ad- (to) + apt (fit)",
+    "synonyms": [
+      "adjust",
+      "modify"
+    ],
+    "antonyms": [
+      "resist"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0204",
+    "en": "adequate",
+    "he": "מספיק / הולם",
+    "pos": "adj",
+    "level": 1,
+    "example": "Adequate sleep is essential for memory consolidation and emotional regulation.",
+    "exampleHe": "שינה מספקת חיונית לגיבוש הזיכרון ולוויסות רגשי.",
+    "root": "ad- (to) + equ (equal)",
+    "synonyms": [
+      "sufficient",
+      "satisfactory"
+    ],
+    "antonyms": [
+      "inadequate",
+      "insufficient"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0205",
+    "en": "adjust",
+    "he": "להתאים / לכוון / להסתגל",
+    "pos": "v",
+    "level": 1,
+    "example": "Researchers had to adjust the experimental protocol after the pilot study.",
+    "exampleHe": "החוקרים נאלצו להתאים את פרוטוקול הניסוי לאחר מחקר הפיילוט.",
+    "root": "ad- (to) + just (right/exact)",
+    "synonyms": [
+      "adapt",
+      "regulate"
+    ],
+    "antonyms": [
+      "disturb"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0206",
+    "en": "affect",
+    "he": "להשפיע על",
+    "pos": "v",
+    "level": 1,
+    "example": "Chronic stress can negatively affect both immune function and cognitive performance.",
+    "exampleHe": "מתח כרוני עלול להשפיע לרעה הן על תפקוד מערכת החיסון והן על הביצועים הקוגניטיביים.",
+    "root": "af- (to) + fect (do/make)",
+    "synonyms": [
+      "influence",
+      "impact"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0207",
+    "en": "allocate",
+    "he": "להקצות",
+    "pos": "v",
+    "level": 1,
+    "example": "The university decided to allocate additional funding to mental health services.",
+    "exampleHe": "האוניברסיטה החליטה להקצות מימון נוסף לשירותי בריאות הנפש.",
+    "root": "al- (to) + loc (place)",
+    "synonyms": [
+      "assign",
+      "distribute"
+    ],
+    "antonyms": [
+      "withhold"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0208",
+    "en": "alter",
+    "he": "לשנות",
+    "pos": "v",
+    "level": 1,
+    "example": "Certain medications alter neurotransmitter levels in the brain.",
+    "exampleHe": "תרופות מסוימות משנות את רמות המוליכים העצביים במוח.",
+    "root": "alter (other)",
+    "synonyms": [
+      "change",
+      "modify"
+    ],
+    "antonyms": [
+      "preserve",
+      "maintain"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0209",
+    "en": "analyze",
+    "he": "לנתח",
+    "pos": "v",
+    "level": 1,
+    "example": "Psychologists analyze behavioral patterns to understand underlying motivations.",
+    "exampleHe": "פסיכולוגים מנתחים דפוסי התנהגות כדי להבין מניעים עמוקים.",
+    "root": "ana- (up/throughout) + lyse (loosen)",
+    "synonyms": [
+      "examine",
+      "investigate"
+    ],
+    "antonyms": [
+      "synthesize"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0210",
+    "en": "annual",
+    "he": "שנתי",
+    "pos": "adj",
+    "level": 1,
+    "example": "The department hosts an annual conference on cognitive neuroscience.",
+    "exampleHe": "המחלקה מארחת כנס שנתי בנושא מדעי המוח הקוגניטיביים.",
+    "root": "ann (year) + -ual",
+    "synonyms": [
+      "yearly"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0211",
+    "en": "apparent",
+    "he": "גלוי לעין / ברור / לכאורה",
+    "pos": "adj",
+    "level": 1,
+    "example": "It became apparent that the participants had misunderstood the instructions.",
+    "exampleHe": "נעשה ברור שהמשתתפים לא הבינו נכון את ההוראות.",
+    "root": "ap- (to) + par (appear)",
+    "synonyms": [
+      "evident",
+      "obvious"
+    ],
+    "antonyms": [
+      "hidden",
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0212",
+    "en": "approach",
+    "he": "גישה / שיטה",
+    "pos": "n",
+    "level": 1,
+    "example": "Cognitive-behavioral therapy offers a structured approach to treating anxiety.",
+    "exampleHe": "טיפול קוגניטיבי-התנהגותי מציע גישה מובנית לטיפול בחרדה.",
+    "root": "ap- (to) + proach (near)",
+    "synonyms": [
+      "method",
+      "strategy"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0213",
+    "en": "appropriate",
+    "he": "מתאים / הולם",
+    "pos": "adj",
+    "level": 1,
+    "example": "Selecting an appropriate statistical test is crucial for valid research results.",
+    "exampleHe": "בחירת מבחן סטטיסטי מתאים היא חיונית לתוצאות מחקר תקפות.",
+    "root": "ap- (to) + propri (own/proper)",
+    "synonyms": [
+      "suitable",
+      "fitting"
+    ],
+    "antonyms": [
+      "inappropriate",
+      "unsuitable"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0214",
+    "en": "approximate",
+    "he": "מקורב / משוער",
+    "pos": "adj",
+    "level": 1,
+    "example": "The survey provides an approximate figure for student participation.",
+    "exampleHe": "הסקר מספק נתון משוער לגבי השתתפות הסטודנטים.",
+    "root": "ap- (to) + proxim (near)",
+    "synonyms": [
+      "rough",
+      "estimated"
+    ],
+    "antonyms": [
+      "exact",
+      "precise"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0215",
+    "en": "area",
+    "he": "תחום / אזור / שטח",
+    "pos": "n",
+    "level": 1,
+    "example": "Developmental psychology is a rapidly expanding area of research.",
+    "exampleHe": "פסיכולוגיה התפתחותית היא תחום מחקר שמתרחב במהירות.",
+    "synonyms": [
+      "field",
+      "region"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0216",
+    "en": "aspect",
+    "he": "היבט / פן",
+    "pos": "n",
+    "level": 1,
+    "example": "The study examined every aspect of parent-child communication.",
+    "exampleHe": "המחקר בחן כל היבט של התקשורת בין הורים לילדים.",
+    "root": "a- (to) + spect (look/see)",
+    "synonyms": [
+      "feature",
+      "facet"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0217",
+    "en": "assess",
+    "he": "להעריך / לאמוד",
+    "pos": "v",
+    "level": 1,
+    "example": "Clinicians use standardized interviews to assess symptoms of depression.",
+    "exampleHe": "קלינאים משתמשים בראיונות מתוקננים כדי להעריך תסמינים של דיכאון.",
+    "root": "as- (to) + sess (sit)",
+    "synonyms": [
+      "evaluate",
+      "appraise"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0218",
+    "en": "assign",
+    "he": "להקצות / להטיל (משימה)",
+    "pos": "v",
+    "level": 1,
+    "example": "The researchers randomly assign volunteers to either the control or treatment group.",
+    "exampleHe": "החוקרים מקצים מתנדבים באופן אקראי לקבוצת הביקורת או לקבוצת הטיפול.",
+    "root": "as- (to) + sign (mark)",
+    "synonyms": [
+      "allocate",
+      "designate"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0219",
+    "en": "assist",
+    "he": "לסייע / לעזור",
+    "pos": "v",
+    "level": 1,
+    "example": "Teaching assistants assist undergraduate students with their lab reports.",
+    "exampleHe": "מתרגלים מסייעים לסטודנטים לתואר ראשון בכתיבת דוחות המעבדה שלהם.",
+    "root": "as- (to) + sist (stand)",
+    "synonyms": [
+      "help",
+      "aid"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0220",
+    "en": "assume",
+    "he": "להניח / לשער",
+    "pos": "v",
+    "level": 1,
+    "example": "Scientists must not assume causation from correlation alone.",
+    "exampleHe": "מדענים אינם רשאים להניח סיבתיות מתוך מתאם בלבד.",
+    "root": "as- (to) + sume (take)",
+    "synonyms": [
+      "presume",
+      "suppose"
+    ],
+    "antonyms": [
+      "prove",
+      "verify"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0221",
+    "en": "attitude",
+    "he": "עמדה / גישה / יחס",
+    "pos": "n",
+    "level": 1,
+    "example": "Public attitude toward mental health treatment has improved over the past decade.",
+    "exampleHe": "העמדה הציבורית כלפי טיפול בבריאות הנפש השתפרה בעשור האחרון.",
+    "root": "apt (fit) + -itude",
+    "synonyms": [
+      "outlook",
+      "stance"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0222",
+    "en": "attribute",
+    "he": "לייחס (ל-)",
+    "pos": "v",
+    "level": 1,
+    "example": "People often attribute their successes to ability and their failures to bad luck.",
+    "exampleHe": "אנשים מייחסים לעיתים קרובות את הצלחותיהם ליכולת ואת כישלונותיהם למזל רע.",
+    "root": "at- (to) + tribut (give/assign)",
+    "synonyms": [
+      "ascribe",
+      "credit"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0223",
+    "en": "authority",
+    "he": "סמכות / רשות",
+    "pos": "n",
+    "level": 1,
+    "example": "Milgram's famous experiment investigated why people obey figures of authority.",
+    "exampleHe": "הניסוי המפורסם של מילגרם חקר מדוע אנשים מצייתים לדמויות סמכות.",
+    "root": "auctor (originator/leader)",
+    "synonyms": [
+      "power",
+      "jurisdiction"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0224",
+    "en": "available",
+    "he": "זמין / מצוי",
+    "pos": "adj",
+    "level": 1,
+    "example": "The full dataset is publicly available for independent verification.",
+    "exampleHe": "מערך הנתונים המלא זמין לציבור לצורך אימות עצמאי.",
+    "synonyms": [
+      "accessible",
+      "obtainable"
+    ],
+    "antonyms": [
+      "unavailable"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0225",
+    "en": "aware",
+    "he": "מודע",
+    "pos": "adj",
+    "level": 1,
+    "example": "Participants were not aware of the true purpose of the experiment until afterward.",
+    "exampleHe": "המשתתפים לא היו מודעים למטרה האמיתית של הניסוי עד לסיומו.",
+    "synonyms": [
+      "conscious",
+      "mindful"
+    ],
+    "antonyms": [
+      "unaware",
+      "oblivious"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0226",
+    "en": "benefit",
+    "he": "תועלת / יתרון",
+    "pos": "n",
+    "level": 1,
+    "example": "Regular aerobic exercise offers a clear benefit for mood and concentration.",
+    "exampleHe": "פעילות אירובית סדירה מציעה תועלת ברורה למצב הרוח ולריכוז.",
+    "root": "bene (well/good) + fit (do)",
+    "synonyms": [
+      "advantage",
+      "gain"
+    ],
+    "antonyms": [
+      "drawback",
+      "harm"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0227",
+    "en": "brief",
+    "he": "קצר / תמציתי",
+    "pos": "adj",
+    "level": 1,
+    "example": "Each article begins with a brief abstract summarizing its main findings.",
+    "exampleHe": "כל מאמר נפתח בתקציר קצר המסכם את ממצאיו העיקריים.",
+    "root": "brev (short)",
+    "synonyms": [
+      "concise",
+      "short"
+    ],
+    "antonyms": [
+      "lengthy",
+      "prolonged"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0228",
+    "en": "capable",
+    "he": "מסוגל / בעל יכולת",
+    "pos": "adj",
+    "level": 1,
+    "example": "Even young infants are capable of recognizing familiar voices.",
+    "exampleHe": "אפילו תינוקות צעירים מסוגלים לזהות קולות מוכרים.",
+    "root": "cap (hold/take) + -able",
+    "synonyms": [
+      "able",
+      "competent"
+    ],
+    "antonyms": [
+      "incapable"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0229",
+    "en": "capacity",
+    "he": "קיבולת / יכולת",
+    "pos": "n",
+    "level": 1,
+    "example": "Working memory has a limited capacity for holding new information.",
+    "exampleHe": "לזיכרון העבודה יש קיבולת מוגבלת להחזקת מידע חדש.",
+    "root": "cap (hold) + -ity",
+    "synonyms": [
+      "ability",
+      "volume"
+    ],
+    "antonyms": [
+      "inability"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0230",
+    "en": "category",
+    "he": "קטגוריה / סוג",
+    "pos": "n",
+    "level": 1,
+    "example": "The brain automatically sorts objects into familiar mental categories.",
+    "exampleHe": "המוח ממיין באופן אוטומטי חפצים לקטגוריות מנטליות מוכרות.",
+    "synonyms": [
+      "class",
+      "group"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0231",
+    "en": "cause",
+    "he": "סיבה / גורם",
+    "pos": "n",
+    "level": 1,
+    "example": "Identifying the primary cause of insomnia requires a thorough medical evaluation.",
+    "exampleHe": "זיהוי הסיבה העיקרית לנדודי שינה דורש הערכה רפואית יסודית.",
+    "synonyms": [
+      "reason",
+      "origin"
+    ],
+    "antonyms": [
+      "effect",
+      "result"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0232",
+    "en": "challenge",
+    "he": "אתגר",
+    "pos": "n",
+    "level": 1,
+    "example": "Replicating classic psychological experiments remains a major challenge for the field.",
+    "exampleHe": "שחזור ניסויים פסיכולוגיים קלאסיים נותר אתגר מרכזי עבור התחום.",
+    "synonyms": [
+      "difficulty",
+      "obstacle"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0233",
+    "en": "chapter",
+    "he": "פרק",
+    "pos": "n",
+    "level": 1,
+    "example": "The third chapter of the textbook focuses on visual perception.",
+    "exampleHe": "הפרק השלישי בספר הלימוד מתמקד בתפיסה חזותית.",
+    "root": "capit (head)",
+    "synonyms": [
+      "section",
+      "unit"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0234",
+    "en": "characteristic",
+    "he": "מאפיין / תכונה אופיינית",
+    "pos": "n",
+    "level": 1,
+    "example": "Empathy is a key characteristic of effective clinical psychologists.",
+    "exampleHe": "אמפתיה היא מאפיין מרכזי של פסיכולוגים קליניים יעילים.",
+    "synonyms": [
+      "trait",
+      "feature"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0235",
+    "en": "circumstance",
+    "he": "נסיבה / תנאי",
+    "pos": "n",
+    "level": 1,
+    "example": "Economic circumstances strongly influence access to higher education.",
+    "exampleHe": "נסיבות כלכליות משפיעות במידה רבה על הנגישות להשכלה גבוהה.",
+    "root": "circum- (around) + stance (stand)",
+    "synonyms": [
+      "condition",
+      "situation"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0236",
+    "en": "cite",
+    "he": "לצטט / להזכיר כמקור",
+    "pos": "v",
+    "level": 1,
+    "example": "Academic essays must accurately cite all peer-reviewed sources.",
+    "exampleHe": "עבודות אקדמיות חייבות לצטט במדויק את כל המקורות שעברו ביקורת עמיתים.",
+    "root": "cit (call/summon)",
+    "synonyms": [
+      "quote",
+      "reference"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0237",
+    "en": "clarify",
+    "he": "להבהיר / להסביר",
+    "pos": "v",
+    "level": 1,
+    "example": "Further studies are needed to clarify the relationship between diet and mood.",
+    "exampleHe": "דרושים מחקרים נוספים כדי להבהיר את הקשר בין תזונה למצב רוח.",
+    "root": "clar (clear) + -ify (make)",
+    "synonyms": [
+      "explain",
+      "elucidate"
+    ],
+    "antonyms": [
+      "confuse",
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0238",
+    "en": "classic",
+    "he": "קלאסי / מופתי",
+    "pos": "adj",
+    "level": 1,
+    "example": "Pavlov's conditioning study is a classic example of associative learning.",
+    "exampleHe": "מחקר ההתניה של פבלוב הוא דוגמה קלאסית ללמידה אסוציאטיבית.",
+    "synonyms": [
+      "canonical",
+      "traditional"
+    ],
+    "antonyms": [
+      "modern",
+      "novel"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0239",
+    "en": "collapse",
+    "he": "לקרוס / להתמוטט",
+    "pos": "v",
+    "level": 1,
+    "example": "Several ancient civilizations began to collapse following prolonged droughts.",
+    "exampleHe": "כמה ציוויליזציות עתיקות החלו לקרוס בעקבות בצורות ממושכות.",
+    "root": "col- (together) + lapse (slip/fall)",
+    "synonyms": [
+      "crumble",
+      "fail"
+    ],
+    "antonyms": [
+      "thrive",
+      "endure"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0240",
+    "en": "colleague",
+    "he": "עמית לעבודה",
+    "pos": "n",
+    "level": 1,
+    "example": "She collaborated with a colleague from the neuroscience department on the paper.",
+    "exampleHe": "היא שיתפה פעולה עם עמית מהמחלקה למדעי המוח בכתיבת המאמר.",
+    "root": "col- (together) + league (choose/send)",
+    "synonyms": [
+      "coworker",
+      "associate"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0241",
+    "en": "combine",
+    "he": "לשלב / לחבר",
+    "pos": "v",
+    "level": 1,
+    "example": "Modern research methods often combine qualitative interviews with statistical analysis.",
+    "exampleHe": "שיטות מחקר מודרניות משלבות לעיתים קרובות ראיונות איכותניים עם ניתוח סטטיסטי.",
+    "root": "com- (together) + bi (two)",
+    "synonyms": [
+      "merge",
+      "integrate"
+    ],
+    "antonyms": [
+      "separate",
+      "divide"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0242",
+    "en": "comment",
+    "he": "להעיר / להגיב",
+    "pos": "v",
+    "level": 1,
+    "example": "The lecturer invited students to comment on the ethical implications of the study.",
+    "exampleHe": "המרצה הזמין את הסטודנטים להגיב על ההשלכות האתיות של המחקר.",
+    "synonyms": [
+      "remark",
+      "note"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0243",
+    "en": "commit",
+    "he": "להתחייב / לבצע (עבירה או פעולה)",
+    "pos": "v",
+    "level": 1,
+    "example": "Participants had to commit to attending six weekly therapy sessions.",
+    "exampleHe": "המשתתפים נדרשו להתחייב להגיע לשישה מפגשי טיפול שבועיים.",
+    "root": "com- (together) + mit (send)",
+    "synonyms": [
+      "dedicate",
+      "pledge"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0244",
+    "en": "communicate",
+    "he": "לתקשר / להעביר מידע",
+    "pos": "v",
+    "level": 1,
+    "example": "Neurons communicate with each other through electrical and chemical signals.",
+    "exampleHe": "נוירונים מתקשרים זה עם זה באמצעות אותות חשמליים וכימיים.",
+    "root": "commun (common/shared)",
+    "synonyms": [
+      "convey",
+      "interact"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0245",
+    "en": "community",
+    "he": "קהילה / ציבור",
+    "pos": "n",
+    "level": 1,
+    "example": "Strong community support can protect individuals against feelings of isolation.",
+    "exampleHe": "תמיכה קהילתית חזקה יכולה להגן על פרטים מפני תחושות של בדידות.",
+    "root": "commun (common) + -ity",
+    "synonyms": [
+      "society",
+      "group"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0246",
+    "en": "compare",
+    "he": "להשוות",
+    "pos": "v",
+    "level": 1,
+    "example": "The experiment aimed to compare memory recall under quiet and noisy conditions.",
+    "exampleHe": "הניסוי נועד להשוות שליפה מהזיכרון בתנאים שקטים ובתנאים רועשים.",
+    "root": "com- (together) + par (equal)",
+    "synonyms": [
+      "contrast",
+      "liken"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0247",
+    "en": "complex",
+    "he": "מורכב / מסובך",
+    "pos": "adj",
+    "level": 1,
+    "example": "Human emotion is a complex interplay of biological and cultural factors.",
+    "exampleHe": "רגש אנושי הוא שילוב מורכב של גורמים ביולוגיים ותרבותיים.",
+    "root": "com- (together) + plex (weave/fold)",
+    "synonyms": [
+      "complicated",
+      "intricate"
+    ],
+    "antonyms": [
+      "simple",
+      "straightforward"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0248",
+    "en": "component",
+    "he": "רכיב / מרכיב",
+    "pos": "n",
+    "level": 1,
+    "example": "Active listening is an essential component of effective counseling.",
+    "exampleHe": "הקשבה פעילה היא מרכיב חיוני בייעוץ יעיל.",
+    "root": "com- (together) + pon (put/place)",
+    "synonyms": [
+      "element",
+      "part"
+    ],
+    "antonyms": [
+      "whole"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0249",
+    "en": "concept",
+    "he": "מושג / רעיון",
+    "pos": "n",
+    "level": 1,
+    "example": "Students often struggle with the abstract concept of statistical significance.",
+    "exampleHe": "סטודנטים מתקשים לעיתים קרובות עם המושג המופשט של מובהקות סטטיסטית.",
+    "root": "con- (together) + cept (take/grasp)",
+    "synonyms": [
+      "idea",
+      "notion"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0250",
+    "en": "conclude",
+    "he": "להסיק / לסיים",
+    "pos": "v",
+    "level": 1,
+    "example": "Based on the evidence, the authors conclude that early intervention improves outcomes.",
+    "exampleHe": "על סמך הראיות, המחברים מסיקים שהתערבות מוקדמת משפרת את התוצאות.",
+    "root": "con- (completely) + clude (close)",
+    "synonyms": [
+      "deduce",
+      "infer"
+    ],
+    "antonyms": [
+      "begin",
+      "initiate"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0251",
+    "en": "conduct",
+    "he": "לנהל / לערוך (מחקר)",
+    "pos": "v",
+    "level": 1,
+    "example": "The laboratory plans to conduct a longitudinal study on bilingual children.",
+    "exampleHe": "המעבדה מתכננת לערוך מחקר אורך על ילדים דו-לשוניים.",
+    "root": "con- (together) + duct (lead)",
+    "synonyms": [
+      "perform",
+      "carry"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0252",
+    "en": "confirm",
+    "he": "לאשר / לאמת",
+    "pos": "v",
+    "level": 1,
+    "example": "Brain imaging scans helped confirm the psychologist's initial diagnosis.",
+    "exampleHe": "סריקות דימות מוחי סייעו לאמת את האבחנה הראשונית של הפסיכולוג.",
+    "root": "con- (completely) + firm (strong)",
+    "synonyms": [
+      "verify",
+      "validate"
+    ],
+    "antonyms": [
+      "refute",
+      "deny"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0253",
+    "en": "conflict",
+    "he": "קונפליקט / עימות / סתירה",
+    "pos": "n",
+    "level": 1,
+    "example": "Internal conflict arises when a person's actions contradict their core values.",
+    "exampleHe": "קונפליקט פנימי נוצר כאשר מעשיו של אדם סותרים את ערכיו המרכזיים.",
+    "root": "con- (together) + flict (strike)",
+    "synonyms": [
+      "clash",
+      "dispute"
+    ],
+    "antonyms": [
+      "harmony",
+      "agreement"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0254",
+    "en": "conform",
+    "he": "להסתגל לנורמה / להיענות",
+    "pos": "v",
+    "level": 1,
+    "example": "Adolescents often feel strong pressure to conform to peer expectations.",
+    "exampleHe": "מתבגרים חשים לעיתים קרובות לחץ חזק להתאים את עצמם לציפיות קבוצת השווים.",
+    "root": "con- (together) + form (shape)",
+    "synonyms": [
+      "comply",
+      "adapt"
+    ],
+    "antonyms": [
+      "rebel",
+      "deviate"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0255",
+    "en": "consent",
+    "he": "הסכמה",
+    "pos": "n",
+    "level": 1,
+    "example": "Ethical guidelines require informed consent from every research participant.",
+    "exampleHe": "הנחיות אתיות דורשות הסכמה מדעת מכל משתתף במחקר.",
+    "root": "con- (together) + sent (feel/think)",
+    "synonyms": [
+      "permission",
+      "agreement"
+    ],
+    "antonyms": [
+      "refusal",
+      "dissent"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0256",
+    "en": "consequence",
+    "he": "תוצאה / השלכה",
+    "pos": "n",
+    "level": 1,
+    "example": "Social isolation can have severe consequences for both physical and mental health.",
+    "exampleHe": "בידוד חברתי עלול להביא להשלכות חמורות על הבריאות הפיזית והנפשית כאחד.",
+    "root": "con- (with) + sequ (follow)",
+    "synonyms": [
+      "outcome",
+      "result"
+    ],
+    "antonyms": [
+      "cause"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0257",
+    "en": "considerable",
+    "he": "ניכר / משמעותי",
+    "pos": "adj",
+    "level": 1,
+    "example": "The new teaching method produced a considerable improvement in reading speed.",
+    "exampleHe": "שיטת ההוראה החדשה הניבה שיפור ניכר במהירות הקריאה.",
+    "synonyms": [
+      "significant",
+      "substantial"
+    ],
+    "antonyms": [
+      "minor",
+      "negligible"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0258",
+    "en": "consist",
+    "he": "להיות מורכב מ-",
+    "pos": "v",
+    "level": 1,
+    "example": "The exam will consist of three reading passages and forty multiple-choice questions.",
+    "exampleHe": "הבחינה תהיה מורכבת משלושה קטעי קריאה וארבעים שאלות רב-ברירה.",
+    "root": "con- (together) + sist (stand)",
+    "synonyms": [
+      "comprise",
+      "contain"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0259",
+    "en": "constant",
+    "he": "קבוע / מתמיד",
+    "pos": "adj",
+    "level": 1,
+    "example": "Researchers kept the room temperature constant throughout the entire experiment.",
+    "exampleHe": "החוקרים שמרו על טמפרטורת החדר קבועה לאורך כל הניסוי.",
+    "root": "con- (together) + stant (stand)",
+    "synonyms": [
+      "steady",
+      "unchanging"
+    ],
+    "antonyms": [
+      "variable",
+      "inconsistent"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0260",
+    "en": "constitute",
+    "he": "להוות / להרכיב",
+    "pos": "v",
+    "level": 1,
+    "example": "First-year students constitute nearly a third of the campus population.",
+    "exampleHe": "סטודנטים בשנה א' מהווים כמעט שליש מאוכלוסיית הקמפוס.",
+    "root": "con- (together) + stitute (set up)",
+    "synonyms": [
+      "form",
+      "comprise"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0261",
+    "en": "construct",
+    "he": "לבנות / להרכיב",
+    "pos": "v",
+    "level": 1,
+    "example": "Psychologists construct questionnaires carefully to avoid leading questions.",
+    "exampleHe": "פסיכולוגים בונים שאלונים בקפידה כדי להימנע משאלות מנחות.",
+    "root": "con- (together) + struct (build)",
+    "synonyms": [
+      "build",
+      "formulate"
+    ],
+    "antonyms": [
+      "destroy",
+      "dismantle"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0262",
+    "en": "consult",
+    "he": "להתייעץ עם",
+    "pos": "v",
+    "level": 1,
+    "example": "Students should consult their academic advisor before dropping a required course.",
+    "exampleHe": "סטודנטים צריכים להתייעץ עם היועץ האקדמי שלהם לפני ביטול קורס חובה.",
+    "synonyms": [
+      "confer",
+      "seek advice"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0263",
+    "en": "consume",
+    "he": "לצרוך",
+    "pos": "v",
+    "level": 1,
+    "example": "The human brain consumes roughly twenty percent of the body's total energy.",
+    "exampleHe": "המוח האנושי צורך כעשרים אחוז מסך האנרגיה של הגוף.",
+    "root": "con- (completely) + sume (take)",
+    "synonyms": [
+      "use",
+      "absorb"
+    ],
+    "antonyms": [
+      "produce",
+      "conserve"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0264",
+    "en": "contact",
+    "he": "מגע / קשר",
+    "pos": "n",
+    "level": 1,
+    "example": "Regular social contact plays a vital role in healthy aging.",
+    "exampleHe": "קשר חברתי סדיר ממלא תפקיד חיוני בהזדקנות בריאה.",
+    "root": "con- (together) + tact (touch)",
+    "synonyms": [
+      "interaction",
+      "communication"
+    ],
+    "antonyms": [
+      "isolation"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0265",
+    "en": "contemporary",
+    "he": "עכשווי / בן זמננו",
+    "pos": "adj",
+    "level": 1,
+    "example": "Contemporary psychology integrates insights from genetics, neuroscience, and sociology.",
+    "exampleHe": "הפסיכולוגיה העכשווית משלבת תובנות מגנטיקה, מדעי המוח וסוציולוגיה.",
+    "root": "con- (with) + tempor (time)",
+    "synonyms": [
+      "modern",
+      "current"
+    ],
+    "antonyms": [
+      "ancient",
+      "outdated"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0266",
+    "en": "context",
+    "he": "הקשר",
+    "pos": "n",
+    "level": 1,
+    "example": "Readers can often infer the meaning of an unfamiliar word from its context.",
+    "exampleHe": "קוראים יכולים לעיתים קרובות להסיק את משמעותה של מילה לא מוכרת מתוך ההקשר שלה.",
+    "root": "con- (together) + text (weave)",
+    "synonyms": [
+      "setting",
+      "background"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0267",
+    "en": "contract",
+    "he": "חוזה / הסכם",
+    "pos": "n",
+    "level": 1,
+    "example": "Both parties signed a legally binding contract before beginning the project.",
+    "exampleHe": "שני הצדדים חתמו על חוזה מחייב מבחינה משפטית לפני תחילת הפרויקט.",
+    "root": "con- (together) + tract (draw/pull)",
+    "synonyms": [
+      "agreement",
+      "pact"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0268",
+    "en": "contrast",
+    "he": "ניגוד / הבדל בולט",
+    "pos": "n",
+    "level": 1,
+    "example": "The study highlighted a sharp contrast between urban and rural stress levels.",
+    "exampleHe": "המחקר הדגיש ניגוד חד בין רמות הלחץ באזורים עירוניים לכפריים.",
+    "root": "contra- (against) + st (stand)",
+    "synonyms": [
+      "difference",
+      "distinction"
+    ],
+    "antonyms": [
+      "similarity"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0269",
+    "en": "contribute",
+    "he": "לתרום",
+    "pos": "v",
+    "level": 1,
+    "example": "Both genetic predisposition and environmental stress contribute to anxiety disorders.",
+    "exampleHe": "הן נטייה גנטית והן מתח סביבתי תורמים להפרעות חרדה.",
+    "root": "con- (together) + tribut (give)",
+    "synonyms": [
+      "add",
+      "supply"
+    ],
+    "antonyms": [
+      "detract"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0270",
+    "en": "controversy",
+    "he": "מחלוקת / פולמוס",
+    "pos": "n",
+    "level": 1,
+    "example": "The use of artificial intelligence in clinical diagnosis has sparked widespread controversy.",
+    "exampleHe": "השימוש בבינה מלאכותית באבחון קליני עורר מחלוקת נרחבת.",
+    "root": "contro- (against) + vers (turn)",
+    "synonyms": [
+      "debate",
+      "dispute"
+    ],
+    "antonyms": [
+      "consensus",
+      "agreement"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0271",
+    "en": "convention",
+    "he": "מוסכמה / כנס",
+    "pos": "n",
+    "level": 1,
+    "example": "Social conventions dictate how closely people stand during a conversation.",
+    "exampleHe": "מוסכמות חברתיות מכתיבות עד כמה קרוב אנשים עומדים במהלך שיחה.",
+    "root": "con- (together) + vent (come)",
+    "synonyms": [
+      "custom",
+      "norm"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0272",
+    "en": "convince",
+    "he": "לשכנע",
+    "pos": "v",
+    "level": 1,
+    "example": "Strong empirical data helped convince skeptical reviewers of the theory's validity.",
+    "exampleHe": "נתונים אמפיריים חזקים סייעו לשכנע סוקרים ספקנים בתקפותה של התיאוריה.",
+    "root": "con- (completely) + vince (conquer)",
+    "synonyms": [
+      "persuade",
+      "assure"
+    ],
+    "antonyms": [
+      "dissuade"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0273",
+    "en": "cooperate",
+    "he": "לשתף פעולה",
+    "pos": "v",
+    "level": 1,
+    "example": "Children learn to cooperate with classmates during structured group activities.",
+    "exampleHe": "ילדים לומדים לשתף פעולה עם חבריהם לכיתה במהלך פעילויות קבוצתיות מובנות.",
+    "root": "co- (together) + oper (work)",
+    "synonyms": [
+      "collaborate",
+      "work together"
+    ],
+    "antonyms": [
+      "compete",
+      "oppose"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0274",
+    "en": "core",
+    "he": "ליבה / גרעין / עיקר",
+    "pos": "n",
+    "level": 1,
+    "example": "Trust forms the core of any successful therapeutic relationship.",
+    "exampleHe": "אמון מהווה את הליבה של כל קשר טיפולי מוצלח.",
+    "root": "cor (heart)",
+    "synonyms": [
+      "center",
+      "essence"
+    ],
+    "antonyms": [
+      "periphery",
+      "margin"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0275",
+    "en": "correspond",
+    "he": "להתאים / להקביל",
+    "pos": "v",
+    "level": 1,
+    "example": "Higher scores on the anxiety scale correspond to increased heart rate.",
+    "exampleHe": "ציונים גבוהים יותר בסולם החרדה מקבילים לקצב לב מוגבר.",
+    "root": "cor- (together) + respond (answer)",
+    "synonyms": [
+      "match",
+      "align"
+    ],
+    "antonyms": [
+      "differ",
+      "diverge"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0276",
+    "en": "create",
+    "he": "ליצור / להקים",
+    "pos": "v",
+    "level": 1,
+    "example": "Supportive teachers create a classroom climate that encourages curiosity.",
+    "exampleHe": "מורים תומכים יוצרים אקלים כיתתי שמעודד סקרנות.",
+    "root": "cre (make/grow)",
+    "synonyms": [
+      "produce",
+      "generate"
+    ],
+    "antonyms": [
+      "destroy"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0277",
+    "en": "credit",
+    "he": "אשראי / קרדיט / הערכה",
+    "pos": "n",
+    "level": 1,
+    "example": "Undergraduate students often earn extra course credit by participating in psychology studies.",
+    "exampleHe": "סטודנטים לתואר ראשון צוברים לעיתים קרובות נקודות זכות נוספות באמצעות השתתפות במחקרי פסיכולוגיה.",
+    "root": "cred (believe/trust)",
+    "synonyms": [
+      "recognition",
+      "acknowledgment"
+    ],
+    "antonyms": [
+      "blame"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0278",
+    "en": "criteria",
+    "he": "קריטריונים / אמות מידה",
+    "pos": "n",
+    "level": 1,
+    "example": "The diagnostic manual lists specific criteria for identifying attention deficit disorder.",
+    "exampleHe": "מדריך האבחון מפרט קריטריונים ספציפיים לזיהוי הפרעת קשב וריכוז.",
+    "root": "crit (judge/decide)",
+    "synonyms": [
+      "standards",
+      "benchmarks"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0279",
+    "en": "crucial",
+    "he": "מכריע / חיוני ביותר",
+    "pos": "adj",
+    "level": 1,
+    "example": "Early attachment bonds play a crucial role in emotional development.",
+    "exampleHe": "קשרי התקשרות מוקדמים ממלאים תפקיד מכריע בהתפתחות הרגשית.",
+    "root": "crux (cross)",
+    "synonyms": [
+      "vital",
+      "essential"
+    ],
+    "antonyms": [
+      "trivial",
+      "insignificant"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0280",
+    "en": "culture",
+    "he": "תרבות",
+    "pos": "n",
+    "level": 1,
+    "example": "Culture shapes how individuals express grief, joy, and anger.",
+    "exampleHe": "תרבות מעצבת את האופן שבו פרטים מבטאים אבל, שמחה וכעס.",
+    "root": "cult (till/care for)",
+    "synonyms": [
+      "heritage",
+      "civilization"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0281",
+    "en": "current",
+    "he": "נוכחי / עכשווי",
+    "pos": "adj",
+    "level": 1,
+    "example": "Current evidence suggests that both nature and nurture influence intelligence.",
+    "exampleHe": "ראיות נוכחיות מצביעות על כך שגם תורשה וגם סביבה משפיעות על אינטליגנציה.",
+    "root": "curr (run)",
+    "synonyms": [
+      "present",
+      "ongoing"
+    ],
+    "antonyms": [
+      "past",
+      "former"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0282",
+    "en": "cycle",
+    "he": "מחזור / מעגל",
+    "pos": "n",
+    "level": 1,
+    "example": "A normal human sleep cycle lasts approximately ninety minutes.",
+    "exampleHe": "מחזור שינה אנושי תקין נמשך כ-90 דקות.",
+    "root": "cycl (circle/wheel)",
+    "synonyms": [
+      "loop",
+      "sequence"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0283",
+    "en": "data",
+    "he": "נתונים",
+    "pos": "n",
+    "level": 1,
+    "example": "The researchers collected longitudinal data from over two thousand households.",
+    "exampleHe": "החוקרים אספו נתוני אורך מיותר מאלפיים משקי בית.",
+    "root": "dat (given)",
+    "synonyms": [
+      "information",
+      "statistics"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0284",
+    "en": "debate",
+    "he": "ויכוח / דיון ציבורי",
+    "pos": "n",
+    "level": 1,
+    "example": "There is ongoing debate among educators about the value of standardized testing.",
+    "exampleHe": "מתנהל דיון מתמשך בקרב אנשי חינוך בנוגע לערכן של בחינות מתוקננות.",
+    "synonyms": [
+      "discussion",
+      "argument"
+    ],
+    "antonyms": [
+      "consensus"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0285",
+    "en": "decade",
+    "he": "עשור",
+    "pos": "n",
+    "level": 1,
+    "example": "Brain imaging technology has advanced dramatically over the past decade.",
+    "exampleHe": "טכנולוגיית דימות המוח התקדמה באופן דרמטי בעשור האחרון.",
+    "root": "deca (ten)",
+    "synonyms": [
+      "ten years"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0286",
+    "en": "decline",
+    "he": "לרדת / להידרדר / לסרב",
+    "pos": "v",
+    "level": 1,
+    "example": "Processing speed tends to decline gradually during late adulthood.",
+    "exampleHe": "מהירות העיבוד נוטה לרדת בהדרגה במהלך הבגרות המאוחרת.",
+    "root": "de- (down) + cline (lean/bend)",
+    "synonyms": [
+      "decrease",
+      "diminish"
+    ],
+    "antonyms": [
+      "increase",
+      "rise"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0287",
+    "en": "define",
+    "he": "להגדיר",
+    "pos": "v",
+    "level": 1,
+    "example": "Before starting an experiment, researchers must clearly define each variable.",
+    "exampleHe": "לפני תחילת ניסוי, החוקרים חייבים להגדיר בבירור כל משתנה.",
+    "root": "de- (completely) + fin (end/limit)",
+    "synonyms": [
+      "specify",
+      "characterize"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0288",
+    "en": "definite",
+    "he": "מוחלט / מוגדר / ודאי",
+    "pos": "adj",
+    "level": 1,
+    "example": "The committee reached a definite decision regarding the new curriculum.",
+    "exampleHe": "הוועדה הגיעה להחלטה מוגדרת בנוגע לתוכנית הלימודים החדשה.",
+    "root": "de- (completely) + fin (limit)",
+    "synonyms": [
+      "certain",
+      "clear"
+    ],
+    "antonyms": [
+      "indefinite",
+      "vague"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0289",
+    "en": "demonstrate",
+    "he": "להדגים / להוכיח",
+    "pos": "v",
+    "level": 1,
+    "example": "Controlled trials demonstrate that mindfulness training can reduce perceived stress.",
+    "exampleHe": "ניסויים מבוקרים מוכיחים שאימון מיינדפולנס יכול להפחית מתח נתפס.",
+    "root": "de- (fully) + monstr (show)",
+    "synonyms": [
+      "show",
+      "prove"
+    ],
+    "antonyms": [
+      "disprove",
+      "conceal"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0290",
+    "en": "denote",
+    "he": "לציין / לסמל",
+    "pos": "v",
+    "level": 1,
+    "example": "In statistical tables, an asterisk is commonly used to denote significance.",
+    "exampleHe": "בטבלאות סטטיסטיות, כוכבית משמשת בדרך כלל כדי לציין מובהקות.",
+    "root": "de- (down) + not (mark)",
+    "synonyms": [
+      "indicate",
+      "signify"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0291",
+    "en": "deny",
+    "he": "להכחיש / למנוע",
+    "pos": "v",
+    "level": 1,
+    "example": "Few experts would deny the importance of early childhood nutrition.",
+    "exampleHe": "מומחים מעטים בלבד יכחישו את חשיבות התזונה בגיל הרך.",
+    "root": "de- (completely) + neg (say no)",
+    "synonyms": [
+      "reject",
+      "refute"
+    ],
+    "antonyms": [
+      "admit",
+      "acknowledge"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0292",
+    "en": "depress",
+    "he": "לדכא / להוריד / להחליש",
+    "pos": "v",
+    "level": 1,
+    "example": "Alcohol acts as a substance that can depress the central nervous system.",
+    "exampleHe": "אלכוהול פועל כחומר שעלול לדכא את מערכת העצבים המרכזית.",
+    "root": "de- (down) + press (push)",
+    "synonyms": [
+      "suppress",
+      "lower"
+    ],
+    "antonyms": [
+      "stimulate",
+      "elevate"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0293",
+    "en": "derive",
+    "he": "לגזור / להפיק / לנבוע מ-",
+    "pos": "v",
+    "level": 1,
+    "example": "Many English academic terms derive directly from Latin or Greek roots.",
+    "exampleHe": "מונחים אקדמיים רבים באנגלית נובעים ישירות משורשים לטיניים או יווניים.",
+    "root": "de- (from) + riv (stream)",
+    "synonyms": [
+      "originate",
+      "obtain"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0294",
+    "en": "design",
+    "he": "לתכנן / לעצב",
+    "pos": "v",
+    "level": 1,
+    "example": "The team worked for months to design an unbiased survey instrument.",
+    "exampleHe": "הצוות עבד במשך חודשים כדי לתכנן כלי סקר נטול הטיות.",
+    "root": "de- (out) + sign (mark)",
+    "synonyms": [
+      "plan",
+      "devise"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0295",
+    "en": "detect",
+    "he": "לגלות / לזהות / לאתר",
+    "pos": "v",
+    "level": 1,
+    "example": "Sensitive sensors can detect tiny changes in facial muscle activity.",
+    "exampleHe": "חיישנים רגישים יכולים לזהות שינויים זעירים בפעילות שרירי הפנים.",
+    "root": "de- (off) + tect (cover)",
+    "synonyms": [
+      "discover",
+      "identify"
+    ],
+    "antonyms": [
+      "miss",
+      "overlook"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0296",
+    "en": "deviate",
+    "he": "לסטות (מהנורמה או מהמסלול)",
+    "pos": "v",
+    "level": 1,
+    "example": "Some individual scores deviate sharply from the group average.",
+    "exampleHe": "חלק מהציונים האישיים סוטים בחדות מממוצע הקבוצה.",
+    "root": "de- (off) + via (way/road)",
+    "synonyms": [
+      "diverge",
+      "stray"
+    ],
+    "antonyms": [
+      "conform",
+      "adhere"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0297",
+    "en": "device",
+    "he": "מכשיר / התקן",
+    "pos": "n",
+    "level": 1,
+    "example": "Participants wore a small tracking device to record their daily sleep patterns.",
+    "exampleHe": "המשתתפים ענדו מכשיר מעקב קטן כדי לתעד את דפוסי השינה היומיים שלהם.",
+    "synonyms": [
+      "instrument",
+      "apparatus"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0298",
+    "en": "devote",
+    "he": "להקדיש",
+    "pos": "v",
+    "level": 1,
+    "example": "She chose to devote her doctoral thesis to the study of bilingual memory.",
+    "exampleHe": "היא בחרה להקדיש את עבודת הדוקטורט שלה לחקר זיכרון דו-לשוני.",
+    "root": "de- (completely) + vot (vow)",
+    "synonyms": [
+      "dedicate",
+      "commit"
+    ],
+    "antonyms": [
+      "neglect"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0299",
+    "en": "differentiate",
+    "he": "להבחין / להבדיל",
+    "pos": "v",
+    "level": 1,
+    "example": "Clinicians must carefully differentiate between normal sadness and clinical depression.",
+    "exampleHe": "קלינאים חייבים להבחין בקפידה בין עצב תקין לבין דיכאון קליני.",
+    "root": "dif- (apart) + fer (carry)",
+    "synonyms": [
+      "distinguish",
+      "discern"
+    ],
+    "antonyms": [
+      "confuse",
+      "equate"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0300",
+    "en": "dimension",
+    "he": "ממד / היבט",
+    "pos": "n",
+    "level": 1,
+    "example": "Personality models typically measure extraversion as a core behavioral dimension.",
+    "exampleHe": "מודלים של אישיות מודדים בדרך כלל מוחצנות כממד התנהגותי מרכזי.",
+    "root": "di- (apart) + mens (measure)",
+    "synonyms": [
+      "aspect",
+      "measurement"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0301",
+    "en": "diminish",
+    "he": "להפחית / לפחות / להצטמצם",
+    "pos": "v",
+    "level": 1,
+    "example": "Repeated exposure to a harmless stimulus tends to diminish the fear response.",
+    "exampleHe": "חשיפה חוזרת לגירוי לא מזיק נוטה להפחית את תגובת הפחד.",
+    "root": "di- (apart) + min (small)",
+    "synonyms": [
+      "reduce",
+      "decrease"
+    ],
+    "antonyms": [
+      "increase",
+      "amplify"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0302",
+    "en": "discrete",
+    "he": "נפרד / בדיד",
+    "pos": "adj",
+    "level": 1,
+    "example": "Language is composed of discrete units that combine to create infinite meanings.",
+    "exampleHe": "השפה מורכבת מיחידות בדידות המתחברות יחד כדי ליצור אינסוף משמעויות.",
+    "root": "dis- (apart) + cret (separate)",
+    "synonyms": [
+      "separate",
+      "distinct"
+    ],
+    "antonyms": [
+      "continuous",
+      "merged"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0303",
+    "en": "discriminate",
+    "he": "להבחין / להפלות",
+    "pos": "v",
+    "level": 1,
+    "example": "Trained listeners can discriminate between very subtle differences in pitch.",
+    "exampleHe": "מאזינים מאומנים מסוגלים להבחין בין הבדלים עדינים מאוד בגובה הצליל.",
+    "root": "dis- (apart) + crimin (judge/separate)",
+    "synonyms": [
+      "distinguish",
+      "differentiate"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0304",
+    "en": "displace",
+    "he": "לדחוק / להעביר ממקום / להחליף",
+    "pos": "v",
+    "level": 1,
+    "example": "Excessive screen time can displace physical activity and face-to-face interaction.",
+    "exampleHe": "זמן מסך מופרז עלול לדחוק פעילות גופנית ואינטראקציה פנים אל פנים.",
+    "root": "dis- (away) + place",
+    "synonyms": [
+      "replace",
+      "supplant"
+    ],
+    "antonyms": [
+      "retain"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0305",
+    "en": "display",
+    "he": "להציג / להפגין",
+    "pos": "v",
+    "level": 1,
+    "example": "Children with secure attachment generally display greater confidence in unfamiliar settings.",
+    "exampleHe": "ילדים בעלי התקשרות בטוחה מפגינים בדרך כלל ביטחון רב יותר בסביבות לא מוכרות.",
+    "root": "dis- (apart) + play (fold)",
+    "synonyms": [
+      "exhibit",
+      "show"
+    ],
+    "antonyms": [
+      "hide",
+      "conceal"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0306",
+    "en": "dispose",
+    "he": "להיפטר מ- / להסדיר / להטות",
+    "pos": "v",
+    "level": 1,
+    "example": "Laboratories must safely dispose of chemical waste according to strict regulations.",
+    "exampleHe": "מעבדות חייבות להיפטר מפסולת כימית בבטחה בהתאם לתקנות מחמירות.",
+    "root": "dis- (apart) + pose (put)",
+    "synonyms": [
+      "discard",
+      "arrange"
+    ],
+    "antonyms": [
+      "keep",
+      "retain"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0307",
+    "en": "distinct",
+    "he": "מובחן / ברור / שונה",
+    "pos": "adj",
+    "level": 1,
+    "example": "Short-term memory and long-term memory operate as two distinct systems.",
+    "exampleHe": "זיכרון לטווח קצר וזיכרון לטווח ארוך פועלים כשתי מערכות מובחנות.",
+    "root": "di- (apart) + stinct (mark/prick)",
+    "synonyms": [
+      "separate",
+      "clear"
+    ],
+    "antonyms": [
+      "similar",
+      "indistinct"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0308",
+    "en": "distort",
+    "he": "לעוות / לסלף",
+    "pos": "v",
+    "level": 1,
+    "example": "Leading questions can distort eyewitness memories of a crime scene.",
+    "exampleHe": "שאלות מנחות עלולות לעוות את זיכרונותיהם של עדי ראייה מזירת פשע.",
+    "root": "dis- (apart) + tort (twist)",
+    "synonyms": [
+      "warp",
+      "misrepresent"
+    ],
+    "antonyms": [
+      "clarify",
+      "preserve"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0309",
+    "en": "distribute",
+    "he": "לחלק / להפיץ",
+    "pos": "v",
+    "level": 1,
+    "example": "The research team will distribute questionnaires to students across five campuses.",
+    "exampleHe": "צוות המחקר יחלק שאלונים לסטודנטים בחמישה קמפוסים.",
+    "root": "dis- (apart) + tribut (give)",
+    "synonyms": [
+      "allocate",
+      "spread"
+    ],
+    "antonyms": [
+      "collect",
+      "concentrate"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0310",
+    "en": "diverse",
+    "he": "מגוון / שונה",
+    "pos": "adj",
+    "level": 1,
+    "example": "Recruiting a diverse sample ensures that research findings apply broadly.",
+    "exampleHe": "גיוס מדגם מגוון מבטיח שממצאי המחקר יהיו ישימים באופן רחב.",
+    "root": "di- (apart) + vers (turn)",
+    "synonyms": [
+      "varied",
+      "assorted"
+    ],
+    "antonyms": [
+      "uniform",
+      "homogeneous"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0311",
+    "en": "document",
+    "he": "מסמך / תעודה",
+    "pos": "n",
+    "level": 1,
+    "example": "Every participant received a written document outlining their privacy rights.",
+    "exampleHe": "כל משתתף קיבל מסמך כתוב המפרט את זכויות הפרטיות שלו.",
+    "root": "doc (teach/show) + -ment",
+    "synonyms": [
+      "record",
+      "file"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0312",
+    "en": "domain",
+    "he": "תחום / שטח פעילות",
+    "pos": "n",
+    "level": 1,
+    "example": "Emotional intelligence belongs to the broader domain of social cognition.",
+    "exampleHe": "אינטליגנציה רגשית שייכת לתחום הרחב יותר של קוגניציה חברתית.",
+    "root": "domin (lord/master)",
+    "synonyms": [
+      "field",
+      "realm"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0313",
+    "en": "domestic",
+    "he": "ביתי / פנימי (בתוך המדינה)",
+    "pos": "adj",
+    "level": 1,
+    "example": "Sociologists study how economic shifts affect domestic life and family roles.",
+    "exampleHe": "סוציולוגים חוקרים כיצד תמורות כלכליות משפיעות על חיי הבית ותפקידי המשפחה.",
+    "root": "dom (house/home)",
+    "synonyms": [
+      "household",
+      "internal"
+    ],
+    "antonyms": [
+      "foreign",
+      "international"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0314",
+    "en": "dominate",
+    "he": "לשלוט / לדחוק אחרים / לבלוט",
+    "pos": "v",
+    "level": 1,
+    "example": "Behaviorism used to dominate American psychology during the mid-twentieth century.",
+    "exampleHe": "הביהביוריזם שלט בפסיכולוגיה האמריקאית באמצע המאה העשרים.",
+    "root": "domin (master/rule)",
+    "synonyms": [
+      "control",
+      "prevail"
+    ],
+    "antonyms": [
+      "submit",
+      "yield"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0315",
+    "en": "draft",
+    "he": "טיוטה",
+    "pos": "n",
+    "level": 1,
+    "example": "Students must submit a preliminary draft of their seminar paper by mid-semester.",
+    "exampleHe": "הסטודנטים חייבים להגיש טיוטה ראשונית של עבודת הסמינריון עד אמצע הסמסטר.",
+    "synonyms": [
+      "outline",
+      "version"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0316",
+    "en": "drama",
+    "he": "דרמה / אירוע סוער",
+    "pos": "n",
+    "level": 1,
+    "example": "Classical Greek drama explored themes of guilt, fate, and human psychology.",
+    "exampleHe": "הדרמה היוונית הקלאסית חקרה נושאים של אשמה, גורל ופסיכולוגיה אנושית.",
+    "synonyms": [
+      "theater",
+      "conflict"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0317",
+    "en": "duration",
+    "he": "משך זמן",
+    "pos": "n",
+    "level": 1,
+    "example": "The duration of the therapy program was extended from eight to twelve weeks.",
+    "exampleHe": "משך תוכנית הטיפול הוארך משמונה לשנים עשר שבועות.",
+    "root": "dur (last/hard)",
+    "synonyms": [
+      "length",
+      "span"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0318",
+    "en": "dynamic",
+    "he": "דינמי / משתנה / נמרץ",
+    "pos": "adj",
+    "level": 1,
+    "example": "Human identity is a dynamic process that continues to evolve throughout life.",
+    "exampleHe": "זהות אנושית היא תהליך דינמי שממשיך להתפתח לאורך החיים.",
+    "root": "dynam (power/force)",
+    "synonyms": [
+      "active",
+      "evolving"
+    ],
+    "antonyms": [
+      "static",
+      "unchanging"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0319",
+    "en": "economy",
+    "he": "כלכלה / חיסכון",
+    "pos": "n",
+    "level": 1,
+    "example": "Changes in the global economy directly influence employment rates among graduates.",
+    "exampleHe": "שינויים בכלכלה העולמית משפיעים ישירות על שיעורי התעסוקה בקרב בוגרים.",
+    "root": "eco (house) + nomy (management)",
+    "synonyms": [
+      "financial system",
+      "market"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0320",
+    "en": "edit",
+    "he": "לערוך (טקסט)",
+    "pos": "v",
+    "level": 1,
+    "example": "Authors carefully edit their manuscripts before submitting them to academic journals.",
+    "exampleHe": "מחברים עורכים בקפידה את כתבי היד שלהם לפני הגשתם לכתבי עת אקדמיים.",
+    "synonyms": [
+      "revise",
+      "proofread"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0321",
+    "en": "element",
+    "he": "יסוד / מרכיב",
+    "pos": "n",
+    "level": 1,
+    "example": "Predictability is a key element in reducing anxiety among young children.",
+    "exampleHe": "יכולת חיזוי היא מרכיב מרכזי בהפחתת חרדה בקרב ילדים צעירים.",
+    "synonyms": [
+      "component",
+      "factor"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0322",
+    "en": "eliminate",
+    "he": "לחסל / לבטל / להוציא מכלל אפשרות",
+    "pos": "v",
+    "level": 1,
+    "example": "Randomization helps eliminate systematic bias in experimental research.",
+    "exampleHe": "הקצאה אקראית מסייעת לבטל הטיה שיטתית במחקר ניסויי.",
+    "root": "e- (out) + limin (threshold)",
+    "synonyms": [
+      "remove",
+      "eradicate"
+    ],
+    "antonyms": [
+      "include",
+      "introduce"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0323",
+    "en": "emerge",
+    "he": "להופיע / לצוץ / להתגלות",
+    "pos": "v",
+    "level": 1,
+    "example": "Clear behavioral patterns began to emerge once the data were plotted.",
+    "exampleHe": "דפוסי התנהגות ברורים החלו להתגלות ברגע שהנתונים שורטטו.",
+    "root": "e- (out) + merge (dip/plunge)",
+    "synonyms": [
+      "appear",
+      "arise"
+    ],
+    "antonyms": [
+      "disappear",
+      "vanish"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0324",
+    "en": "emphasis",
+    "he": "דגש / הדגשה",
+    "pos": "n",
+    "level": 1,
+    "example": "The syllabus places strong emphasis on critical reading and empirical reasoning.",
+    "exampleHe": "הסילבוס שם דגש חזק על קריאה ביקורתית וחשיבה אמפירית.",
+    "synonyms": [
+      "focus",
+      "stress"
+    ],
+    "antonyms": [
+      "neglect"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0325",
+    "en": "empirical",
+    "he": "אמפירי / מבוסס על תצפית וניסוי",
+    "pos": "adj",
+    "level": 1,
+    "example": "Scientific claims must be supported by reliable empirical evidence.",
+    "exampleHe": "טענות מדעיות חייבות להיות מגובות בראיות אמפיריות מהימנות.",
+    "root": "em- (in) + peira (trial/experience)",
+    "synonyms": [
+      "observational",
+      "experimental"
+    ],
+    "antonyms": [
+      "theoretical",
+      "speculative"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0326",
+    "en": "enable",
+    "he": "לאפשר",
+    "pos": "v",
+    "level": 1,
+    "example": "New neuroimaging tools enable scientists to observe brain activity in real time.",
+    "exampleHe": "כלי דימות מוחי חדשים מאפשרים למדענים לצפות בפעילות המוח בזמן אמת.",
+    "root": "en- (make) + able",
+    "synonyms": [
+      "allow",
+      "permit"
+    ],
+    "antonyms": [
+      "prevent",
+      "hinder"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0327",
+    "en": "encounter",
+    "he": "להיתקל ב- / לפגוש",
+    "pos": "v",
+    "level": 1,
+    "example": "University students frequently encounter unfamiliar terminology in journal articles.",
+    "exampleHe": "סטודנטים באוניברסיטה נתקלים לעיתים קרובות במינוח לא מוכר במאמרים מדעיים.",
+    "root": "en- (in) + counter (against)",
+    "synonyms": [
+      "meet",
+      "face"
+    ],
+    "antonyms": [
+      "avoid"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0328",
+    "en": "energy",
+    "he": "אנרגיה / מרץ",
+    "pos": "n",
+    "level": 1,
+    "example": "Sustained cognitive effort requires considerable mental energy.",
+    "exampleHe": "מאמץ קוגניטיבי מתמשך דורש אנרגיה מנטלית ניכרת.",
+    "root": "en- (in) + erg (work)",
+    "synonyms": [
+      "vitality",
+      "power"
+    ],
+    "antonyms": [
+      "fatigue",
+      "lethargy"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0329",
+    "en": "enforce",
+    "he": "לאכוף / לכפות",
+    "pos": "v",
+    "level": 1,
+    "example": "Ethics committees enforce strict rules to protect human research subjects.",
+    "exampleHe": "ועדות אתיקה אוכפות כללים מחמירים כדי להגן על נבדקים אנושיים במחקר.",
+    "root": "en- (put in) + force",
+    "synonyms": [
+      "implement",
+      "impose"
+    ],
+    "antonyms": [
+      "ignore",
+      "relax"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0330",
+    "en": "enhance",
+    "he": "לשפר / להגביר / להעצים",
+    "pos": "v",
+    "level": 1,
+    "example": "Spaced repetition has been shown to enhance long-term vocabulary retention.",
+    "exampleHe": "חזרה מרווחת הוכחה כמשפרת שימור אוצר מילים לטווח ארוך.",
+    "synonyms": [
+      "improve",
+      "boost"
+    ],
+    "antonyms": [
+      "diminish",
+      "impair"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0331",
+    "en": "enormous",
+    "he": "עצום / אדיר",
+    "pos": "adj",
+    "level": 1,
+    "example": "The discovery of neuroplasticity had an enormous impact on rehabilitation therapy.",
+    "exampleHe": "גילוי הגמישות המוחית הביא להשפעה עצומה על טיפול שיקומי.",
+    "root": "e- (out of) + norm (rule/standard)",
+    "synonyms": [
+      "huge",
+      "immense"
+    ],
+    "antonyms": [
+      "tiny",
+      "minute"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0332",
+    "en": "ensure",
+    "he": "להבטיח / לוודא",
+    "pos": "v",
+    "level": 1,
+    "example": "Double-blind procedures help ensure that researcher expectations do not sway results.",
+    "exampleHe": "הליכי סמיות כפולה מסייעים להבטיח שציפיות החוקרים לא יטו את התוצאות.",
+    "root": "en- (make) + sure",
+    "synonyms": [
+      "guarantee",
+      "verify"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0333",
+    "en": "entity",
+    "he": "ישות / גוף",
+    "pos": "n",
+    "level": 1,
+    "example": "The mind and body should not be treated as completely separate entities.",
+    "exampleHe": "אין להתייחס לנפש ולגוף כאל ישויות נפרדות לחלוטין.",
+    "root": "ent (being) + -ity",
+    "synonyms": [
+      "being",
+      "unit"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0334",
+    "en": "environment",
+    "he": "סביבה",
+    "pos": "n",
+    "level": 1,
+    "example": "A nurturing home environment promotes resilience during childhood.",
+    "exampleHe": "סביבה ביתית מטפחת מקדמת חוסן נפשי במהלך הילדות.",
+    "synonyms": [
+      "surroundings",
+      "setting"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0335",
+    "en": "equate",
+    "he": "להשוות / לשים סימן שוויון בין",
+    "pos": "v",
+    "level": 1,
+    "example": "It is misleading to equate high grades with deep conceptual understanding.",
+    "exampleHe": "מטעה להשוות באופן מוחלט בין ציונים גבוהים לבין הבנה מושגית עמוקה.",
+    "root": "equ (equal)",
+    "synonyms": [
+      "liken",
+      "match"
+    ],
+    "antonyms": [
+      "differentiate",
+      "distinguish"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0336",
+    "en": "equip",
+    "he": "לצייד",
+    "pos": "v",
+    "level": 1,
+    "example": "Research methods courses equip students with the tools to evaluate scientific claims.",
+    "exampleHe": "קורסים בשיטות מחקר מציידים את הסטודנטים בכלים להערכת טענות מדעיות.",
+    "synonyms": [
+      "prepare",
+      "provide"
+    ],
+    "antonyms": [
+      "deprive"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0337",
+    "en": "equivalent",
+    "he": "שווה ערך / מקביל",
+    "pos": "adj",
+    "level": 1,
+    "example": "Both groups received an equivalent amount of practice before the final test.",
+    "exampleHe": "שתי הקבוצות קיבלו כמות תרגול שוות ערך לפני המבחן הסופי.",
+    "root": "equi (equal) + val (worth/strength)",
+    "synonyms": [
+      "equal",
+      "comparable"
+    ],
+    "antonyms": [
+      "unequal",
+      "different"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0338",
+    "en": "erode",
+    "he": "לשחוק / לכרסם ב-",
+    "pos": "v",
+    "level": 1,
+    "example": "Repeated broken promises quickly erode trust within a team.",
+    "exampleHe": "הבטחות מופרות חוזרות ונשנות שוחקות במהירות את האמון בתוך צוות.",
+    "root": "e- (away) + rode (gnaw)",
+    "synonyms": [
+      "wear away",
+      "undermine"
+    ],
+    "antonyms": [
+      "strengthen",
+      "reinforce"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0339",
+    "en": "error",
+    "he": "שגיאה / טעות",
+    "pos": "n",
+    "level": 1,
+    "example": "Measurement error can obscure real differences between experimental conditions.",
+    "exampleHe": "שגיאת מדידה עלולה לטשטש הבדלים אמיתיים בין תנאי הניסוי.",
+    "root": "err (wander/stray)",
+    "synonyms": [
+      "mistake",
+      "flaw"
+    ],
+    "antonyms": [
+      "accuracy"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0340",
+    "en": "establish",
+    "he": "לבסס / להקים / לקבוע",
+    "pos": "v",
+    "level": 1,
+    "example": "Longitudinal studies help establish whether one factor truly precedes another.",
+    "exampleHe": "מחקרי אורך מסייעים לבסס האם גורם אחד אכן קודם לאחר.",
+    "root": "stabl (stand firm)",
+    "synonyms": [
+      "found",
+      "prove"
+    ],
+    "antonyms": [
+      "disprove",
+      "abolish"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0341",
+    "en": "estimate",
+    "he": "לאמוד / להעריך",
+    "pos": "v",
+    "level": 1,
+    "example": "Demographers estimate that life expectancy will continue to rise over the next century.",
+    "exampleHe": "דמוגרפים מעריכים שתוחלת החיים תמשיך לעלות במאה הקרובה.",
+    "synonyms": [
+      "approximate",
+      "calculate"
+    ],
+    "antonyms": [
+      "measure"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0342",
+    "en": "ethic",
+    "he": "אתיקה / ערך מוסרי",
+    "pos": "n",
+    "level": 1,
+    "example": "Professional ethic requires therapists to maintain strict client confidentiality.",
+    "exampleHe": "אתיקה מקצועית מחייבת מטפלים לשמור על סודיות מוחלטת של המטופל.",
+    "root": "ethos (character/custom)",
+    "synonyms": [
+      "morality",
+      "principle"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0343",
+    "en": "evaluate",
+    "he": "להעריך / לבחון את הערך",
+    "pos": "v",
+    "level": 1,
+    "example": "Students must critically evaluate the methodology of every study they cite.",
+    "exampleHe": "סטודנטים חייבים להעריך באופן ביקורתי את המתודולוגיה של כל מחקר שהם מצטטים.",
+    "root": "e- (out) + val (worth)",
+    "synonyms": [
+      "assess",
+      "appraise"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0344",
+    "en": "eventual",
+    "he": "סופי / שיקרה בסופו של דבר",
+    "pos": "adj",
+    "level": 1,
+    "example": "Consistent effort led to her eventual mastery of statistical modeling.",
+    "exampleHe": "מאמץ עקבי הוביל לשליטתה הסופית במידול סטטיסטי.",
+    "root": "e- (out) + vent (come)",
+    "synonyms": [
+      "ultimate",
+      "final"
+    ],
+    "antonyms": [
+      "initial",
+      "immediate"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0345",
+    "en": "evident",
+    "he": "ברור / ניכר לעין",
+    "pos": "adj",
+    "level": 1,
+    "example": "The benefits of early reading intervention were evident within a few months.",
+    "exampleHe": "היתרונות של התערבות קריאה מוקדמת היו ניכרים לעין בתוך חודשים ספורים.",
+    "root": "e- (out) + vid (see)",
+    "synonyms": [
+      "obvious",
+      "apparent"
+    ],
+    "antonyms": [
+      "hidden",
+      "unclear"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0346",
+    "en": "evolve",
+    "he": "להתפתח / להשתנות בהדרגה",
+    "pos": "v",
+    "level": 1,
+    "example": "Language and social norms evolve continuously across generations.",
+    "exampleHe": "שפה ונורמות חברתיות מתפתחות ללא הרף לאורך הדורות.",
+    "root": "e- (out) + volve (roll/turn)",
+    "synonyms": [
+      "develop",
+      "progress"
+    ],
+    "antonyms": [
+      "stagnate"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0347",
+    "en": "exceed",
+    "he": "לחרוג מ- / לעלות על",
+    "pos": "v",
+    "level": 1,
+    "example": "The number of volunteers began to exceed the laboratory's testing capacity.",
+    "exampleHe": "מספר המתנדבים החל לעלות על קיבולת הבדיקה של המעבדה.",
+    "root": "ex- (beyond) + ceed (go)",
+    "synonyms": [
+      "surpass",
+      "outstrip"
+    ],
+    "antonyms": [
+      "fall short"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0348",
+    "en": "exclude",
+    "he": "להוציא מכלל / להדיר",
+    "pos": "v",
+    "level": 1,
+    "example": "Researchers had to exclude incomplete questionnaires from the final analysis.",
+    "exampleHe": "החוקרים נאלצו להוציא שאלונים חלקיים מהניתוח הסופי.",
+    "root": "ex- (out) + clude (close)",
+    "synonyms": [
+      "omit",
+      "bar"
+    ],
+    "antonyms": [
+      "include",
+      "admit"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0349",
+    "en": "exhibit",
+    "he": "להפגין / להציג",
+    "pos": "v",
+    "level": 1,
+    "example": "Patients with frontal lobe damage often exhibit difficulties in planning.",
+    "exampleHe": "מטופלים עם פגיעה באונה המצחית מפגינים לעיתים קרובות קשיים בתכנון.",
+    "root": "ex- (out) + hibit (hold)",
+    "synonyms": [
+      "display",
+      "demonstrate"
+    ],
+    "antonyms": [
+      "conceal",
+      "hide"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0350",
+    "en": "expand",
+    "he": "להרחיב / להתרחב",
+    "pos": "v",
+    "level": 1,
+    "example": "Reading widely is one of the most effective ways to expand academic vocabulary.",
+    "exampleHe": "קריאה רחבה היא אחת הדרכים היעילות ביותר להרחיב את אוצר המילים האקדמי.",
+    "root": "ex- (out) + pand (spread)",
+    "synonyms": [
+      "enlarge",
+      "broaden"
+    ],
+    "antonyms": [
+      "shrink",
+      "contract"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0351",
+    "en": "expert",
+    "he": "מומחה",
+    "pos": "n",
+    "level": 1,
+    "example": "The court consulted a forensic psychology expert to evaluate eyewitness reliability.",
+    "exampleHe": "בית המשפט התייעץ עם מומחה לפסיכולוגיה משפטית כדי להעריך את מהימנות עדי הראייה.",
+    "root": "ex- (out) + pert (try/experience)",
+    "synonyms": [
+      "specialist",
+      "authority"
+    ],
+    "antonyms": [
+      "novice",
+      "amateur"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0352",
+    "en": "explicit",
+    "he": "מפורש / גלוי וברור",
+    "pos": "adj",
+    "level": 1,
+    "example": "Explicit memory involves the conscious recall of facts and personal events.",
+    "exampleHe": "זיכרון מפורש כרוך בשליפה מודעת של עובדות ואירועים אישיים.",
+    "root": "ex- (out) + plic (fold)",
+    "synonyms": [
+      "clear",
+      "direct"
+    ],
+    "antonyms": [
+      "implicit",
+      "vague"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0353",
+    "en": "exploit",
+    "he": "לנצל",
+    "pos": "v",
+    "level": 1,
+    "example": "Advertisers often exploit cognitive biases to influence consumer decisions.",
+    "exampleHe": "מפרסמים מנצלים לעיתים קרובות הטיות קוגניטיביות כדי להשפיע על החלטות צרכנים.",
+    "synonyms": [
+      "utilize",
+      "take advantage of"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0354",
+    "en": "export",
+    "he": "לייצא",
+    "pos": "v",
+    "level": 1,
+    "example": "Many small nations rely on technology companies that export software worldwide.",
+    "exampleHe": "מדינות קטנות רבות נשענות על חברות טכנולוגיה המייצאות תוכנה לכל העולם.",
+    "root": "ex- (out) + port (carry)",
+    "synonyms": [
+      "ship",
+      "send abroad"
+    ],
+    "antonyms": [
+      "import"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0355",
+    "en": "expose",
+    "he": "לחשוף",
+    "pos": "v",
+    "level": 1,
+    "example": "Exposure therapy aims to gradually expose patients to feared situations safely.",
+    "exampleHe": "טיפול בחשיפה שואף לחשוף מטופלים בהדרגה למצבים מעוררי פחד באופן בטוח.",
+    "root": "ex- (out) + pose (put)",
+    "synonyms": [
+      "reveal",
+      "uncover"
+    ],
+    "antonyms": [
+      "shield",
+      "conceal"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0356",
+    "en": "external",
+    "he": "חיצוני",
+    "pos": "adj",
+    "level": 1,
+    "example": "External rewards can sometimes reduce a person's intrinsic motivation to learn.",
+    "exampleHe": "תגמולים חיצוניים עלולים לעיתים להפחית את המוטיבציה הפנימית של אדם ללמוד.",
+    "root": "exter (outside)",
+    "synonyms": [
+      "outer",
+      "outside"
+    ],
+    "antonyms": [
+      "internal",
+      "inner"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0357",
+    "en": "extract",
+    "he": "לחלץ / להפיק / לשלוף",
+    "pos": "v",
+    "level": 1,
+    "example": "Students must learn to extract key arguments from dense academic articles.",
+    "exampleHe": "סטודנטים חייבים ללמוד לחלץ טיעונים מרכזיים מתוך מאמרים אקדמיים עמוסים.",
+    "root": "ex- (out) + tract (draw/pull)",
+    "synonyms": [
+      "draw out",
+      "obtain"
+    ],
+    "antonyms": [
+      "insert"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0358",
+    "en": "facilitate",
+    "he": "להקל על / לאפשר / לקדם",
+    "pos": "v",
+    "level": 1,
+    "example": "Visual diagrams can facilitate comprehension of complex biological processes.",
+    "exampleHe": "תרשימים חזותיים יכולים להקל על הבנת תהליכים ביולוגיים מורכבים.",
+    "root": "facil (easy) + -ate",
+    "synonyms": [
+      "assist",
+      "ease"
+    ],
+    "antonyms": [
+      "hinder",
+      "impede"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0359",
+    "en": "factor",
+    "he": "גורם",
+    "pos": "n",
+    "level": 1,
+    "example": "Socioeconomic status is a major factor in educational achievement.",
+    "exampleHe": "מצב סוציו-אקונומי הוא גורם מרכזי בהישגים חינוכיים.",
+    "root": "fact (make/do)",
+    "synonyms": [
+      "element",
+      "variable"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0360",
+    "en": "feature",
+    "he": "מאפיין / תכונה בולטת",
+    "pos": "n",
+    "level": 1,
+    "example": "A defining feature of scientific theories is that they can be tested and falsified.",
+    "exampleHe": "מאפיין מגדיר של תיאוריות מדעיות הוא שניתן לבחון ולהפריך אותן.",
+    "synonyms": [
+      "characteristic",
+      "attribute"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0361",
+    "en": "federal",
+    "he": "פדרלי / שלטוני-מרכזי",
+    "pos": "adj",
+    "level": 1,
+    "example": "In the United States, federal grants fund a large portion of university research.",
+    "exampleHe": "בארצות הברית, מענקים פדרליים מממנים חלק גדול מהמחקר האוניברסיטאי.",
+    "root": "foeder (league/treaty)",
+    "synonyms": [
+      "national",
+      "central"
+    ],
+    "antonyms": [
+      "local",
+      "municipal"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0362",
+    "en": "fee",
+    "he": "עמלה / שכר טרחה / אגרה",
+    "pos": "n",
+    "level": 1,
+    "example": "The university waived the registration fee for low-income applicants.",
+    "exampleHe": "האוניברסיטה ויתרה על דמי הרישום עבור מועמדים בעלי הכנסה נמוכה.",
+    "synonyms": [
+      "charge",
+      "payment"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0363",
+    "en": "file",
+    "he": "תיק / קובץ",
+    "pos": "n",
+    "level": 1,
+    "example": "Patient records are stored in an encrypted digital file to ensure privacy.",
+    "exampleHe": "רשומות המטופלים נשמרות בקובץ דיגיטלי מוצפן כדי להבטיח פרטיות.",
+    "synonyms": [
+      "record",
+      "dossier"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0364",
+    "en": "final",
+    "he": "סופי / אחרון",
+    "pos": "adj",
+    "level": 1,
+    "example": "The final exam accounts for sixty percent of the overall course grade.",
+    "exampleHe": "הבחינה הסופית מהווה שישים אחוז מהציון הכולל בקורס.",
+    "root": "fin (end) + -al",
+    "synonyms": [
+      "last",
+      "concluding"
+    ],
+    "antonyms": [
+      "initial",
+      "first"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0365",
+    "en": "finance",
+    "he": "מימון / כספים",
+    "pos": "n",
+    "level": 1,
+    "example": "Limited public finance forced several community clinics to reduce their hours.",
+    "exampleHe": "מימון ציבורי מוגבל אילץ כמה מרפאות קהילתיות לצמצם את שעות הפעילות שלהן.",
+    "synonyms": [
+      "funding",
+      "capital"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0366",
+    "en": "finite",
+    "he": "סופי / מוגבל",
+    "pos": "adj",
+    "level": 1,
+    "example": "Attention is a finite cognitive resource that cannot be divided endlessly.",
+    "exampleHe": "קשב הוא משאב קוגניטיבי מוגבל שלא ניתן לחלקו ללא סוף.",
+    "root": "fin (end/limit)",
+    "synonyms": [
+      "limited",
+      "bounded"
+    ],
+    "antonyms": [
+      "infinite",
+      "endless"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0367",
+    "en": "flexible",
+    "he": "גמיש",
+    "pos": "adj",
+    "level": 1,
+    "example": "Cognitive flexibility allows people to stay flexible when plans suddenly change.",
+    "exampleHe": "גמישות קוגניטיבית מאפשרת לאנשים להישאר גמישים כאשר תוכניות משתנות לפתע.",
+    "root": "flex (bend) + -ible",
+    "synonyms": [
+      "adaptable",
+      "versatile"
+    ],
+    "antonyms": [
+      "rigid",
+      "inflexible"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0368",
+    "en": "fluctuate",
+    "he": "להתנודד / להשתנות מעלה ומטה",
+    "pos": "v",
+    "level": 1,
+    "example": "Cortisol levels naturally fluctuate throughout the day in response to light and stress.",
+    "exampleHe": "רמות הקורטיזול מתנודדות באופן טבעי לאורך היום בתגובה לאור ולמתח.",
+    "root": "fluct (wave/flow)",
+    "synonyms": [
+      "vary",
+      "oscillate"
+    ],
+    "antonyms": [
+      "stabilize"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0369",
+    "en": "focus",
+    "he": "להתמקד / למקד",
+    "pos": "v",
+    "level": 1,
+    "example": "Most early studies chose to focus exclusively on male participants.",
+    "exampleHe": "רוב המחקרים המוקדמים בחרו להתמקד אך ורק במשתתפים גברים.",
+    "synonyms": [
+      "concentrate",
+      "center"
+    ],
+    "antonyms": [
+      "scatter"
+    ],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0370",
+    "en": "format",
+    "he": "פורמט / תבנית / מבנה",
+    "pos": "n",
+    "level": 1,
+    "example": "Psychology papers are typically written in the standardized APA format.",
+    "exampleHe": "עבודות בפסיכולוגיה נכתבות בדרך כלל בפורמט APA המתוקנן.",
+    "root": "form (shape)",
+    "synonyms": [
+      "layout",
+      "structure"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0371",
+    "en": "formula",
+    "he": "נוסחה",
+    "pos": "n",
+    "level": 1,
+    "example": "Students must understand the formula for standard deviation rather than just memorizing it.",
+    "exampleHe": "סטודנטים צריכים להבין את הנוסחה לסטיית תקן ולא רק לשנן אותה.",
+    "root": "form (shape) + -ula (small)",
+    "synonyms": [
+      "equation",
+      "rule"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0372",
+    "en": "forthcoming",
+    "he": "קרוב / העומד לצאת לאור / משתף פעולה",
+    "pos": "adj",
+    "level": 1,
+    "example": "The professor's forthcoming book examines decision-making under uncertainty.",
+    "exampleHe": "ספרו העומד לצאת לאור של הפרופסור בוחן קבלת החלטות בתנאי אי-ודאות.",
+    "synonyms": [
+      "upcoming",
+      "imminent"
+    ],
+    "antonyms": [
+      "past"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0373",
+    "en": "found",
+    "he": "לייסד / להקים",
+    "pos": "v",
+    "level": 1,
+    "example": "Wilhelm Wundt helped found the world's first experimental psychology laboratory in 1879.",
+    "exampleHe": "וילהלם וונדט סייע לייסד את המעבדה הראשונה בעולם לפסיכולוגיה ניסויית בשנת 1879.",
+    "root": "fund (bottom/base)",
+    "synonyms": [
+      "establish",
+      "create"
+    ],
+    "antonyms": [
+      "dissolve",
+      "abolish"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0374",
+    "en": "foundation",
+    "he": "יסוד / בסיס / קרן",
+    "pos": "n",
+    "level": 1,
+    "example": "Introductory statistics provides the foundation for all quantitative social research.",
+    "exampleHe": "מבוא לסטטיסטיקה מספק את הבסיס לכל מחקר חברתי כמותי.",
+    "root": "fund (base) + -ation",
+    "synonyms": [
+      "basis",
+      "groundwork"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0375",
+    "en": "framework",
+    "he": "מסגרת (תיאורטית או ארגונית)",
+    "pos": "n",
+    "level": 1,
+    "example": "Attachment theory offers a useful framework for studying adult relationships.",
+    "exampleHe": "תיאוריית ההתקשרות מציעה מסגרת שימושית לחקר מערכות יחסים בבגרות.",
+    "synonyms": [
+      "structure",
+      "model"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0376",
+    "en": "function",
+    "he": "תפקוד / תפקיד / פונקציה",
+    "pos": "n",
+    "level": 1,
+    "example": "The hippocampus plays a central function in forming new declarative memories.",
+    "exampleHe": "להיפוקמפוס יש תפקיד מרכזי ביצירת זיכרונות הצהרתיים חדשים.",
+    "root": "funct (perform)",
+    "synonyms": [
+      "role",
+      "purpose"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0377",
+    "en": "fund",
+    "he": "לממן",
+    "pos": "v",
+    "level": 1,
+    "example": "National science agencies fund projects that promise broad societal impact.",
+    "exampleHe": "סוכנויות מדע לאומיות מממנות פרויקטים המבטיחים השפעה חברתית רחבה.",
+    "synonyms": [
+      "finance",
+      "sponsor"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0378",
+    "en": "fundamental",
+    "he": "יסודי / בסיסי / מהותי",
+    "pos": "adj",
+    "level": 1,
+    "example": "Replicability is a fundamental principle of the scientific method.",
+    "exampleHe": "יכולת שחזור היא עיקרון יסודי בשיטה המדעית.",
+    "root": "fund (base) + -mental",
+    "synonyms": [
+      "basic",
+      "essential"
+    ],
+    "antonyms": [
+      "secondary",
+      "superficial"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0379",
+    "en": "generate",
+    "he": "לייצר / להפיק / לחולל",
+    "pos": "v",
+    "level": 1,
+    "example": "Good research questions often generate testable hypotheses and new experiments.",
+    "exampleHe": "שאלות מחקר טובות מחוללות לעיתים קרובות השערות הניתנות לבדיקה וניסויים חדשים.",
+    "root": "gen (birth/produce)",
+    "synonyms": [
+      "produce",
+      "create"
+    ],
+    "antonyms": [
+      "destroy"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0380",
+    "en": "generation",
+    "he": "דור / יצירה",
+    "pos": "n",
+    "level": 1,
+    "example": "Each generation adapts differently to rapid technological transformations.",
+    "exampleHe": "כל דור מסתגל באופן שונה לתמורות טכנולוגיות מהירות.",
+    "root": "gen (birth/race) + -ation",
+    "synonyms": [
+      "age group",
+      "cohort"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0381",
+    "en": "globe",
+    "he": "כדור הארץ / גלובוס",
+    "pos": "n",
+    "level": 1,
+    "example": "Cross-cultural psychologists compare parenting practices across the globe.",
+    "exampleHe": "פסיכולוגים בין-תרבותיים משווים שיטות הורות ברחבי הגלובוס.",
+    "synonyms": [
+      "world",
+      "planet"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0382",
+    "en": "goal",
+    "he": "מטרה / יעד",
+    "pos": "n",
+    "level": 1,
+    "example": "The primary goal of preventive medicine is to stop illness before it develops.",
+    "exampleHe": "המטרה העיקרית של רפואה מונעת היא לעצור מחלה לפני שהיא מתפתחת.",
+    "synonyms": [
+      "objective",
+      "aim"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0383",
+    "en": "grade",
+    "he": "ציון / דרגה / כיתה",
+    "pos": "n",
+    "level": 1,
+    "example": "Feedback accompanied by explanations helps students improve more than a letter grade alone.",
+    "exampleHe": "משוב המלווה בהסברים עוזר לסטודנטים להשתפר יותר מאשר ציון לבדו.",
+    "root": "grad (step/degree)",
+    "synonyms": [
+      "mark",
+      "level"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0384",
+    "en": "grant",
+    "he": "להעניק / לאשר",
+    "pos": "v",
+    "level": 1,
+    "example": "The review board agreed to grant approval for the clinical trial.",
+    "exampleHe": "ועדת הביקורת הסכימה להעניק אישור לניסוי הקליני.",
+    "synonyms": [
+      "award",
+      "bestow"
+    ],
+    "antonyms": [
+      "deny",
+      "refuse"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0385",
+    "en": "guarantee",
+    "he": "להבטיח / לערוב ל-",
+    "pos": "v",
+    "level": 1,
+    "example": "High intelligence does not automatically guarantee academic or professional success.",
+    "exampleHe": "אינטליגנציה גבוהה אינה מבטיחה באופן אוטומטי הצלחה אקדמית או מקצועית.",
+    "synonyms": [
+      "ensure",
+      "assure"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0386",
+    "en": "guideline",
+    "he": "הנחיה / קו מנחה",
+    "pos": "n",
+    "level": 1,
+    "example": "Therapists follow strict clinical guidelines when assessing suicide risk.",
+    "exampleHe": "מטפלים פועלים לפי הנחיות קליניות מחמירות בעת הערכת סיכון אובדני.",
+    "synonyms": [
+      "directive",
+      "protocol"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology"
+    ]
+  },
+  {
+    "id": "w_0387",
+    "en": "hypothesis",
+    "he": "השערה (מחקרית)",
+    "pos": "n",
+    "level": 1,
+    "example": "The experiment was designed to test the hypothesis that music enhances focus.",
+    "exampleHe": "הניסוי תוכנן כדי לבחון את ההשערה שמוזיקה משפרת את הריכוז.",
+    "root": "hypo- (under) + thesis (placing)",
+    "synonyms": [
+      "theory",
+      "proposition"
+    ],
+    "antonyms": [
+      "fact"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0388",
+    "en": "identical",
+    "he": "זהה",
+    "pos": "adj",
+    "level": 1,
+    "example": "Twin studies compare identical twins with fraternal twins to estimate heritability.",
+    "exampleHe": "מחקרי תאומים משווים בין תאומים זהים לתאומים לא זהים כדי לאמוד תורשתיות.",
+    "root": "ident (the same)",
+    "synonyms": [
+      "exact",
+      "indistinguishable"
+    ],
+    "antonyms": [
+      "different",
+      "distinct"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0389",
+    "en": "identify",
+    "he": "לזהות",
+    "pos": "v",
+    "level": 1,
+    "example": "Early screening tools help educators identify children with reading difficulties.",
+    "exampleHe": "כלי סינון מוקדמים מסייעים למחנכים לזהות ילדים עם קשיי קריאה.",
+    "root": "ident (same) + -ify (make)",
+    "synonyms": [
+      "recognize",
+      "pinpoint"
+    ],
+    "antonyms": [
+      "overlook"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0390",
+    "en": "ideology",
+    "he": "אידיאולוגיה / תפיסת עולם",
+    "pos": "n",
+    "level": 1,
+    "example": "Political ideology can strongly influence how voters interpret economic news.",
+    "exampleHe": "אידיאולוגיה פוליטית יכולה להשפיע במידה רבה על האופן שבו מצביעים מפרשים חדשות כלכליות.",
+    "root": "ideo (idea) + -logy (study/system)",
+    "synonyms": [
+      "belief system",
+      "doctrine"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0391",
+    "en": "ignore",
+    "he": "להתעלם מ-",
+    "pos": "v",
+    "level": 1,
+    "example": "Confirmation bias causes people to ignore evidence that challenges their beliefs.",
+    "exampleHe": "הטיית אישוש גורמת לאנשים להתעלם מראיות המאתגרות את אמונותיהם.",
+    "root": "i- (not) + gnor (know)",
+    "synonyms": [
+      "disregard",
+      "overlook"
+    ],
+    "antonyms": [
+      "notice",
+      "heed"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0392",
+    "en": "illustrate",
+    "he": "להמחיש / להדגים / לאייר",
+    "pos": "v",
+    "level": 1,
+    "example": "Case studies vividly illustrate how brain injuries affect specific language skills.",
+    "exampleHe": "תיאורי מקרה ממחישים באופן חי כיצד פגיעות מוחיות משפיעות על כישורי שפה ספציפיים.",
+    "root": "il- (in) + lustr (light)",
+    "synonyms": [
+      "demonstrate",
+      "exemplify"
+    ],
+    "antonyms": [
+      "obscure"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0393",
+    "en": "image",
+    "he": "דימוי / תמונה / תדמית",
+    "pos": "n",
+    "level": 1,
+    "example": "Social media exposure can negatively shape adolescents' body image.",
+    "exampleHe": "חשיפה לרשתות חברתיות עלולה לעצב לרעה את דימוי הגוף של מתבגרים.",
+    "root": "im (copy/likeness)",
+    "synonyms": [
+      "picture",
+      "representation"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0394",
+    "en": "immigrate",
+    "he": "להגר (לתוך מדינה)",
+    "pos": "v",
+    "level": 1,
+    "example": "Families who immigrate to a new country often experience cultural adjustment stress.",
+    "exampleHe": "משפחות המהגרות למדינה חדשה חוות לעיתים קרובות מתח של הסתגלות תרבותית.",
+    "root": "im- (into) + migr (move)",
+    "synonyms": [
+      "relocate",
+      "settle"
+    ],
+    "antonyms": [
+      "emigrate"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0395",
+    "en": "impact",
+    "he": "השפעה / פגיעה",
+    "pos": "n",
+    "level": 1,
+    "example": "Sleep deprivation has an immediate impact on reaction time and judgment.",
+    "exampleHe": "חוסר שינה גורם להשפעה מיידית על זמן התגובה ועל שיקול הדעת.",
+    "root": "im- (in) + pact (strike/press)",
+    "synonyms": [
+      "effect",
+      "influence"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0396",
+    "en": "implement",
+    "he": "ליישם / להוציא לפועל",
+    "pos": "v",
+    "level": 1,
+    "example": "Schools need adequate training to implement new anti-bullying programs effectively.",
+    "exampleHe": "בתי ספר זקוקים להכשרה מספקת כדי ליישם ביעילות תוכניות חדשות נגד בריונות.",
+    "root": "im- (in) + ple (fill)",
+    "synonyms": [
+      "execute",
+      "apply"
+    ],
+    "antonyms": [
+      "abandon",
+      "cancel"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0397",
+    "en": "implicate",
+    "he": "לסבך / לקשור (לגורם או לאשמה)",
+    "pos": "v",
+    "level": 1,
+    "example": "Recent genetic studies implicate several specific pathways in mood disorders.",
+    "exampleHe": "מחקרים גנטיים אחרונים קושרים כמה מסלולים ספציפיים להפרעות מצב רוח.",
+    "root": "im- (in) + plic (fold)",
+    "synonyms": [
+      "involve",
+      "connect"
+    ],
+    "antonyms": [
+      "exonerate",
+      "exclude"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0398",
+    "en": "implicit",
+    "he": "מרומז / לא מודע / משתמע",
+    "pos": "adj",
+    "level": 1,
+    "example": "Implicit bias can shape social judgments without a person's conscious awareness.",
+    "exampleHe": "הטיה לא מודעת עלולה לעצב שיפוטים חברתיים ללא מודעותו של האדם.",
+    "root": "im- (in) + plic (fold)",
+    "synonyms": [
+      "implied",
+      "unspoken"
+    ],
+    "antonyms": [
+      "explicit",
+      "overt"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0399",
+    "en": "imply",
+    "he": "לרמוז / להשתמע מ-",
+    "pos": "v",
+    "level": 1,
+    "example": "A statistical correlation between two variables does not imply that one causes the other.",
+    "exampleHe": "מתאם סטטיסטי בין שני משתנים אינו מרמז שאחד מהם גורם לשני.",
+    "root": "im- (in) + ply (fold)",
+    "synonyms": [
+      "suggest",
+      "indicate"
+    ],
+    "antonyms": [
+      "state explicitly"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0400",
+    "en": "impose",
+    "he": "להטיל / לכפות",
+    "pos": "v",
+    "level": 1,
+    "example": "Strict time limits impose extra cognitive load during standardized exams.",
+    "exampleHe": "מגבלות זמן מחמירות מטילות עומס קוגניטיבי נוסף במהלך בחינות מתוקננות.",
+    "root": "im- (on) + pose (place)",
+    "synonyms": [
+      "enforce",
+      "inflict"
+    ],
+    "antonyms": [
+      "lift",
+      "remove"
+    ],
+    "tags": [
+      "academic",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0401",
+    "en": "incentive",
+    "he": "תמריץ / מניע",
+    "pos": "n",
+    "level": 1,
+    "example": "A small financial incentive often increases response rates in online surveys.",
+    "exampleHe": "תמריץ כספי קטן מעלה לעיתים קרובות את שיעורי ההיענות בסקרים מקוונים.",
+    "synonyms": [
+      "motivation",
+      "reward"
+    ],
+    "antonyms": [
+      "deterrent",
+      "disincentive"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0402",
+    "en": "incidence",
+    "he": "שכיחות / היקף הופעה (של תופעה או מחלה)",
+    "pos": "n",
+    "level": 1,
+    "example": "Public health officials monitor the annual incidence of seasonal flu.",
+    "exampleHe": "גורמי בריאות הציבור עוקבים אחר השכיחות השנתית של שפעת עונתית.",
+    "root": "in- (on) + cid (fall)",
+    "synonyms": [
+      "rate",
+      "occurrence"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0403",
+    "en": "incline",
+    "he": "לנטות (לעשות או להאמין במשהו)",
+    "pos": "v",
+    "level": 1,
+    "example": "People incline to trust information that aligns with their existing opinions.",
+    "exampleHe": "אנשים נוטים לסמוך על מידע המתיישב עם דעותיהם הקיימות.",
+    "root": "in- (toward) + cline (lean)",
+    "synonyms": [
+      "tend",
+      "lean"
+    ],
+    "antonyms": [
+      "resist"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0404",
+    "en": "income",
+    "he": "הכנסה",
+    "pos": "n",
+    "level": 1,
+    "example": "Researchers examined whether household income predicts life satisfaction.",
+    "exampleHe": "החוקרים בחנו האם הכנסת משק הבית מנבאת שביעות רצון מהחיים.",
+    "synonyms": [
+      "earnings",
+      "revenue"
+    ],
+    "antonyms": [
+      "expense"
+    ],
+    "tags": [
+      "academic",
+      "society"
+    ]
+  },
+  {
+    "id": "w_0405",
+    "en": "incorporate",
+    "he": "לשלב / לכלול בתוך",
+    "pos": "v",
+    "level": 1,
+    "example": "Updated textbooks incorporate the latest findings from cognitive neuroscience.",
+    "exampleHe": "ספרי לימוד מעודכנים משלבים את הממצאים העדכניים ביותר ממדעי המוח הקוגניטיביים.",
+    "root": "in- (into) + corpor (body)",
+    "synonyms": [
+      "integrate",
+      "include"
+    ],
+    "antonyms": [
+      "exclude",
+      "omit"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0406",
+    "en": "index",
+    "he": "מדד / מפתח עניינים",
+    "pos": "n",
+    "level": 1,
+    "example": "Heart rate variability is widely used as a physiological index of stress resilience.",
+    "exampleHe": "שונות קצב הלב משמשת באופן נרחב כמדד פיזיולוגי לחוסן מפני מתח.",
+    "root": "in- (in) + dic (point/show)",
+    "synonyms": [
+      "indicator",
+      "measure"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0407",
+    "en": "indicate",
+    "he": "להצביע על / לציין / להעיד על",
+    "pos": "v",
+    "level": 1,
+    "example": "Preliminary results indicate a strong link between sleep quality and attention.",
+    "exampleHe": "תוצאות ראשוניות מצביעות על קשר חזק בין איכות השינה לבין קשב.",
+    "root": "in- (in) + dic (point/say)",
+    "synonyms": [
+      "show",
+      "suggest"
+    ],
+    "antonyms": [
+      "conceal"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0408",
+    "en": "individual",
+    "he": "פרט / יחיד",
+    "pos": "n",
+    "level": 1,
+    "example": "Personality tests assess traits that distinguish one individual from another.",
+    "exampleHe": "מבחני אישיות מעריכים תכונות המבדילות בין פרט אחד למשנהו.",
+    "root": "in- (not) + divid (divide)",
+    "synonyms": [
+      "person",
+      "subject"
+    ],
+    "antonyms": [
+      "group",
+      "collective"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "society",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0409",
+    "en": "induce",
+    "he": "לגרום ל- / לעורר / להשרות",
+    "pos": "v",
+    "level": 1,
+    "example": "Certain breathing techniques can quickly induce a state of physical relaxation.",
+    "exampleHe": "טכניקות נשימה מסוימות יכולות להשרות במהירות מצב של רגיעה פיזית.",
+    "root": "in- (in) + duce (lead)",
+    "synonyms": [
+      "trigger",
+      "cause"
+    ],
+    "antonyms": [
+      "prevent",
+      "inhibit"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0410",
+    "en": "inevitable",
+    "he": "בלתי נמנע",
+    "pos": "adj",
+    "level": 1,
+    "example": "Some degree of cognitive fatigue is inevitable after hours of intense concentration.",
+    "exampleHe": "מידה מסוימת של עייפות קוגניטיבית היא בלתי נמנעת לאחר שעות של ריכוז מאומץ.",
+    "root": "in- (not) + evit (avoid) + -able",
+    "synonyms": [
+      "unavoidable",
+      "certain"
+    ],
+    "antonyms": [
+      "avoidable",
+      "preventable"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0411",
+    "en": "infer",
+    "he": "להסיק (מתוך רמזים או נתונים)",
+    "pos": "v",
+    "level": 1,
+    "example": "Listeners often infer a speaker's emotional state from tone of voice alone.",
+    "exampleHe": "מאזינים מסיקים לעיתים קרובות את מצבו הרגשי של הדובר מטון הדיבור בלבד.",
+    "root": "in- (in) + fer (bring/carry)",
+    "synonyms": [
+      "deduce",
+      "conclude"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0412",
+    "en": "initial",
+    "he": "ראשוני / התחלתי",
+    "pos": "adj",
+    "level": 1,
+    "example": "The initial phase of the study involved screening five hundred volunteers.",
+    "exampleHe": "השלב הראשוני של המחקר כלל סינון של חמש מאות מתנדבים.",
+    "root": "init (beginning)",
+    "synonyms": [
+      "first",
+      "preliminary"
+    ],
+    "antonyms": [
+      "final",
+      "ultimate"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0413",
+    "en": "significantly",
+    "he": "באופן משמעותי / במידה ניכרת",
+    "pos": "adv",
+    "level": 1,
+    "example": "Test scores improved significantly after students practiced active recall.",
+    "exampleHe": "ציוני המבחן השתפרו באופן משמעותי לאחר שהסטודנטים תרגלו שליפה פעילה.",
+    "root": "sign (mark) + fic (make)",
+    "synonyms": [
+      "substantially",
+      "considerably"
+    ],
+    "antonyms": [
+      "slightly",
+      "marginally"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  },
+  {
+    "id": "w_0414",
+    "en": "primarily",
+    "he": "בעיקר / בראש ובראשונה",
+    "pos": "adv",
+    "level": 1,
+    "example": "The Amirnet exam focuses primarily on academic reading comprehension and vocabulary.",
+    "exampleHe": "מבחן אמירנט מתמקד בעיקר בהבנת הנקרא האקדמית ובאוצר מילים.",
+    "root": "prim (first)",
+    "synonyms": [
+      "mainly",
+      "chiefly"
+    ],
+    "antonyms": [
+      "secondarily"
+    ],
+    "tags": [
+      "academic",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0415",
+    "en": "gradually",
+    "he": "בהדרגה",
+    "pos": "adv",
+    "level": 1,
+    "example": "Phobia symptoms gradually declined over the course of cognitive therapy.",
+    "exampleHe": "תסמיני הפוביה פחתו בהדרגה במהלך הטיפול הקוגניטיבי.",
+    "root": "grad (step)",
+    "synonyms": [
+      "progressively",
+      "steadily"
+    ],
+    "antonyms": [
+      "suddenly",
+      "abruptly"
+    ],
+    "tags": [
+      "academic",
+      "psychology",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0416",
+    "en": "consistently",
+    "he": "באופן עקבי",
+    "pos": "adv",
+    "level": 1,
+    "example": "Studies consistently show a positive association between reading habits and vocabulary size.",
+    "exampleHe": "מחקרים מראים באופן עקבי קשר חיובי בין הרגלי קריאה להיקף אוצר המילים.",
+    "root": "con- (together) + sist (stand)",
+    "synonyms": [
+      "reliably",
+      "steadily"
+    ],
+    "antonyms": [
+      "inconsistently",
+      "erratically"
+    ],
+    "tags": [
+      "academic",
+      "science",
+      "root"
+    ]
+  },
+  {
+    "id": "w_0417",
+    "en": "frequently",
+    "he": "לעיתים קרובות / בתדירות גבוהה",
+    "pos": "adv",
+    "level": 1,
+    "example": "Academic authors frequently rely on hedging language to avoid overstating conclusions.",
+    "exampleHe": "מחברים אקדמיים מסתמכים לעיתים קרובות על שפה מסויגת כדי להימנע מהגזמה במסקנות.",
+    "synonyms": [
+      "often",
+      "regularly"
+    ],
+    "antonyms": [
+      "rarely",
+      "seldom"
+    ],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0418",
+    "en": "virtually",
+    "he": "למעשה / כמעט לגמרי",
+    "pos": "adv",
+    "level": 1,
+    "example": "Without a control group, it is virtually impossible to isolate the treatment's true effect.",
+    "exampleHe": "ללא קבוצת ביקורת, כמעט בלתי אפשרי לבודד את ההשפעה האמיתית של הטיפול.",
+    "synonyms": [
+      "practically",
+      "nearly"
+    ],
+    "antonyms": [],
+    "tags": [
+      "academic"
+    ]
+  },
+  {
+    "id": "w_0419",
+    "en": "relatively",
+    "he": "באופן יחסי / יחסית",
+    "pos": "adv",
+    "level": 1,
+    "example": "The experiment used a relatively small sample of forty university undergraduates.",
+    "exampleHe": "הניסוי השתמש במדגם קטן יחסית של ארבעים סטודנטים לתואר ראשון.",
+    "root": "re- (back) + lat (carry)",
+    "synonyms": [
+      "comparatively",
+      "fairly"
+    ],
+    "antonyms": [
+      "absolutely"
+    ],
+    "tags": [
+      "academic",
+      "science"
+    ]
+  }
+]
