@@ -150,7 +150,7 @@ export function RoadmapSection({ onLaunchMilestone, onTestOutUnit }: RoadmapSect
               {isOpen && (
                 <div className="milestone-path">
                   {unit.milestones.map((m, idx) => {
-                    const prog = getMilestoneProgress(m, cards, unitProgress);
+                    const prog = getMilestoneProgress(m, cards, unitProgress, profile.crownedMilestones ?? []);
                     const nodeUnlocked = isMilestoneUnlocked(unit, idx, cards, unitProgress);
                     const isCurrent = nodeUnlocked && m.id === activeMilestoneId;
                     const offsetClass =

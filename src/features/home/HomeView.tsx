@@ -1,4 +1,4 @@
-import { Clock, Compass, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
+import { Compass, Crown, Download, Flame, RotateCcw, Sparkles, Star, Trophy } from 'lucide-react';
 import { ProgressRing } from '../../components/ProgressRing';
 import type { Milestone, RoadmapUnit } from '../../engines/roadmap';
 import { cardStatus } from '../../engines/srs';
@@ -32,8 +32,8 @@ export function HomeView({
   const cardList = Object.values(cards);
   const dueCount = cardList.filter((c) => c.reps > 0 && c.due <= now).length;
   const masteredCount = cardList.filter((c) => cardStatus(c) === 'mastered').length;
-  const learningCount = cardList.filter((c) => cardStatus(c) === 'learning').length;
   const myWordsCount = cardList.filter((c) => c.inMyWords).length;
+  const crownCount = (profile.crownedMilestones ?? []).length;
   const dailyTarget = profile.dailyNewGoal;
   const dailyDone = todayLog.reviews;
   const bonusCount = Math.max(0, dailyDone - dailyTarget);
@@ -88,14 +88,14 @@ export function HomeView({
           <span className="stat-label">{t(lang, 'streak')}</span>
         </div>
         <div className="stat-tile">
+          <Crown size={17} color="var(--amber)" />
+          <span className="stat-value" style={{ fontSize: '1.1rem' }}>{crownCount}</span>
+          <span className="stat-label">{t(lang, 'crowns')}</span>
+        </div>
+        <div className="stat-tile">
           <Trophy size={17} color="var(--primary)" />
           <span className="stat-value" style={{ fontSize: '1.1rem' }}>{profile.xp}</span>
           <span className="stat-label">{t(lang, 'xp')}</span>
-        </div>
-        <div className="stat-tile">
-          <Clock size={17} color="var(--blue)" />
-          <span className="stat-value" style={{ fontSize: '1.1rem' }}>{learningCount}</span>
-          <span className="stat-label">{t(lang, 'learningScheduled')}</span>
         </div>
         <div className="stat-tile">
           <Sparkles size={17} color="var(--green)" />

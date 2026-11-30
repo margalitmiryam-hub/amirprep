@@ -74,6 +74,7 @@ export interface UserProfile {
   placementDone: boolean;
   placementLevel: number | null;
   unitProgress?: Record<string, UnitProgress>;
+  crownedMilestones?: string[];
   updatedAt: number;
 }
 

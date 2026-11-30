@@ -308,8 +308,10 @@ export function getMilestoneProgress(
   milestone: Milestone,
   cards: Record<string, SrsCard>,
   unitProgress: Record<string, UnitProgress> = {},
+  crownedMilestones: string[] = [],
 ): MilestoneProgress {
   const up = unitProgress[milestone.unitId];
+  const hasCrown = crownedMilestones.includes(milestone.id);
 
   if (milestone.kind === 'pretest') {
     const score = up?.preTestScore ?? null;
@@ -320,6 +322,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null,
       score,
+      goldCrown: hasCrown || score === 100,
     };
   }
 
@@ -332,6 +335,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null,
       score,
+      goldCrown: hasCrown || score === 100,
     };
   }
 
@@ -344,6 +348,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null,
       score,
+      goldCrown: hasCrown || score === 100,
     };
   }
 
@@ -356,6 +361,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null,
       score,
+      goldCrown: hasCrown || score === 100,
     };
   }
 
@@ -368,7 +374,7 @@ export function getMilestoneProgress(
       pct: score ?? 0,
       completed: score !== null && score >= UNLOCK_PASS_THRESHOLD,
       score,
-      goldCrown: Boolean(up?.goldCrown),
+      goldCrown: hasCrown || Boolean(up?.goldCrown) || score === 100,
     };
   }
 
@@ -389,6 +395,7 @@ export function getMilestoneProgress(
     total,
     pct,
     completed: total > 0 && seen >= total,
+    goldCrown: hasCrown,
   };
 }
 

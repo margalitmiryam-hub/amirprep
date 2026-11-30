@@ -56,11 +56,13 @@ interface AppState {
   completePlacement: (knownWordIds: string[], estimatedLevel: number) => Promise<void>;
   recordUnitTestResult: (params: {
     unitId: string;
+    milestoneId?: string;
     nextUnitId?: string;
     kind: 'pretest' | 'midtest' | 'sc_practice' | 'rs_practice' | 'unlock_exam' | 'test_out';
     scorePct: number;
     knownWordIds?: string[];
   }) => Promise<void>;
+  awardMilestoneCrown: (milestoneId: string) => Promise<void>;
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
   triggerSync: () => Promise<void>;
@@ -288,7 +290,7 @@ export const useAppStore = create<AppState>((set, get) => ({
     scheduleBackgroundSync(get().user?.uid ?? null);
   },
 
-  recordUnitTestResult: async ({ unitId, nextUnitId, kind, scorePct, knownWordIds = [] }) => {
+  recordUnitTestResult: async ({ unitId, milestoneId, nextUnitId, kind, scorePct, knownWordIds = [] }) => {
     const now = Date.now();
     const prevProfile = get().profile;
     const prevMap = { ...(prevProfile.unitProgress ?? {}) };
@@ -321,7 +323,6 @@ export const useAppStore = create<AppState>((set, get) => ({
 
     prevMap[unitId] = nextUnitProg;
 
-    // Smart auto-unlock next unit when scoring >= 85% on Pre-Test or Unlock Exam
     if (nextUnitId && scorePct >= 85 && (kind === 'unlock_exam' || kind === 'pretest')) {
       const nextExisting = prevMap[nextUnitId] ?? {
         unitId: nextUnitId,
@@ -335,10 +336,16 @@ export const useAppStore = create<AppState>((set, get) => ({
       prevMap[nextUnitId] = { ...nextExisting, unlocked: true, updatedAt: now };
     }
 
+    const crowned = new Set(prevProfile.crownedMilestones ?? []);
+    if (milestoneId && scorePct >= 100) {
+      crowned.add(milestoneId);
+    }
+
     const masteredCards = knownWordIds.map((id) => createMasteredCard(id, now));
     const nextProfile: UserProfile = {
       ...prevProfile,
       unitProgress: prevMap,
+      crownedMilestones: Array.from(crowned),
       updatedAt: now,
     };
 
@@ -353,6 +360,13 @@ export const useAppStore = create<AppState>((set, get) => ({
     for (const c of masteredCards) updatedCards[c.wordId] = c;
     set({ cards: updatedCards, profile: nextProfile });
     scheduleBackgroundSync(get().user?.uid ?? null);
+  },
+
+  awardMilestoneCrown: async (milestoneId) => {
+    const prev = get().profile;
+    const existing = prev.crownedMilestones ?? [];
+    if (existing.includes(milestoneId)) return;
+    await get().updateProfile({ crownedMilestones: [...existing, milestoneId] });
   },
 
   signIn: async () => {

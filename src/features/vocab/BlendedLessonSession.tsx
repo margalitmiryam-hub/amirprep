@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { CheckCircle2, Flag, Sparkles, Star, Volume2 } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { CheckCircle2, Crown, Flag, Sparkles, Star, Volume2 } from 'lucide-react';
 import { cardStatus } from '../../engines/srs';
 import { t, type TranslationKey } from '../../i18n/translations';
 import { speakEnglish } from '../../services/tts';
@@ -42,11 +42,9 @@ function buildBlendedSteps(words: Word[], pool: Word[]): BlendedStep[] {
 
   for (let r = 0; r < totalRounds; r++) {
     const batch = words.slice(r * BATCH_SIZE, (r + 1) * BATCH_SIZE);
-    // 1. Teach each word in the batch as a flashcard
     for (const w of batch) {
       steps.push({ phase: 'card', word: w, round: r + 1, totalRounds });
     }
-    // 2. Immediately quiz the learner on the exact same batch (4-option multiple choice)
     batch.forEach((w, idx) => {
       const { options, correctIndex } = buildOptions(w, pool, r * 10 + idx + 1);
       steps.push({
@@ -63,13 +61,14 @@ function buildBlendedSteps(words: Word[], pool: Word[]): BlendedStep[] {
 }
 
 interface BlendedLessonSessionProps {
+  milestoneId?: string;
   wordIds: string[];
   sessionTitle: string;
   onExit: () => void;
 }
 
-export function BlendedLessonSession({ wordIds, sessionTitle, onExit }: BlendedLessonSessionProps) {
-  const { profile, cards, allWords, recordReview, toggleMyWord, flagItem } = useAppStore();
+export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExit }: BlendedLessonSessionProps) {
+  const { profile, cards, allWords, recordReview, toggleMyWord, flagItem, awardMilestoneCrown } = useAppStore();
   const lang = profile.lang;
 
   const { lessonWords, skippedCount } = useMemo(() => {
@@ -95,18 +94,29 @@ export function BlendedLessonSession({ wordIds, sessionTitle, onExit }: BlendedL
   const [flagNote, setFlagNote] = useState('');
 
   const current = steps[stepIdx];
+  const isFinished = !current;
+  const finalPct = quizTotal > 0 ? Math.round((quizCorrect / quizTotal) * 100) : 100;
+
+  useEffect(() => {
+    if (isFinished && milestoneId && finalPct === 100) {
+      void awardMilestoneCrown(milestoneId);
+    }
+  }, [isFinished, milestoneId, finalPct, awardMilestoneCrown]);
 
   if (!current) {
-    const pct = quizTotal > 0 ? Math.round((quizCorrect / quizTotal) * 100) : 100;
     return (
       <div className="card" style={{ textAlign: 'center', padding: '28px 18px', display: 'flex', flexDirection: 'column', gap: 12 }}>
-        <CheckCircle2 size={48} color="var(--green)" style={{ margin: '0 auto' }} />
+        {finalPct === 100 ? (
+          <Crown size={50} color="var(--amber)" style={{ margin: '0 auto' }} />
+        ) : (
+          <CheckCircle2 size={48} color="var(--green)" style={{ margin: '0 auto' }} />
+        )}
         <h2 style={{ margin: 0 }}>{t(lang, 'sessionComplete')}</h2>
         <p className="muted" style={{ margin: 0 }}>
           {t(lang, 'quizCompleteBody', {
             correct: quizCorrect,
             total: quizTotal,
-            pct,
+            pct: finalPct,
             xp: xpTotal,
           })}
         </p>

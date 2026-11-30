@@ -75,6 +75,7 @@ export function VocabHub({
         return (
           <BlendedLessonSession
             key={`blended-${m.id}`}
+            milestoneId={m.id}
             wordIds={m.wordIds}
             sessionTitle={title}
             onExit={() => {
@@ -93,7 +94,7 @@ export function VocabHub({
             mode="roadmap"
             title={title}
             onComplete={(scorePct) => {
-              void recordUnitTestResult({ unitId: m.unitId, kind: 'sc_practice', scorePct });
+              void recordUnitTestResult({ unitId: m.unitId, milestoneId: m.id, kind: 'sc_practice', scorePct });
             }}
             onExit={() => {
               onClearTask();
@@ -111,7 +112,7 @@ export function VocabHub({
             mode="roadmap"
             title={title}
             onComplete={(scorePct) => {
-              void recordUnitTestResult({ unitId: m.unitId, kind: 'rs_practice', scorePct });
+              void recordUnitTestResult({ unitId: m.unitId, milestoneId: m.id, kind: 'rs_practice', scorePct });
             }}
             onExit={() => {
               onClearTask();
@@ -125,6 +126,7 @@ export function VocabHub({
         <UnitTestSession
           key={`test-${m.id}`}
           unitId={m.unitId}
+          milestoneId={m.id}
           nextUnitId={activeTask.nextUnitId}
           kind={m.kind as UnitTestKind}
           title={title}

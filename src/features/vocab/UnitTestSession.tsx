@@ -10,6 +10,7 @@ export type UnitTestKind = 'pretest' | 'midtest' | 'unlock_exam' | 'test_out';
 
 interface UnitTestSessionProps {
   unitId: string;
+  milestoneId?: string;
   nextUnitId?: string;
   kind: UnitTestKind;
   title: string;
@@ -47,6 +48,7 @@ function buildQuestions(words: Word[], pool: Word[]): TestQuestion[] {
 
 export function UnitTestSession({
   unitId,
+  milestoneId,
   nextUnitId,
   kind,
   title,
@@ -75,6 +77,7 @@ export function UnitTestSession({
     const scorePct = questions.length > 0 ? Math.round((finalCorrectIds.length / questions.length) * 100) : 0;
     await recordUnitTestResult({
       unitId,
+      milestoneId,
       nextUnitId,
       kind,
       scorePct,
