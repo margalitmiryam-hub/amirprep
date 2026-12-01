@@ -1,6 +1,6 @@
 import type { Word } from '../types';
 
-const GENERIC_TAGS = new Set(['academic', 'general', 'common', 'custom']);
+const CONNECTOR_SUBCATS = ['contrast', 'concession', 'cause', 'effect', 'addition', 'emphasis', 'example', 'condition', 'time', 'sequence'];
 
 function isSynonymOf(a: Word, b: Word): boolean {
   const aEn = a.en.trim().toLowerCase();
@@ -10,14 +10,8 @@ function isSynonymOf(a: Word, b: Word): boolean {
   return false;
 }
 
-function sharesSpecificTag(a: Word, b: Word): boolean {
-  const aSpecific = a.tags.filter((t) => !GENERIC_TAGS.has(t));
-  if (aSpecific.length === 0) return false;
-  return aSpecific.some((t) => b.tags.includes(t));
-}
-
-function sharesAnyTag(a: Word, b: Word): boolean {
-  return a.tags.some((t) => b.tags.includes(t));
+function getConnectorSubcats(w: Word): string[] {
+  return w.tags.filter((t) => CONNECTOR_SUBCATS.includes(t));
 }
 
 function deterministicPick(
@@ -50,9 +44,12 @@ function deterministicPick(
 }
 
 /**
- * Builds 4 multiple-choice Hebrew options for `target` where distractors match
- * the same part of speech and topic/tag whenever possible, preventing
- * giveaways where only 1 option matches the lesson's category.
+ * Builds 4 Amirnet-authentic Hebrew multiple-choice options for `target`:
+ * - Always matches Part of Speech (no verb giveaways on connector questions) and excludes synonyms.
+ * - For connectors: mixes 2 connectors from OTHER logical categories (e.g. contrast/cause/time)
+ *   + 1 from the same lesson/category — mirroring real Amirnet Sentence Completion.
+ * - For verbs/nouns/adjectives: mixes 1 from the current lesson + 2 from other topics
+ *   of the same POS so meanings stay distinct and fair.
  */
 export function buildWordOptions(
   target: Word,
@@ -66,42 +63,56 @@ export function buildWordOptions(
   const eligible = pool.filter(
     (w) => w.id !== target.id && w.he !== target.he && !isSynonymOf(target, w),
   );
+  const samePosAll = eligible.filter((w) => w.pos === target.pos);
 
-  // Tier 0 (if inside a specific lesson): other words from the same lesson with same POS
-  if (lessonWords && lessonWords.length >= 4) {
-    const lessonSamePos = lessonWords.filter(
-      (w) => w.id !== target.id && w.pos === target.pos && !isSynonymOf(target, w),
+  if (target.pos === 'conn') {
+    const targetSubcats = new Set(getConnectorSubcats(target));
+    const otherCatConnectors = samePosAll.filter((w) => {
+      const subs = getConnectorSubcats(w);
+      return subs.length > 0 && !subs.some((s) => targetSubcats.has(s));
+    });
+    const sameCatConnectors = samePosAll.filter((w) =>
+      getConnectorSubcats(w).some((s) => targetSubcats.has(s)),
     );
-    distractors.push(...deterministicPick(lessonSamePos, 2, target, existingHe, seed));
+
+    // 2 connectors from other logical directions + 1 from same category/lesson
+    distractors.push(...deterministicPick(otherCatConnectors, 2, target, existingHe, seed));
+    if (distractors.length < 3) {
+      const lessonSamePos = (lessonWords ?? []).filter(
+        (w) => w.id !== target.id && w.pos === 'conn' && !isSynonymOf(target, w),
+      );
+      distractors.push(...deterministicPick(lessonSamePos.length ? lessonSamePos : sameCatConnectors, 1, target, existingHe, seed + 1));
+    }
+  } else {
+    const lessonIdSet = new Set((lessonWords ?? []).map((w) => w.id));
+    // 1 distractor from the same lesson (same POS)
+    if (lessonWords && lessonWords.length >= 4) {
+      const lessonSamePos = lessonWords.filter(
+        (w) => w.id !== target.id && w.pos === target.pos && !isSynonymOf(target, w),
+      );
+      distractors.push(...deterministicPick(lessonSamePos, 1, target, existingHe, seed));
+    }
+    // 2 distractors of the same POS from other topics/lessons (same level preferred)
+    if (distractors.length < 3) {
+      const otherTopicSameLevel = samePosAll.filter(
+        (w) => !lessonIdSet.has(w.id) && w.level === target.level,
+      );
+      distractors.push(...deterministicPick(otherTopicSameLevel, 3 - distractors.length, target, existingHe, seed + 2));
+    }
   }
 
-  // Tier 1: Same POS + shares a specific topic tag (e.g., contrast, condition, psychology, science)
+  // Fill any remaining slots with same POS (any level)
   if (distractors.length < 3) {
-    const tier1 = eligible.filter((w) => w.pos === target.pos && sharesSpecificTag(target, w));
-    distractors.push(...deterministicPick(tier1, 3 - distractors.length, target, existingHe, seed + 1));
+    distractors.push(...deterministicPick(samePosAll, 3 - distractors.length, target, existingHe, seed + 3));
   }
 
-  // Tier 2: Same POS + same difficulty level (or shares any tag)
+  // Fallback: same level (any POS)
   if (distractors.length < 3) {
-    const tier2 = eligible.filter(
-      (w) => w.pos === target.pos && (w.level === target.level || sharesAnyTag(target, w)),
-    );
-    distractors.push(...deterministicPick(tier2, 3 - distractors.length, target, existingHe, seed + 2));
+    const sameLevel = eligible.filter((w) => w.level === target.level);
+    distractors.push(...deterministicPick(sameLevel, 3 - distractors.length, target, existingHe, seed + 4));
   }
 
-  // Tier 3: Same POS (any level)
-  if (distractors.length < 3) {
-    const tier3 = eligible.filter((w) => w.pos === target.pos);
-    distractors.push(...deterministicPick(tier3, 3 - distractors.length, target, existingHe, seed + 3));
-  }
-
-  // Tier 4: Fallback to same level (any POS)
-  if (distractors.length < 3) {
-    const tier4 = eligible.filter((w) => w.level === target.level);
-    distractors.push(...deterministicPick(tier4, 3 - distractors.length, target, existingHe, seed + 4));
-  }
-
-  // Tier 5: Final fallback to any word in pool
+  // Final fallback: any word in pool
   if (distractors.length < 3) {
     distractors.push(...deterministicPick(eligible, 3 - distractors.length, target, existingHe, seed + 5));
   }
