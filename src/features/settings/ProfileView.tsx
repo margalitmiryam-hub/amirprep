@@ -1,20 +1,25 @@
 import { useRef, useState } from 'react';
 import {
   Bug,
+  ChevronDown,
+  ChevronUp,
   Cloud,
   CloudOff,
   Download,
   ExternalLink,
   ImagePlus,
   KeyRound,
+  Lock,
   LogIn,
   LogOut,
   RefreshCw,
   Send,
+  Share2,
   Trash2,
   Upload,
 } from 'lucide-react';
 import { t } from '../../i18n/translations';
+import { decryptJson, encryptJson, isEncryptedEnvelope } from '../../services/crypto';
 import { saveFirebaseConfig, type FirebaseWebConfig } from '../../services/firebase';
 import {
   buildBugIssueUrl,
@@ -53,6 +58,8 @@ export function ProfileView() {
   const fileInputRef = useRef<HTMLInputElement | null>(null);
   const screenshotInputRef = useRef<HTMLInputElement | null>(null);
   const [statusMsg, setStatusMsg] = useState<string | null>(null);
+  const [backupPassphrase, setBackupPassphrase] = useState('');
+  const [showAdvanced, setShowAdvanced] = useState(false);
   const [fbModalOpen, setFbModalOpen] = useState(false);
   const [fbJson, setFbJson] = useState('');
   const [authErr, setAuthErr] = useState<string | null>(null);
@@ -78,25 +85,87 @@ export function ProfileView() {
 
   const handleExport = async () => {
     const payload = await exportBackup();
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    const pass = backupPassphrase.trim();
+    let outObj: unknown = payload;
+    let suffix = '';
+    if (pass.length > 0) {
+      if (pass.length < 4) {
+        setStatusMsg(t(lang, 'encryptPassphrasePlaceholder'));
+        setTimeout(() => setStatusMsg(null), 3000);
+        return;
+      }
+      outObj = await encryptJson(payload, pass);
+      suffix = '-encrypted';
+    }
+    const blob = new Blob([JSON.stringify(outObj, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `amirprep-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `amirprep-backup${suffix}-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
+    if (pass) setBackupPassphrase('');
   };
 
   const handleImport = async (file: File) => {
     try {
       const text = await file.text();
-      const parsed = JSON.parse(text) as BackupPayload;
-      await importBackup(parsed);
+      const parsed: unknown = JSON.parse(text);
+      let payload: BackupPayload;
+      if (isEncryptedEnvelope(parsed)) {
+        const pass = window.prompt(t(lang, 'enterDecryptPassphrase'));
+        if (!pass) return;
+        try {
+          payload = await decryptJson<BackupPayload>(parsed, pass);
+        } catch {
+          setStatusMsg(t(lang, 'decryptFailed'));
+          setTimeout(() => setStatusMsg(null), 4000);
+          return;
+        }
+      } else {
+        payload = parsed as BackupPayload;
+      }
+      await importBackup(payload);
       setStatusMsg(t(lang, 'backupImported'));
     } catch {
       setStatusMsg(t(lang, 'backupError'));
     }
     setTimeout(() => setStatusMsg(null), 3000);
+  };
+
+  const handleShareBug = async () => {
+    const reportText = [
+      `AmirPrep [${bugKind.toUpperCase()}]: ${bugTitle.trim() || '(no title)'}`,
+      bugDetails.trim(),
+      `---`,
+      `Lang: ${lang} | Theme: ${profile.theme} | Screen: ${window.innerWidth}x${window.innerHeight}`,
+    ]
+      .filter(Boolean)
+      .join('\n');
+
+    if (typeof navigator !== 'undefined' && navigator.share) {
+      try {
+        await navigator.share({ title: `AmirPrep ${bugKind}`, text: reportText });
+        setBugModalOpen(false);
+        return;
+      } catch {
+        // User canceled or share unavailable -> fallback to clipboard
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(reportText);
+      flashFeedback(t(lang, 'shareReportCopied'));
+      setBugModalOpen(false);
+    } catch {
+      window.open(`mailto:?subject=${encodeURIComponent(`AmirPrep ${bugKind}`)}&body=${encodeURIComponent(reportText)}`);
+    }
+  };
+
+  const handleSafeSignOut = async () => {
+    await signOut();
+    if (window.confirm(t(lang, 'signOutClearPrompt'))) {
+      await resetAll();
+    }
   };
 
   const handleSaveFirebase = () => {
@@ -350,23 +419,6 @@ export function ProfileView() {
             <Bug size={16} />
             {t(lang, 'reportBugBtn')}
           </button>
-          {ghToken ? (
-            <button
-              type="button"
-              className="btn btn-secondary"
-              onClick={() => {
-                saveGitHubToken(null);
-                setGhToken(null);
-              }}
-            >
-              {t(lang, 'disconnect')}
-            </button>
-          ) : (
-            <button type="button" className="btn btn-secondary" onClick={() => setGhModalOpen(true)}>
-              <KeyRound size={15} />
-              {t(lang, 'connectGhBtn')}
-            </button>
-          )}
         </div>
       </section>
 
@@ -400,38 +452,38 @@ export function ProfileView() {
         </section>
       )}
 
-      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-          <strong>{t(lang, 'cloudSyncTitle')}</strong>
-          {user ? <Cloud size={18} color="var(--green)" /> : <CloudOff size={18} color="var(--text-muted)" />}
-        </div>
+      {firebaseReady && (
+        <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+            <strong>{t(lang, 'cloudSyncTitle')}</strong>
+            {user ? <Cloud size={18} color="var(--green)" /> : <CloudOff size={18} color="var(--text-muted)" />}
+          </div>
 
-        <div className="muted" style={{ fontSize: '0.86rem' }}>
-          {user ? (
-            <>
-              {t(lang, 'syncConnected')} <span className="en-text">{user.email}</span> ·{' '}
-              {syncStatus === 'syncing'
-                ? t(lang, 'syncStatusSyncing')
-                : syncStatus === 'error'
-                  ? t(lang, 'syncStatusError')
-                  : t(lang, 'syncStatusSynced')}
-            </>
-          ) : (
-            t(lang, 'syncStatusLocal')
-          )}
-        </div>
+          <div className="muted" style={{ fontSize: '0.86rem' }}>
+            {user ? (
+              <>
+                {t(lang, 'syncConnected')} <span className="en-text">{user.email}</span> ·{' '}
+                {syncStatus === 'syncing'
+                  ? t(lang, 'syncStatusSyncing')
+                  : syncStatus === 'error'
+                    ? t(lang, 'syncStatusError')
+                    : t(lang, 'syncStatusSynced')}
+              </>
+            ) : (
+              t(lang, 'syncStatusLocal')
+            )}
+          </div>
 
-        {authErr && <div style={{ color: 'var(--red)', fontSize: '0.84rem' }}>{authErr}</div>}
+          {authErr && <div style={{ color: 'var(--red)', fontSize: '0.84rem' }}>{authErr}</div>}
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-          {firebaseReady ? (
-            user ? (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {user ? (
               <>
                 <button type="button" className="btn btn-secondary" onClick={() => void triggerSync()}>
                   <RefreshCw size={16} />
                   {t(lang, 'syncNow')}
                 </button>
-                <button type="button" className="btn btn-secondary" onClick={() => void signOut()}>
+                <button type="button" className="btn btn-secondary" onClick={() => void handleSafeSignOut()}>
                   <LogOut size={16} />
                   {t(lang, 'signOut')}
                 </button>
@@ -441,18 +493,26 @@ export function ProfileView() {
                 <LogIn size={16} />
                 {t(lang, 'signInGoogle')}
               </button>
-            )
-          ) : (
-            <button type="button" className="btn btn-secondary" onClick={() => setFbModalOpen(true)}>
-              <Cloud size={16} />
-              {t(lang, 'configureFirebase')}
-            </button>
-          )}
-        </div>
-      </section>
+            )}
+          </div>
+        </section>
+      )}
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        <strong>{t(lang, 'backupTitle')}</strong>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <strong>{t(lang, 'backupTitle')}</strong>
+          <Lock size={16} color="var(--primary)" />
+        </div>
+        <input
+          type="password"
+          className="field-input"
+          placeholder={t(lang, 'encryptPassphrasePlaceholder')}
+          value={backupPassphrase}
+          onChange={(e) => setBackupPassphrase(e.target.value)}
+        />
+        <div className="muted" style={{ fontSize: '0.78rem', marginTop: -4 }}>
+          {t(lang, 'encryptBackupHint')}
+        </div>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
           <button type="button" className="btn btn-secondary" onClick={() => void handleExport()}>
             <Download size={16} />
@@ -478,6 +538,59 @@ export function ProfileView() {
           />
         </div>
         {statusMsg && <div style={{ fontSize: '0.86rem', color: 'var(--primary)' }}>{statusMsg}</div>}
+      </section>
+
+      {/* Collapsed Advanced / Developer Settings */}
+      <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        <button
+          type="button"
+          onClick={() => setShowAdvanced((s) => !s)}
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            background: 'none',
+            border: 'none',
+            padding: 0,
+            color: 'var(--text)',
+            fontWeight: 700,
+            fontSize: '0.9rem',
+            cursor: 'pointer',
+          }}
+        >
+          <span>{t(lang, 'advancedDevToggle')}</span>
+          {showAdvanced ? <ChevronUp size={18} /> : <ChevronDown size={18} />}
+        </button>
+
+        {showAdvanced && (
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, paddingTop: 4 }}>
+            {ghToken ? (
+              <button
+                type="button"
+                className="btn btn-secondary"
+                onClick={() => {
+                  saveGitHubToken(null);
+                  setGhToken(null);
+                }}
+              >
+                <KeyRound size={15} />
+                {t(lang, 'disconnect')} (GitHub)
+              </button>
+            ) : (
+              <button type="button" className="btn btn-secondary" onClick={() => setGhModalOpen(true)}>
+                <KeyRound size={15} />
+                {t(lang, 'connectGhBtn')}
+              </button>
+            )}
+
+            {!firebaseReady && (
+              <button type="button" className="btn btn-secondary" onClick={() => setFbModalOpen(true)}>
+                <Cloud size={15} />
+                {t(lang, 'configureFirebase')}
+              </button>
+            )}
+          </div>
+        )}
       </section>
 
       <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
@@ -601,7 +714,7 @@ export function ProfileView() {
                 {t(lang, 'attachScreenshot')}
               </button>
             )}
-            <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end' }}>
+            <div style={{ display: 'flex', gap: 8, justifyContent: 'flex-end', flexWrap: 'wrap' }}>
               <button
                 type="button"
                 className="btn btn-secondary"
@@ -609,6 +722,15 @@ export function ProfileView() {
                 onClick={() => setBugModalOpen(false)}
               >
                 {t(lang, 'cancel')}
+              </button>
+              <button
+                type="button"
+                className="btn btn-secondary"
+                disabled={bugSubmitting}
+                onClick={() => void handleShareBug()}
+              >
+                <Share2 size={15} />
+                {t(lang, 'shareReportBtn')}
               </button>
               <button
                 type="button"
