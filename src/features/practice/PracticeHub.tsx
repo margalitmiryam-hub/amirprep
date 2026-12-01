@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react';
-import { Award, BookOpen, Lightbulb, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
+import { Award, BookOpen, FileText, Headphones, Lightbulb, PenLine, Puzzle, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
 import {
   ALL_QUESTIONS,
   getPassageQuestions,
+  GRAMMAR_QUESTIONS,
+  LISTEN_QUESTIONS,
   RC_PASSAGES,
   RS_QUESTIONS,
   SC_QUESTIONS,
+  WORDFORM_QUESTIONS,
+  WRITING_PROMPTS,
 } from '../../data/questionBank';
 import { STRATEGY_LESSONS } from '../../data/strategyBank';
 import { db } from '../../db/schema';
@@ -13,8 +17,10 @@ import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
 import type { Question, ReadingPassage } from '../../types';
 import { StrategyLibrary } from '../strategies/StrategyLibrary';
+import { ListeningSession } from './ListeningSession';
 import { MockExamSession } from './MockExamSession';
 import { PracticeSession, type PracticeRunMode } from './PracticeSession';
+import { WritingPracticeSession } from './WritingPracticeSession';
 
 interface ActiveDrill {
   questions: Question[];
@@ -52,6 +58,7 @@ export function PracticeHub() {
   const [activeDrill, setActiveDrill] = useState<ActiveDrill | null>(null);
   const [showStrategies, setShowStrategies] = useState(false);
   const [activeMock, setActiveMock] = useState<'full' | 'mini' | null>(null);
+  const [activePilot, setActivePilot] = useState<'listening' | 'writing' | null>(null);
   const [mistakeIds, setMistakeIds] = useState<string[]>([]);
   const [seenQIds, setSeenQIds] = useState<Set<string>>(new Set());
   const [solvedCount, setSolvedCount] = useState(0);
@@ -76,6 +83,11 @@ export function PracticeHub() {
     setActiveMock(variant);
   };
 
+  const openPilot = (kind: 'listening' | 'writing') => {
+    pushSubState(`pilot-${kind}`);
+    setActivePilot(kind);
+  };
+
   const exitSubView = (fallback: () => void) => {
     const sub = (window.history.state as { amirprepSub?: string } | null)?.amirprepSub;
     if (sub) {
@@ -92,22 +104,32 @@ export function PracticeHub() {
         setShowStrategies(true);
         setActiveDrill(null);
         setActiveMock(null);
+        setActivePilot(null);
         return;
       }
       if (sub === 'practice-drill') {
         setShowStrategies(false);
         setActiveMock(null);
+        setActivePilot(null);
         return;
       }
       if (sub === 'mock-full' || sub === 'mock-mini') {
         setShowStrategies(false);
         setActiveDrill(null);
+        setActivePilot(null);
+        return;
+      }
+      if (sub === 'pilot-listening' || sub === 'pilot-writing') {
+        setShowStrategies(false);
+        setActiveDrill(null);
+        setActiveMock(null);
         return;
       }
       // Back to main Practice tab
       setActiveMock(null);
       setActiveDrill(null);
       setShowStrategies(false);
+      setActivePilot(null);
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -122,7 +144,15 @@ export function PracticeHub() {
 
   useEffect(() => {
     void loadStats();
-  }, [activeDrill, activeMock]);
+  }, [activeDrill, activeMock, activePilot]);
+
+  if (activePilot === 'listening') {
+    return <ListeningSession onExit={() => exitSubView(() => setActivePilot(null))} />;
+  }
+
+  if (activePilot === 'writing') {
+    return <WritingPracticeSession onExit={() => exitSubView(() => setActivePilot(null))} />;
+  }
 
   if (activeMock) {
     return <MockExamSession variant={activeMock} onExit={() => exitSubView(() => setActiveMock(null))} />;
@@ -393,6 +423,96 @@ export function PracticeHub() {
             <span className="pill">{mistakeQuestions.length}</span>
           </button>
         )}
+      </section>
+
+      <h2 style={{ margin: '4px 0 0', fontSize: '0.98rem', fontWeight: 700 }}>
+        {t(lang, 'pilotSectionHeader')}
+      </h2>
+
+      <section className="action-stack">
+        <button
+          id="btn-pilot-listening"
+          type="button"
+          className="action-card"
+          onClick={() => openPilot('listening')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--blue-soft)', color: 'var(--blue)' }}>
+              <Headphones size={20} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'pilotListeningTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'pilotListeningDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">{LISTEN_QUESTIONS.length} Q</span>
+        </button>
+
+        <button
+          id="btn-pilot-grammar"
+          type="button"
+          className="action-card"
+          onClick={() =>
+            startDrill({
+              questions: pickFreshQuestions(GRAMMAR_QUESTIONS, 8, seenQIds),
+              mode: 'learn',
+              title: t(lang, 'pilotGrammarTitle'),
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--primary-soft)', color: 'var(--primary)' }}>
+              <FileText size={20} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'pilotGrammarTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'pilotGrammarDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">{GRAMMAR_QUESTIONS.length} Q</span>
+        </button>
+
+        <button
+          id="btn-pilot-wordform"
+          type="button"
+          className="action-card"
+          onClick={() =>
+            startDrill({
+              questions: pickFreshQuestions(WORDFORM_QUESTIONS, 8, seenQIds),
+              mode: 'learn',
+              title: t(lang, 'pilotWordFormTitle'),
+            })
+          }
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--green-soft)', color: 'var(--green)' }}>
+              <Puzzle size={20} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'pilotWordFormTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'pilotWordFormDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">{WORDFORM_QUESTIONS.length} Q</span>
+        </button>
+
+        <button
+          id="btn-pilot-writing"
+          type="button"
+          className="action-card"
+          onClick={() => openPilot('writing')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+              <PenLine size={20} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'pilotWritingTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'pilotWritingDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">{WRITING_PROMPTS.length}</span>
+        </button>
       </section>
     </div>
   );

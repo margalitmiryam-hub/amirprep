@@ -189,5 +189,15 @@ export interface MockExamResult {
   sections: MockExamSectionSummary[];
 }
 
+export interface WritingPrompt {
+  id: string;
+  topic: string;
+  promptEn: string;
+  promptHe: string;
+  connectors: string[];
+  modelAnswer: string;
+}
+
+
 
 

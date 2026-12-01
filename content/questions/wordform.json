@@ -1,0 +1,282 @@
+[
+  {
+    "id": "wf_001",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "The study found a ____ (SIGNIFY) improvement in reading speed after six weeks of daily practice.",
+    "options": ["significance", "significant", "significantly", "signify"],
+    "answer": 1,
+    "explanation": {
+      "he": "לפני שם העצם improvement דרוש שם תואר (adjective): significant (משמעותי).",
+      "en": "Before the noun 'improvement', an adjective is required: 'significant'."
+    },
+    "skill": ["word-formation", "adjective"]
+  },
+  {
+    "id": "wf_002",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "Consistent effort and ____ (PERSIST) are often better predictors of academic success than raw talent.",
+    "options": ["persistent", "persistently", "persistence", "persisted"],
+    "answer": 2,
+    "explanation": {
+      "he": "במקביל לשם העצם effort ('מאמץ ו...'), נדרש שם עצם: persistence (התמדה).",
+      "en": "Parallel to the noun 'effort', a noun is needed: 'persistence'."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_003",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "The new software can ____ (ACCURATE) measure reaction times down to a single millisecond.",
+    "options": ["accurate", "accuracy", "accurately", "inaccurate"],
+    "answer": 2,
+    "explanation": {
+      "he": "כאן מתארים את הפועל measure ('למדוד במדויק'), ולכן דרוש תואר הפועל (adverb): accurately.",
+      "en": "To modify the verb 'measure', we need the adverb 'accurately'."
+    },
+    "skill": ["word-formation", "adverb"]
+  },
+  {
+    "id": "wf_004",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "Because the instructions were unclear, several participants expressed ____ (CONFUSE) during the task.",
+    "options": ["confuse", "confusing", "confused", "confusion"],
+    "answer": 3,
+    "explanation": {
+      "he": "אחרי הפועל expressed ('הביעו...') דרוש שם עצם: confusion (בלבול).",
+      "en": "The verb 'expressed' requires a noun object: 'confusion'."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_005",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 2,
+    "stem": "Critics questioned the ____ (RELY) of self-reported surveys, since people often misremember past habits.",
+    "options": ["rely", "reliable", "reliably", "reliability"],
+    "answer": 3,
+    "explanation": {
+      "he": "אחרי 'the' ולפני 'of' נדרש שם עצם: reliability (מהימנות).",
+      "en": "Between 'the' and 'of', a noun is required: 'reliability'."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_006",
+    "type": "WORDFORM",
+    "unitId": "unit_2_level1",
+    "difficulty": 2,
+    "stem": "The committee reached a ____ (DECIDE) conclusion after reviewing all three clinical reports.",
+    "options": ["decision", "decisive", "decisively", "decide"],
+    "answer": 1,
+    "explanation": {
+      "he": "לפני שם העצם conclusion נדרש שם תואר: decisive (נחרץ / מכריע).",
+      "en": "Before the noun 'conclusion', the adjective 'decisive' is required."
+    },
+    "skill": ["word-formation", "adjective"]
+  },
+  {
+    "id": "wf_007",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "To ____ (SIMPLE) the complex data for readers, the author added two clear summary charts.",
+    "options": ["simple", "simplicity", "simplify", "simply"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי 'To' (במובן של 'כדי ל...') נדרש פועל בצורת בסיס: simplify (לפשט).",
+      "en": "After 'To' (infinitive of purpose), a verb is required: 'simplify'."
+    },
+    "skill": ["word-formation", "verb"]
+  },
+  {
+    "id": "wf_008",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Researchers observed wide ____ (VARY) in how quickly children acquired a second language.",
+    "options": ["vary", "various", "variation", "variably"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי שם התואר wide ('רחבה') נדרש שם עצם: variation (שונות / מגוון).",
+      "en": "After the adjective 'wide', a noun is required: 'variation'."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_009",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Although the theory seemed ____ (PLAUSIBLE) at first, new evidence eventually overturned it.",
+    "options": ["plausibility", "plausible", "plausibly", "implausibility"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי פועל הקישור seemed ('נראתה...') נדרש שם תואר: plausible (סבירה / מתקבלת על הדעת).",
+      "en": "After the linking verb 'seemed', an adjective is required: 'plausible'."
+    },
+    "skill": ["word-formation", "adjective"]
+  },
+  {
+    "id": "wf_010",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Exposure to chronic noise can ____ (ADVERSE) affect children's reading comprehension at school.",
+    "options": ["adverse", "adversity", "adversely", "adversary"],
+    "answer": 2,
+    "explanation": {
+      "he": "לפני הפועל affect ('להשפיע לרעה') נדרש תואר הפועל: adversely.",
+      "en": "Before the verb 'affect', an adverb is required: 'adversely'."
+    },
+    "skill": ["word-formation", "adverb"]
+  },
+  {
+    "id": "wf_011",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "The museum's restoration project aims to ____ (STRONG) the fragile stone arches against earthquakes.",
+    "options": ["strong", "strength", "strengthen", "strongly"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי 'aims to' נדרש פועל בצורת בסיס: strengthen (לחזק).",
+      "en": "After 'aims to', a verb is required: 'strengthen'."
+    },
+    "skill": ["word-formation", "verb"]
+  },
+  {
+    "id": "wf_012",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Her ____ (INTERPRET) of the historical letters shed fresh light on nineteenth-century medicine.",
+    "options": ["interpret", "interpretive", "interpretation", "interpreted"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי כינוי השייכות Her נדרש שם עצם: interpretation (פרשנות).",
+      "en": "After the possessive 'Her', a noun is required: 'interpretation'."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_013",
+    "type": "WORDFORM",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Without proper sleep, even simple decision-making tasks become ____ (NOTICE) harder.",
+    "options": ["notice", "noticeable", "noticeably", "unnoticed"],
+    "answer": 2,
+    "explanation": {
+      "he": "לפני שם התואר בהשוואה harder נדרש תואר הפועל: noticeably (באופן ניכר).",
+      "en": "Before the comparative adjective 'harder', an adverb is required: 'noticeably'."
+    },
+    "skill": ["word-formation", "adverb"]
+  },
+  {
+    "id": "wf_014",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The study was praised for its ____ (RIGOR) methodology and transparent statistical analysis.",
+    "options": ["rigor", "rigorous", "rigorously", "rigors"],
+    "answer": 1,
+    "explanation": {
+      "he": "לפני שם העצם methodology נדרש שם תואר: rigorous (קפדנית / מדוקדקת).",
+      "en": "Before the noun 'methodology', the adjective 'rigorous' is required."
+    },
+    "skill": ["word-formation", "adjective"]
+  },
+  {
+    "id": "wf_015",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "Because the sample size was tiny, the author acknowledged that the findings were ____ (CONCLUDE).",
+    "options": ["conclusive", "inconclusive", "conclusion", "conclusively"],
+    "answer": 1,
+    "explanation": {
+      "he": "המדגם היה זעיר ('tiny'), ולכן הממצאים היו 'לא חד-משמעיים' — דרוש שם תואר עם תחילית שלילה: inconclusive.",
+      "en": "Because the sample was tiny, the context requires the negative adjective 'inconclusive'."
+    },
+    "skill": ["word-formation", "prefix-negation"]
+  },
+  {
+    "id": "wf_016",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "Public ____ (SKEPTIC) toward the new policy grew after economists warned of hidden costs.",
+    "options": ["skeptic", "skeptical", "skepticism", "skeptically"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי שם התואר Public ('ציבורית') ולפני הפועל grew נדרש שם עצם מופשט: skepticism (ספקנות).",
+      "en": "After the adjective 'Public' as subject of 'grew', the abstract noun 'skepticism' is required."
+    },
+    "skill": ["word-formation", "noun"]
+  },
+  {
+    "id": "wf_017",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The two rival hypotheses are not mutually exclusive; rather, they are ____ (COMPLEMENT).",
+    "options": ["complement", "complementary", "complementarity", "complementing"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי they are נדרש שם תואר המתאר שתי השערות שמשלימות זו את זו: complementary (משלימות).",
+      "en": "After 'they are', the predicate adjective 'complementary' is required."
+    },
+    "skill": ["word-formation", "adjective"]
+  },
+  {
+    "id": "wf_018",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "Chronic underfunding has ____ (SEVERITY) limited the hospital's capacity to conduct clinical research.",
+    "options": ["severe", "severity", "severely", "severed"],
+    "answer": 2,
+    "explanation": {
+      "he": "בין has לבין הפועל limited נדרש תואר הפועל: severely (באופן חמור).",
+      "en": "Modifying the verb 'limited' requires the adverb 'severely'."
+    },
+    "skill": ["word-formation", "adverb"]
+  },
+  {
+    "id": "wf_019",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "New imaging tools allow neuroscientists to ____ (VISUAL) neural activity in real time.",
+    "options": ["visual", "vision", "visualize", "visually"],
+    "answer": 2,
+    "explanation": {
+      "he": "אחרי 'allow neuroscientists to' נדרש פועל בצורת בסיס: visualize (להמחיש / לדמות חזותית).",
+      "en": "After 'allow... to', the verb 'visualize' is required."
+    },
+    "skill": ["word-formation", "verb"]
+  },
+  {
+    "id": "wf_020",
+    "type": "WORDFORM",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The professor warned that citing an ____ (VERIFY) online blog would weaken the literature review.",
+    "options": ["verify", "verified", "unverified", "verification"],
+    "answer": 2,
+    "explanation": {
+      "he": "ההקשר ('הזהירה... יחליש את סקירת הספרות') דורש תואר עם תחילית שלילה: unverified (לא מאומת).",
+      "en": "Context ('warned... weaken') requires the negative adjective 'unverified'."
+    },
+    "skill": ["word-formation", "prefix-negation"]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "gr_001",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "Neither the professor nor the teaching assistants ____ available during the midterm break.",
+    "options": ["was", "were", "is", "has been"],
+    "answer": 1,
+    "explanation": {
+      "he": "במבנה neither...nor הפועל מתאים לשם העצם הקרוב אליו ('the teaching assistants' — רבים), ולכן were.",
+      "en": "With 'neither...nor', the verb agrees with the nearer subject ('the teaching assistants', plural), so 'were' is correct."
+    },
+    "skill": ["subject-verb-agreement"]
+  },
+  {
+    "id": "gr_002",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "The number of psychology students enrolling in online courses ____ steadily over the past five years.",
+    "options": ["have risen", "has risen", "are rising", "were rising"],
+    "answer": 1,
+    "explanation": {
+      "he": "הביטוי 'The number of...' תמיד מקבל פועל ביחיד (has risen), בניגוד ל-'A number of...' שמקבל רבים.",
+      "en": "'The number of...' always takes a singular verb ('has risen'), unlike 'A number of...' which takes a plural verb."
+    },
+    "skill": ["subject-verb-agreement"]
+  },
+  {
+    "id": "gr_003",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 1,
+    "stem": "By the time the longitudinal study ended in 2024, the team ____ data from over 2,000 participants.",
+    "options": ["collects", "has collected", "had collected", "will collect"],
+    "answer": 2,
+    "explanation": {
+      "he": "'By the time + עבר פשוט' דורש Past Perfect (had collected) כדי לציין פעולה שהושלמה לפני נקודת הזמן בעבר.",
+      "en": "'By the time + past simple' requires Past Perfect ('had collected') for an action completed prior to that past point."
+    },
+    "skill": ["tenses"]
+  },
+  {
+    "id": "gr_004",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 2,
+    "stem": "If the researchers ____ a larger control group, their findings would have been far more convincing.",
+    "options": ["included", "had included", "would include", "have included"],
+    "answer": 1,
+    "explanation": {
+      "he": "זהו תנאי שלישי (Third Conditional) על העבר: If + Past Perfect (had included), ... would have + V3.",
+      "en": "Third conditional about an unreal past requires 'If + Past Perfect' ('had included') paired with 'would have been'."
+    },
+    "skill": ["conditionals"]
+  },
+  {
+    "id": "gr_005",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 2,
+    "stem": "The clinical psychologist recommended ____ a brief sleep diary for two weeks before adjusting the therapy.",
+    "options": ["to keep", "keeping", "keep", "kept"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי הפועל recommend (ללא מושא ישיר של אדם) מופיע תמיד פועל ב-gerund (-ing): recommended keeping.",
+      "en": "The verb 'recommend' is followed directly by a gerund (-ing): 'recommended keeping'."
+    },
+    "skill": ["gerund-infinitive"]
+  },
+  {
+    "id": "gr_006",
+    "type": "GRAMMAR",
+    "unitId": "unit_2_level1",
+    "difficulty": 2,
+    "stem": "The journal article, ____ was published last month, challenges a decades-old assumption about working memory.",
+    "options": ["that", "which", "what", "who"],
+    "answer": 1,
+    "explanation": {
+      "he": "פסוקית זיקה לא-מגדירה (בין פסיקים) עבור חפץ/מאמר משתמשת תמיד ב-which ולעולם לא ב-that.",
+      "en": "A non-defining relative clause (set off by commas) for a thing always uses 'which', never 'that'."
+    },
+    "skill": ["relative-clauses"]
+  },
+  {
+    "id": "gr_007",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Not only ____ the new interface reduce errors, but it also shortened training time by half.",
+    "options": ["did", "does", "was", "had"],
+    "answer": 0,
+    "explanation": {
+      "he": "כאשר 'Not only' פותח משפט בעבר, יש היפוך תחבירי (Inversion): Not only did + נושא + פועל בסיס (reduce).",
+      "en": "Starting a past-tense sentence with 'Not only' triggers subject-auxiliary inversion: 'Not only did the new interface reduce...'."
+    },
+    "skill": ["inversion"]
+  },
+  {
+    "id": "gr_008",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Every participant in the memory experiment ____ asked to sign an informed consent form beforehand.",
+    "options": ["were", "was", "are", "have been"],
+    "answer": 1,
+    "explanation": {
+      "he": "'Every + שם עצם ביחיד' (Every participant) תמיד דורש פועל ביחיד: was asked.",
+      "en": "'Every + singular noun' always takes a singular verb: 'was asked'."
+    },
+    "skill": ["subject-verb-agreement"]
+  },
+  {
+    "id": "gr_009",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "The ethics board insisted that each candidate ____ interviewed by two independent reviewers.",
+    "options": ["is", "be", "was", "will be"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי פעלי דרישה כמו insist / recommend / demand that משתמשים ב-Subjunctive — צורת הבסיס של הפועל (be).",
+      "en": "After 'insist that', academic English uses the mandative subjunctive (bare infinitive 'be')."
+    },
+    "skill": ["subjunctive"]
+  },
+  {
+    "id": "gr_010",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Despite ____ exhausted after the long flight, Dr. Cohen delivered an engaging keynote lecture.",
+    "options": ["she was", "being", "to be", "been"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי מילת היחס Despite חייב להופיע שם עצם או פועל ב-ing (being), ולא משפט עם נושא ופועל.",
+      "en": "After the preposition 'Despite', use a noun phrase or gerund ('being'), not a full clause."
+    },
+    "skill": ["connectors-grammar"]
+  },
+  {
+    "id": "gr_011",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "The laboratory equipment ____ calibrated carefully before any brain-imaging scans can begin.",
+    "options": ["must", "must be", "must have", "must being"],
+    "answer": 1,
+    "explanation": {
+      "he": "הציוד עובר כיול (סביל — Passive), ולכן אחרי must נדרש be + V3: must be calibrated.",
+      "en": "Equipment receives the action (passive voice), requiring 'must be + past participle' ('must be calibrated')."
+    },
+    "skill": ["passive-voice"]
+  },
+  {
+    "id": "gr_012",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "Students who study in quiet environments tend to retain information ____ than those distracted by notifications.",
+    "options": ["effective", "more effective", "more effectively", "most effectively"],
+    "answer": 2,
+    "explanation": {
+      "he": "כאן מתארים את הפועל retain (לזכור), ולכן דרוש תואר הפועל בהשוואה (than): more effectively.",
+      "en": "Modifying the verb 'retain' in a comparison ('than') requires the comparative adverb 'more effectively'."
+    },
+    "skill": ["adverbs-comparatives"]
+  },
+  {
+    "id": "gr_013",
+    "type": "GRAMMAR",
+    "unitId": "unit_3_level2",
+    "difficulty": 2,
+    "stem": "The survey revealed that most respondents prefer reading printed books ____ scrolling on a bright screen at night.",
+    "options": ["than", "over than", "to", "from"],
+    "answer": 2,
+    "explanation": {
+      "he": "הצירוף הנכון באנגלית אקדמית הוא prefer X to Y (ולא prefer X than Y).",
+      "en": "The standard academic idiom is 'prefer [gerund] to [gerund]', not 'prefer... than'."
+    },
+    "skill": ["prepositions"]
+  },
+  {
+    "id": "gr_014",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "Scarcely ____ the lecture begun when a sudden power outage darkened the auditorium.",
+    "options": ["has", "had", "did", "was"],
+    "answer": 1,
+    "explanation": {
+      "he": "המבנה הקלאסי הוא Scarcely had + נושא + V3 ... when + עבר פשוט (היפוך תחבירי ב-Past Perfect).",
+      "en": "'Scarcely had [subject] [V3] when [past simple]' uses Past Perfect inversion."
+    },
+    "skill": ["inversion"]
+  },
+  {
+    "id": "gr_015",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The sociologist interviewed thirty families, most of ____ had migrated to the city within the last decade.",
+    "options": ["who", "whom", "which", "them"],
+    "answer": 1,
+    "explanation": {
+      "he": "אחרי מילת יחס (most of) המתייחסת לאנשים (families) משתמשים בכינוי הזיקה whom (לא them כי יש פסיק ללא מילת חיבור).",
+      "en": "After a preposition ('most of') referring to people in a relative clause, use 'whom' (not 'them', which would create a comma splice)."
+    },
+    "skill": ["relative-clauses"]
+  },
+  {
+    "id": "gr_016",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "____ the results of the pilot study are encouraging, further clinical trials are needed before approval.",
+    "options": ["Despite", "While", "Because of", "During"],
+    "answer": 1,
+    "explanation": {
+      "he": "לאחר הרווח מופיע משפט שלם (נושא + פועל: the results ... are encouraging) בניגוד לחלק השני — לכן While (= למרות ש/בעוד ש) מתאימה.",
+      "en": "A full contrasting clause follows the blank, so the conjunction 'While' (= although) fits; 'Despite' and 'During' require noun phrases."
+    },
+    "skill": ["connectors-grammar"]
+  },
+  {
+    "id": "gr_017",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "Had the committee ____ the budget report earlier, the funding shortfall could have been avoided.",
+    "options": ["review", "reviewed", "reviewing", "to review"],
+    "answer": 1,
+    "explanation": {
+      "he": "זהו תנאי שלישי מקוצר ללא If (Had + נושא + V3): Had the committee reviewed (= If the committee had reviewed).",
+      "en": "Inverted third conditional ('Had the committee reviewed...' = 'If the committee had reviewed...') requires the past participle 'reviewed'."
+    },
+    "skill": ["conditionals", "inversion"]
+  },
+  {
+    "id": "gr_018",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "A growing body of evidence ____ that bilingualism may delay the onset of certain cognitive declines.",
+    "options": ["suggest", "suggests", "are suggesting", "have suggested"],
+    "answer": 1,
+    "explanation": {
+      "he": "הנושא התחבירי הוא 'A growing body' (ביחיד — 'גוף הולך וגדל של ראיות'), ולכן הפועל ביחיד: suggests.",
+      "en": "The head noun 'body' is singular ('A growing body of evidence'), so it takes the singular verb 'suggests'."
+    },
+    "skill": ["subject-verb-agreement"]
+  },
+  {
+    "id": "gr_019",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The researcher regretted ____ the raw audio recordings before verifying the final transcript.",
+    "options": ["delete", "to delete", "deleting", "deleted"],
+    "answer": 2,
+    "explanation": {
+      "he": "regret + V-ing מבטא חרטה על פעולה שכבר נעשתה בעבר ('התחרט שמחק'). regret + to V משמש להודעה מצערת בהווה.",
+      "en": "'Regret + gerund' expresses remorse about a past action ('regretted deleting'), whereas 'regret + infinitive' introduces bad news."
+    },
+    "skill": ["gerund-infinitive"]
+  },
+  {
+    "id": "gr_020",
+    "type": "GRAMMAR",
+    "unitId": "unit_4_level3",
+    "difficulty": 3,
+    "stem": "The more frequently a neural pathway is activated, ____ the connection between those neurons becomes.",
+    "options": ["strong", "the stronger", "strongest", "more strong"],
+    "answer": 1,
+    "explanation": {
+      "he": "במבנה הכפול 'The more..., the + תואר בהשוואה...' חייבים לכלול את המילה the: the stronger.",
+      "en": "Double comparatives follow the parallel pattern 'The more..., the [comparative]...': 'the stronger'."
+    },
+    "skill": ["adverbs-comparatives"]
+  }
+]

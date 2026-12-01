@@ -1,0 +1,290 @@
+{
+  "passages": [
+    {
+      "id": "ls_01",
+      "unitId": "unit_2_level1",
+      "title": "Why Spacing Beats Cramming",
+      "topic": "Cognitive Psychology",
+      "difficulty": 1,
+      "paragraphs": [
+        "Good morning, everyone. Today we are looking at one of the most reliable findings in cognitive psychology: the spacing effect. Many university students still rely on cramming—studying for five straight hours the night before an exam. While cramming can produce short-term familiarity, most of that material fades within a few days.",
+        "By contrast, when you spread the same five hours across ten short thirty-minute sessions over two weeks, your brain has to work slightly harder to retrieve the information each time. That mild struggle actually strengthens long-term memory pathways. In short, forgetting a little between sessions is not a sign of failure—it is the exact mechanism that makes spaced repetition work."
+      ]
+    },
+    {
+      "id": "ls_02",
+      "unitId": "unit_3_level2",
+      "title": "The Urban Heat Island Effect",
+      "topic": "Environmental Science",
+      "difficulty": 2,
+      "paragraphs": [
+        "Have you ever noticed that downtown streets feel noticeably hotter at night than nearby rural parks? Climatologists call this the urban heat island effect. Dark asphalt roads and concrete rooftops absorb solar radiation all afternoon and release it slowly after sunset.",
+        "Fortunately, cities are not powerless. Planting street trees provides shade and cools the air through evaporation, while painting rooftops with reflective light-colored coatings can cut indoor cooling costs by up to twenty percent. Even modest green corridors can lower evening neighborhood temperatures by several degrees."
+      ]
+    },
+    {
+      "id": "ls_03",
+      "unitId": "unit_3_level2",
+      "title": "The Bystander Effect Revisited",
+      "topic": "Social Psychology",
+      "difficulty": 2,
+      "paragraphs": [
+        "In classic social psychology textbooks, the bystander effect suggests that the more witnesses are present during an emergency, the less likely any single person is to intervene. Early lab experiments attributed this to diffusion of responsibility—everyone assumes someone else will step in.",
+        "However, a major 2019 video analysis of real-world street conflicts across three countries painted a more optimistic picture. In nine out of ten recorded incidents, at least one bystander intervened to help. Researchers concluded that while crowd size can slow down an individual's reaction, real communities are far more willing to help than laboratory studies once implied."
+      ]
+    },
+    {
+      "id": "ls_04",
+      "unitId": "unit_4_level3",
+      "title": "How Sleep Clears the Brain",
+      "topic": "Neuroscience",
+      "difficulty": 3,
+      "paragraphs": [
+        "For decades, biologists wondered why animals evolved to spend a third of their lives unconscious and vulnerable. Recent neuroscience has uncovered a vital maintenance function: the glymphatic system. During deep slow-wave sleep, spaces between brain cells expand slightly, allowing cerebrospinal fluid to wash away metabolic waste proteins that accumulate while we are awake.",
+        "When sleep is chronically cut short, this nightly cleansing cycle is interrupted. Researchers now suspect that prolonged waste buildup may explain why severe sleep deprivation impairs attention immediately and is linked to higher neurological risks later in life."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ls_01_q1",
+      "type": "LISTEN",
+      "unitId": "unit_2_level1",
+      "passageId": "ls_01",
+      "difficulty": 1,
+      "stem": "According to the speaker, what is the main drawback of cramming for five straight hours?",
+      "options": [
+        "It prevents students from understanding any material on the exam day.",
+        "Most of the memorized material fades within just a few days.",
+        "It requires more total hours than spaced repetition.",
+        "It only works for mathematics and not for psychology."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "המרצה מציינת כי שינון מרוכז (cramming) נותן היכרות קצרת-טווח, אך רוב החומר דוהה בתוך ימים ספורים.",
+        "en": "The speaker explains that cramming yields short-term familiarity, but most of the material fades within a few days."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_01_q2",
+      "type": "LISTEN",
+      "unitId": "unit_2_level1",
+      "passageId": "ls_01",
+      "difficulty": 1,
+      "stem": "Why does slight forgetting between study sessions help long-term memory?",
+      "options": [
+        "It forces the brain to work harder to retrieve the information, strengthening memory pathways.",
+        "It eliminates the need to review difficult vocabulary.",
+        "It allows students to sleep fewer hours before exams.",
+        "It replaces long-term memory with short-term familiarity."
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "המאמץ הקל לשלוף מידע שנשכח מעט הוא בדיוק מה שמחזק את מסלולי הזיכרון ארוך-הטווח.",
+        "en": "The mild struggle to retrieve partially forgotten information strengthens long-term memory pathways."
+      },
+      "skill": ["listening-cause"]
+    },
+    {
+      "id": "ls_01_q3",
+      "type": "LISTEN",
+      "unitId": "unit_2_level1",
+      "passageId": "ls_01",
+      "difficulty": 1,
+      "stem": "What is the main topic of this short lecture?",
+      "options": [
+        "How to design university exam questions",
+        "Why spaced study sessions outperform last-minute cramming",
+        "The history of sleep research in cognitive psychology",
+        "Why students should study for ten hours a day"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "הנושא המרכזי הוא אפקט הריווח (spacing effect) והיתרון שלו על פני למידה מרוכזת בלילה שלפני המבחן.",
+        "en": "The lecture centers on the spacing effect and why spreading study sessions beats cramming."
+      },
+      "skill": ["listening-main-idea"]
+    },
+    {
+      "id": "ls_02_q1",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_02",
+      "difficulty": 2,
+      "stem": "What primarily causes downtown areas to stay warmer at night than nearby rural parks?",
+      "options": [
+        "Rural parks have fewer trees to trap heat.",
+        "Dark asphalt and concrete absorb daytime heat and release it slowly after sunset.",
+        "Air conditioners cool the outside streets.",
+        "Light-colored rooftops trap solar radiation."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "אספלט כהה וגגות בטון סופגים קרינת שמש אחר הצהריים ומשחררים אותה באיטיות לאחר השקיעה.",
+        "en": "Dark asphalt roads and concrete rooftops absorb solar heat during the day and release it slowly after sunset."
+      },
+      "skill": ["listening-cause"]
+    },
+    {
+      "id": "ls_02_q2",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_02",
+      "difficulty": 2,
+      "stem": "According to the speaker, how much can reflective light-colored roof coatings reduce indoor cooling costs?",
+      "options": [
+        "By up to five percent",
+        "By up to twenty percent",
+        "By exactly fifty percent",
+        "They have no effect on indoor cooling costs"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "המרצה מציינת שצביעת גגות בציפוי בהיר מחזיר-אור יכולה לחתוך עלויות קירור פנימיות בעד 20 אחוז.",
+        "en": "The speaker states reflective light-colored roof coatings can cut indoor cooling costs by up to twenty percent."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_02_q3",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_02",
+      "difficulty": 2,
+      "stem": "What is the speaker's attitude toward solving the urban heat island problem?",
+      "options": [
+        "Hopeless and pessimistic",
+        "Constructive and practical",
+        "Skeptical that trees provide any shade",
+        "Indifferent to rising city temperatures"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "המרצה מדגישה שערים אינן חסרות אונים ומציגה פתרונות מעשיים (עצים, גגות בהירים, מסדרונות ירוקים).",
+        "en": "The speaker emphasizes that cities are not powerless and highlights practical, effective solutions."
+      },
+      "skill": ["listening-tone"]
+    },
+    {
+      "id": "ls_03_q1",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_03",
+      "difficulty": 2,
+      "stem": "How did early laboratory studies explain the bystander effect?",
+      "options": [
+        "People were afraid of street cameras.",
+        "Witnesses assumed someone else in the crowd would step in.",
+        "Crowds always encouraged aggressive behavior.",
+        "People did not notice emergencies in laboratories."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "ניסויי מעבדה מוקדמים ייחסו זאת לפיזור אחריות — כל אחד מניח שמישהו אחר יתערב.",
+        "en": "Early lab studies attributed it to diffusion of responsibility—everyone assumes someone else will step in."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_03_q2",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_03",
+      "difficulty": 2,
+      "stem": "What did the 2019 real-world video analysis reveal?",
+      "options": [
+        "Bystanders rarely intervened in public conflicts.",
+        "At least one bystander intervened in nine out of ten recorded incidents.",
+        "Only trained police officers stepped in to help.",
+        "Crowd size had no effect whatsoever on reaction speed."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בניתוח הווידאו מ-2019 נמצא כי ב-9 מתוך 10 תקריות מצולמות לפחות עובר-אורח אחד התערב לעזור.",
+        "en": "The 2019 analysis found that in nine out of ten recorded incidents, at least one bystander stepped in."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_03_q3",
+      "type": "LISTEN",
+      "unitId": "unit_3_level2",
+      "passageId": "ls_03",
+      "difficulty": 2,
+      "stem": "How does the 2019 research modify the classic textbook view?",
+      "options": [
+        "It shows real communities are much more likely to help than early lab studies implied.",
+        "It proves that laboratory experiments should be banned.",
+        "It shows that people never help strangers in large cities.",
+        "It confirms that fewer witnesses always means less help."
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "המחקר מראה שקהילות אמיתיות מוכנות לעזור הרבה יותר מכפי שמשתמע מניסויי המעבדה הקלאסיים.",
+        "en": "It concludes real communities are far more willing to help than early laboratory studies implied."
+      },
+      "skill": ["listening-inference"]
+    },
+    {
+      "id": "ls_04_q1",
+      "type": "LISTEN",
+      "unitId": "unit_4_level3",
+      "passageId": "ls_04",
+      "difficulty": 3,
+      "stem": "What happens in the brain during deep slow-wave sleep, according to the speaker?",
+      "options": [
+        "Spaces between brain cells shrink to block fluid.",
+        "Spaces between brain cells expand slightly so fluid can flush out waste proteins.",
+        "The brain stops consuming oxygen completely.",
+        "Metabolic waste proteins are produced more rapidly."
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "בשינה עמוקה המרווחים בין תאי המוח מתרחבים מעט ונוזל המוח שוטף החוצה חלבוני פסולת מטבולית.",
+        "en": "Spaces between brain cells expand slightly so cerebrospinal fluid can wash away metabolic waste proteins."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_04_q2",
+      "type": "LISTEN",
+      "unitId": "unit_4_level3",
+      "passageId": "ls_04",
+      "difficulty": 3,
+      "stem": "What is one immediate effect of severe sleep deprivation mentioned in the talk?",
+      "options": [
+        "Improved memory consolidation",
+        "Impaired attention",
+        "Faster metabolic cleansing",
+        "Lower stress hormones"
+      ],
+      "answer": 1,
+      "explanation": {
+        "he": "המרצה מציינת כי חוסר שינה חמור פוגע מידית בקשב (impairs attention immediately).",
+        "en": "The talk notes that severe sleep deprivation impairs attention immediately."
+      },
+      "skill": ["listening-detail"]
+    },
+    {
+      "id": "ls_04_q3",
+      "type": "LISTEN",
+      "unitId": "unit_4_level3",
+      "passageId": "ls_04",
+      "difficulty": 3,
+      "stem": "Why does the speaker mention that animals spend a third of their lives 'unconscious and vulnerable'?",
+      "options": [
+        "To introduce the evolutionary puzzle that the glymphatic system helps explain",
+        "To argue that humans should sleep less than four hours a night",
+        "To compare human sleep with bird migration",
+        "To suggest that sleep has no biological purpose"
+      ],
+      "answer": 0,
+      "explanation": {
+        "he": "המשפט פותח את החידה האבולוציונית שמערכת הניקוי המוחית (glymphatic system) מסייעת להסביר.",
+        "en": "It frames the evolutionary puzzle that the brain's nightly maintenance system helps explain."
+      },
+      "skill": ["listening-purpose"]
+    }
+  ]
+}

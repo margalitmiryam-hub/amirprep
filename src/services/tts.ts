@@ -20,3 +20,13 @@ export function speakEnglish(text: string, rate = 0.95): void {
     // Ignore speech synthesis errors on restricted browsers
   }
 }
+
+export function stopSpeaking(): void {
+  if (!isTtsSupported()) return;
+  try {
+    window.speechSynthesis.cancel();
+  } catch {
+    // Ignore errors
+  }
+}
+

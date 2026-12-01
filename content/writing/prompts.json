@@ -1,0 +1,50 @@
+[
+  {
+    "id": "wr_01",
+    "topic": "Education",
+    "promptEn": "Some universities record all lectures and post them online, while others require in-person attendance. Do you think online recorded lectures improve student learning? Explain your view in 80–120 words.",
+    "promptHe": "חלק מהאוניברסיטאות מקליטות את כל ההרצאות ומעלות אותן לרשת, ואחרות דורשות נוכחות פיזית. האם לדעתך הרצאות מוקלטות משפרות את הלמידה? נמקי את עמדתך ב-80–120 מילים באנגלית.",
+    "connectors": ["Although", "However,", "Furthermore,", "Consequently,", "In conclusion,"],
+    "modelAnswer": "Although attending live lectures encourages direct discussion, online recorded lectures significantly improve student learning for several reasons. First, students can pause and replay complex explanations at their own pace, which is especially helpful for non-native English speakers or working students. Furthermore, recordings allow learners to review difficult concepts before exams rather than relying solely on hurried notes. Critics argue that recorded classes may reduce attendance; however, flexible access actually helps students stay engaged when illness or work conflicts arise. In conclusion, offering recorded lectures makes university education more inclusive and effective."
+  },
+  {
+    "id": "wr_02",
+    "topic": "Psychology & Tech",
+    "promptEn": "Many people check their smartphones first thing in the morning and right before sleep. How does constant smartphone use affect concentration and well-being? Write 80–120 words.",
+    "promptHe": "אנשים רבים בודקים את הסמארטפון מיד כשהם מתעוררים ולפני השינה. כיצד שימוש מתמיד בסמארטפון משפיע על ריכוז ורווחה נפשית? כתבי 80–120 מילים באנגלית.",
+    "connectors": ["While", "As a result,", "Moreover,", "Nevertheless,", "Therefore,"],
+    "modelAnswer": "While smartphones offer convenient access to information, constant use often undermines both concentration and emotional well-being. Frequent notifications interrupt deep focus, forcing the brain to switch tasks repeatedly. As a result, simple assignments take longer and feel more exhausting. Moreover, scrolling through social media late at night exposes users to bright light and social comparison, which can delay sleep and raise anxiety. Nevertheless, technology itself is not the enemy; setting clear boundaries, such as keeping phones out of the bedroom, restores calm. Therefore, mindful habits are essential for protecting mental clarity."
+  },
+  {
+    "id": "wr_03",
+    "topic": "Work & Study",
+    "promptEn": "Should university students work part-time while completing their degree, or focus exclusively on their studies? Support your opinion with reasons in 80–120 words.",
+    "promptHe": "האם כדאי לסטודנטים לעבוד במשרה חלקית במהלך התואר או להתמקד אך ורק בלימודים? תמכי בעמדתך בנימוקים ב-80–120 מילים באנגלית.",
+    "connectors": ["On the one hand,", "On the other hand,", "For instance,", "However,", "Overall,"],
+    "modelAnswer": "On the one hand, focusing solely on university studies gives students more time to read deeply and prepare for exams. On the other hand, working part-time builds practical skills that classrooms rarely teach. For instance, balancing a job with coursework strengthens time management, teamwork, and financial independence. However, working too many hours can lead to burnout and lower grades. Overall, a modest part-time job of ten to fifteen hours per week offers the best balance, preparing students for future careers without sacrificing academic performance."
+  },
+  {
+    "id": "wr_04",
+    "topic": "Health & Habits",
+    "promptEn": "Do you agree that schools and universities should include a mandatory short course on sleep and stress management? Write 80–120 words.",
+    "promptHe": "האם את מסכימה שבתי ספר ואוניברסיטאות צריכים לכלול קורס חובה קצר בנושא שינה וניהול לחץ? כתבי 80–120 מילים באנגלית.",
+    "connectors": ["Because", "In addition,", "Despite", "Consequently,", "Thus,"],
+    "modelAnswer": "I strongly agree that universities should offer a brief mandatory course on sleep and stress management. Because academic pressure is high, many students sacrifice sleep to finish assignments, unaware that exhaustion impairs memory consolidation. In addition, practical tools such as time-blocking and relaxation exercises can prevent anxiety from escalating into burnout. Despite concerns about adding another requirement to busy schedules, even a two-hour workshop could save students countless unproductive hours. Consequently, teaching basic mental-health habits is a smart investment. Thus, institutions should treat student well-being as a core academic skill."
+  },
+  {
+    "id": "wr_05",
+    "topic": "Language Learning",
+    "promptEn": "Is reading articles and books in English more effective for building vocabulary than memorizing word lists? Give your view in 80–120 words.",
+    "promptHe": "האם קריאת מאמרים וספרים באנגלית יעילה יותר לבניית אוצר מילים מאשר שינון רשימות מילים? הביעי את עמדתך ב-80–120 מילים באנגלית.",
+    "connectors": ["Although", "Whereas", "For example,", "Furthermore,", "In short,"],
+    "modelAnswer": "Although memorizing word lists helps learners acquire high-frequency terms quickly, combining lists with real reading is far more effective. Whereas flashcards introduce a word's basic translation, reading articles shows how that word behaves in authentic sentences. For example, academic connectors like 'yet' or 'since' only become truly clear when seen in context. Furthermore, engaging texts strengthen memory through curiosity and repetition. In short, word lists provide a fast foundation, yet regular reading turns passive vocabulary into confident, lasting fluency."
+  },
+  {
+    "id": "wr_06",
+    "topic": "Society & AI",
+    "promptEn": "Artificial intelligence tools can summarize long academic papers in seconds. Do you think this helps or harms students' critical thinking? Write 80–120 words.",
+    "promptHe": "כלי בינה מלאכותית יכולים לסכם מאמרים אקדמיים ארוכים בשניות. האם לדעתך זה עוזר או פוגע בחשיבה הביקורתית של סטודנטים? כתבי 80–120 מילים באנגלית.",
+    "connectors": ["While", "However,", "For instance,", "Therefore,", "Ultimately,"],
+    "modelAnswer": "While AI summary tools save valuable time when screening dozens of articles, relying on them blindly can harm critical thinking. Reading an original study teaches students to evaluate methodology, spot weak assumptions, and follow complex arguments. However, if learners only skim automated summaries, they may miss crucial limitations or subtle nuances. For instance, an AI overview rarely highlights a flawed control group unless asked specifically. Therefore, students should use summaries as a starting map rather than a substitute for reading. Ultimately, AI supports learning only when paired with independent judgment."
+  }
+]
