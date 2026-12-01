@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { Award, CheckCircle2, Crown, TrendingUp, Volume2 } from 'lucide-react';
+import { buildWordOptions } from '../../engines/distractors';
 import { UNLOCK_PASS_THRESHOLD } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { speakEnglish } from '../../services/tts';
@@ -25,25 +26,10 @@ interface TestQuestion {
 }
 
 function buildQuestions(words: Word[], pool: Word[]): TestQuestion[] {
-  return words.map((word, idx) => {
-    const sameLevel = pool.filter((w) => w.id !== word.id && w.level === word.level);
-    const src = sameLevel.length >= 6 ? sameLevel : pool;
-    const distractors: string[] = [];
-    let cursor = (idx * 23 + word.en.length * 5) % src.length;
-    let guard = 0;
-    while (distractors.length < 3 && guard < src.length * 2) {
-      const cand = src[cursor];
-      if (cand && cand.id !== word.id && cand.he !== word.he && !distractors.includes(cand.he)) {
-        distractors.push(cand.he);
-      }
-      cursor = (cursor + 13) % src.length;
-      guard++;
-    }
-    const opts = [...distractors, word.he];
-    const shift = (idx * 7 + word.en.length) % opts.length;
-    const shuffled = opts.map((_, i) => opts[(i + shift) % opts.length]);
-    return { word, options: shuffled, correctIndex: shuffled.indexOf(word.he) };
-  });
+  return words.map((word, idx) => ({
+    word,
+    ...buildWordOptions(word, pool, idx, words),
+  }));
 }
 
 export function UnitTestSession({

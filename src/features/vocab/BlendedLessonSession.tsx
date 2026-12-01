@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BookOpen, CheckCircle2, Crown, FastForward, Flag, RotateCcw, Sparkles, Star, Volume2 } from 'lucide-react';
+import { buildWordOptions } from '../../engines/distractors';
 import { batchSizeForWords, UNLOCK_PASS_THRESHOLD } from '../../engines/roadmap';
 import { cardStatus } from '../../engines/srs';
 import { t, type TranslationKey } from '../../i18n/translations';
@@ -45,24 +46,8 @@ function saveLessonState(id: string | undefined, state: SavedLessonState | null)
   }
 }
 
-function buildOptions(word: Word, pool: Word[], seed: number): { options: string[]; correctIndex: number } {
-  const sameLevel = pool.filter((w) => w.id !== word.id && w.level === word.level);
-  const src = sameLevel.length >= 6 ? sameLevel : pool;
-  const distractors: string[] = [];
-  let cursor = (seed * 17 + word.en.length * 3) % src.length;
-  let guard = 0;
-  while (distractors.length < 3 && guard < src.length * 2) {
-    const cand = src[cursor];
-    if (cand && cand.id !== word.id && cand.he !== word.he && !distractors.includes(cand.he)) {
-      distractors.push(cand.he);
-    }
-    cursor = (cursor + 11) % src.length;
-    guard++;
-  }
-  const opts = [...distractors, word.he];
-  const shift = (seed * 5 + word.en.length) % opts.length;
-  const shuffled = opts.map((_, i) => opts[(i + shift) % opts.length]);
-  return { options: shuffled, correctIndex: shuffled.indexOf(word.he) };
+function buildOptions(word: Word, pool: Word[], seed: number, lessonWords?: Word[]): { options: string[]; correctIndex: number } {
+  return buildWordOptions(word, pool, seed, lessonWords);
 }
 
 interface BlendedLessonSessionProps {
@@ -490,7 +475,12 @@ export function BlendedLessonSession({ milestoneId, wordIds, sessionTitle, onExi
   // --- Quiz Phases: 'practice' | 'final_quiz' | 'refresh_missed' ---
   const currentWord = quizWords[quizIdx];
   if (!currentWord) return null;
-  const { options, correctIndex } = buildOptions(currentWord, allWords, quizIdx * 13 + roundIdx * 7 + phase.length);
+  const { options, correctIndex } = buildOptions(
+    currentWord,
+    allWords,
+    quizIdx * 13 + roundIdx * 7 + phase.length,
+    lessonWords,
+  );
   const posKey = `pos_${currentWord.pos}` as TranslationKey;
   const pct = Math.round(((quizIdx + 1) / quizWords.length) * 100);
 

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, Volume2 } from 'lucide-react';
+import { buildWordOptions } from '../../engines/distractors';
 import { t } from '../../i18n/translations';
 import { speakEnglish } from '../../services/tts';
 import { useAppStore } from '../../store/useAppStore';
@@ -24,26 +25,10 @@ function buildPlacementQuestions(allWords: Word[]): QuizQuestion[] {
 
   const selected = [...pick(byLevel(1), 10), ...pick(byLevel(2), 10), ...pick(byLevel(3), 10)];
 
-  return selected.map((word, idx) => {
-    const distractors: string[] = [];
-    let cursor = (idx * 17 + 5) % allWords.length;
-    while (distractors.length < 3 && allWords.length > 4) {
-      const candidate = allWords[cursor];
-      if (candidate.id !== word.id && candidate.he !== word.he && !distractors.includes(candidate.he)) {
-        distractors.push(candidate.he);
-      }
-      cursor = (cursor + 13) % allWords.length;
-    }
-    const options = [...distractors, word.he];
-    // Deterministic shuffle per index so order varies cleanly
-    const shift = (idx * 7 + 3) % options.length;
-    const shuffled = options.map((_, i) => options[(i + shift) % options.length]);
-    return {
-      word,
-      options: shuffled,
-      correctIndex: shuffled.indexOf(word.he),
-    };
-  });
+  return selected.map((word, idx) => ({
+    word,
+    ...buildWordOptions(word, allWords, idx),
+  }));
 }
 
 interface PlacementQuizProps {

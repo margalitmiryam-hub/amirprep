@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, RotateCcw, Trophy, Volume2 } from 'lucide-react';
+import { buildWordOptions } from '../../engines/distractors';
 import { t, type TranslationKey } from '../../i18n/translations';
 import { speakEnglish } from '../../services/tts';
 import { useAppStore } from '../../store/useAppStore';
@@ -13,29 +14,10 @@ interface QuizItem {
 }
 
 function makeQuizItems(words: Word[], pool: Word[]): QuizItem[] {
-  return words.map((word, idx) => {
-    const distractors: string[] = [];
-    const sameLevel = pool.filter((w) => w.id !== word.id && w.level === word.level);
-    const source = sameLevel.length >= 6 ? sameLevel : pool;
-    let cursor = (idx * 19 + 7) % source.length;
-    let guard = 0;
-    while (distractors.length < 3 && guard < source.length * 2) {
-      const cand = source[cursor];
-      if (cand && cand.id !== word.id && cand.he !== word.he && !distractors.includes(cand.he)) {
-        distractors.push(cand.he);
-      }
-      cursor = (cursor + 11) % source.length;
-      guard++;
-    }
-    const opts = [...distractors, word.he];
-    const shift = (idx * 5 + word.en.length) % opts.length;
-    const shuffled = opts.map((_, i) => opts[(i + shift) % opts.length]);
-    return {
-      word,
-      options: shuffled,
-      correctIndex: shuffled.indexOf(word.he),
-    };
-  });
+  return words.map((word, idx) => ({
+    word,
+    ...buildWordOptions(word, pool, idx, words),
+  }));
 }
 
 interface WordQuizSessionProps {
