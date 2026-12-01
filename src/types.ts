@@ -86,6 +86,7 @@ export interface UserProfile {
   lessonProgress?: Record<string, LessonRecord>;
   crownedMilestones?: string[];
   completedStrategies?: string[];
+  mockExams?: MockExamResult[];
   updatedAt: number;
 }
 
@@ -168,5 +169,25 @@ export interface StrategyLesson {
   steps: StrategyStep[];
   checks: StrategyCheck[];
 }
+
+export interface MockExamSectionSummary {
+  sectionIndex: number;
+  type: 'SC' | 'RS' | 'RC';
+  correct: number;
+  total: number;
+  avgDifficulty: number;
+  timeSpentSec: number;
+}
+
+export interface MockExamResult {
+  id: string;
+  completedAt: number;
+  estimatedScore: number; // 50-150
+  totalCorrect: number;
+  totalQuestions: number;
+  durationSec: number;
+  sections: MockExamSectionSummary[];
+}
+
 
 

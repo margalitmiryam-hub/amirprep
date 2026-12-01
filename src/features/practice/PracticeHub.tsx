@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, Lightbulb, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
+import { Award, BookOpen, Lightbulb, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
 import {
   ALL_QUESTIONS,
   getPassageQuestions,
@@ -13,6 +13,7 @@ import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
 import type { Question, ReadingPassage } from '../../types';
 import { StrategyLibrary } from '../strategies/StrategyLibrary';
+import { MockExamSession } from './MockExamSession';
 import { PracticeSession, type PracticeRunMode } from './PracticeSession';
 
 interface ActiveDrill {
@@ -50,6 +51,7 @@ export function PracticeHub() {
   const lang = profile.lang;
   const [activeDrill, setActiveDrill] = useState<ActiveDrill | null>(null);
   const [showStrategies, setShowStrategies] = useState(false);
+  const [activeMock, setActiveMock] = useState<'full' | 'mini' | null>(null);
   const [mistakeIds, setMistakeIds] = useState<string[]>([]);
   const [seenQIds, setSeenQIds] = useState<Set<string>>(new Set());
   const [solvedCount, setSolvedCount] = useState(0);
@@ -64,13 +66,20 @@ export function PracticeHub() {
     setShowStrategies(true);
   };
 
+  const startMock = (variant: 'full' | 'mini') => {
+    window.history.pushState({ amirprep: `mock-${variant}` }, '');
+    setActiveMock(variant);
+  };
+
   const exitDrill = () => {
     setActiveDrill(null);
   };
 
   useEffect(() => {
     const onPop = () => {
-      if (activeDrill) {
+      if (activeMock) {
+        setActiveMock(null);
+      } else if (activeDrill) {
         setActiveDrill(null);
       } else if (showStrategies) {
         setShowStrategies(false);
@@ -78,7 +87,7 @@ export function PracticeHub() {
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, [activeDrill, showStrategies]);
+  }, [activeMock, activeDrill, showStrategies]);
 
   const loadStats = async () => {
     const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.toArray()]);
@@ -89,7 +98,11 @@ export function PracticeHub() {
 
   useEffect(() => {
     void loadStats();
-  }, [activeDrill]);
+  }, [activeDrill, activeMock]);
+
+  if (activeMock) {
+    return <MockExamSession variant={activeMock} onExit={() => setActiveMock(null)} />;
+  }
 
   if (showStrategies) {
     return <StrategyLibrary onExit={() => setShowStrategies(false)} />;
@@ -139,6 +152,43 @@ export function PracticeHub() {
       </section>
 
       <section className="action-stack">
+        <button
+          id="btn-full-mock"
+          type="button"
+          className="action-card primary-action"
+          onClick={() => startMock('full')}
+        >
+          <div className="action-left">
+            <div className="action-icon">
+              <Award size={22} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'mockExamTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'mockExamDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">39m</span>
+        </button>
+
+        <button
+          id="btn-mini-mock"
+          type="button"
+          className="action-card"
+          style={{ borderColor: 'var(--primary)' }}
+          onClick={() => startMock('mini')}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--primary-soft)', color: 'var(--primary)' }}>
+              <Timer size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'miniMockTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'miniMockDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">3 sec</span>
+        </button>
+
         <button
           id="btn-strategy-guide"
           type="button"

@@ -31,6 +31,7 @@ import {
 } from '../../services/githubIssues';
 import { useAppStore } from '../../store/useAppStore';
 import type { BackupPayload } from '../../types';
+import { ProgressDashboard } from '../progress/ProgressDashboard';
 
 export function ProfileView() {
   const {
@@ -254,6 +255,8 @@ export function ProfileView() {
           {bugFeedback}
         </div>
       )}
+
+      <ProgressDashboard />
 
       <section className="card">
         <div className="setting-row">
