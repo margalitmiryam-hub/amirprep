@@ -1,0 +1,950 @@
+[
+  {
+    "id": "strat_u1_1",
+    "unitId": "unit_1_connectors",
+    "order": 1,
+    "category": "exam",
+    "readMinutes": 2,
+    "title": {
+      "he": "מבנה בחינת אמירנט וניהול זמן חכם",
+      "en": "Amirnet 101 & Smart Time Management"
+    },
+    "summary": {
+      "he": "איך עובד המבחן האדפטיבי, כמה זמן יש לכל פרק ואיך מגיעים ל-134+ בלי להיתקע.",
+      "en": "How the adaptive exam works, exact section timings, and how to hit 134+ without stalling."
+    },
+    "keyTakeaway": {
+      "he": "אין הורדת נקודות על טעות! לעולם אל תשאירי שאלה ריקה — ותמיד שמרי על קצב אחיד.",
+      "en": "There is NO penalty for wrong answers! Never leave a question blank, and keep a steady pace."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "6 פרקים קבועים ב-39 דקות",
+          "en": "6 Core Sections in 39 Minutes"
+        },
+        "body": {
+          "he": "הבחינה כוללת 3 פרקי השלמת משפטים (4 שאלות ב-4 דקות), 2 פרקי ניסוח מחדש (3 שאלות ב-6 דקות) ופרק הבנת הנקרא (5 שאלות ב-15 דקות), בנוסף ל-1–2 פרקי פיילוט.",
+          "en": "The exam has 3 Sentence Completion sections (4 Q / 4 min), 2 Restatements sections (3 Q / 6 min), and 1 Reading Comprehension section (5 Q / 15 min), plus 1–2 pilot sections."
+        }
+      },
+      {
+        "heading": {
+          "he": "כלל ה-45 שניות",
+          "en": "The 45-Second Rule"
+        },
+        "body": {
+          "he": "בהשלמת משפטים יש דקה לשאלה. אם נתקעת מעל 45 שניות, פסלי 2 תשובות, סמני את ההימור הכי הגיוני ועברי הלאה — כל שאלה שווה אותו משקל.",
+          "en": "Sentence Completion gives 1 minute per question. If stuck past 45 seconds, eliminate 2 options, pick your best guess, and move on — don't sacrifice easy points later."
+        }
+      },
+      {
+        "heading": {
+          "he": "הקראה קולית (TTS) מותרת בבחינה",
+          "en": "Audio Read-Aloud (TTS) Is Allowed"
+        },
+        "body": {
+          "he": "השתמשי בכפתור ההקראה כשמשפט נראה מסורבל — שמיעת האינטונציה עוזרת לזהות מיד איזו מילה 'נשמעת' נכון תחבירית.",
+          "en": "Use the audio button when a sentence looks tangled — hearing the rhythm often reveals which option fits grammatically."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "You have 15 seconds left in a 4-minute Sentence Completion section and 1 unanswered question. What should you do?",
+        "options": [
+          "Leave it blank so you do not lose points",
+          "Eliminate obviously wrong choices and guess immediately",
+          "Wait for the timer to expire without clicking",
+          "Re-read the previous 3 questions instead"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "באמירנט אין קנס על טעות, לכן פסילה מהירה וניחוש מושכל תמיד עדיפים על השארת שאלה ריקה.",
+          "en": "Amirnet has no guessing penalty, so quick elimination and an educated guess always beat leaving a blank."
+        }
+      },
+      {
+        "stem": "How much time is allocated for a standard Reading Comprehension section (5 questions) on Amirnet?",
+        "options": [
+          "4 minutes",
+          "6 minutes",
+          "15 minutes",
+          "25 minutes"
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "פרק הבנת הנקרא כולל 5 שאלות ומוקצבות לו 15 דקות (3 דקות בממוצע לשאלה כולל קריאת הפסקאות הרלוונטיות).",
+          "en": "Reading Comprehension has 5 questions in 15 minutes (~3 minutes per question including locating the relevant paragraph)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u1_2",
+    "unitId": "unit_1_connectors",
+    "order": 2,
+    "category": "SC",
+    "readMinutes": 2,
+    "title": {
+      "he": "מלכודות ניגוד וויתור (Although / Despite / Yet)",
+      "en": "Contrast & Concession Traps"
+    },
+    "summary": {
+      "he": "איך לזהות 'היפוך כיוון' במשפט ולבחור את המילה ההפוכה בדיוק במקום הנכון.",
+      "en": "How to spot direction flips in a sentence and lock in the exact contrasting word."
+    },
+    "keyTakeaway": {
+      "he": "מילת ניגוד (although, despite, however, yet, whereas) הופכת את ה'מטען' של המשפט מחיובי (+) לשלילי (−) או להפך.",
+      "en": "A contrast connector (although, despite, however, yet, whereas) flips the sentence polarity from positive (+) to negative (−) or vice versa."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "סמני (+) ו-(−) בראש",
+          "en": "Tag Polarity: (+) vs. (−)"
+        },
+        "body": {
+          "he": "חלקי את המשפט לשני חצאים. אם יש מילת ניגוד וחצי אחד חיובי ('המחקר היה יסודי'), החצי השני חייב להיות שלילי ('התוצאות נותרו לא חד-משמעיות').",
+          "en": "Split the sentence in two. If there's a contrast signal and one half is positive ('the study was thorough'), the other half must be negative ('the results remained inconclusive')."
+        },
+        "example": {
+          "en": "Although the therapy was initially met with skepticism, recent clinical trials have proven it remarkably effective.",
+          "he": "למרות שהטיפול נתקל בתחילה בספקנות (−), ניסויים קליניים הוכיחו שהוא יעיל להפליא (+)."
+        }
+      },
+      {
+        "heading": {
+          "he": "זהירות מ-Although לעומת Despite",
+          "en": "Watch Grammar: Although vs. Despite"
+        },
+        "body": {
+          "he": "אחרי Although / Even though בא משפט שלם (נושא + פועל). אחרי Despite / In spite of בא שם עצם או פועל עם -ing.",
+          "en": "Although / Even though take a full clause (subject + verb). Despite / In spite of take a noun phrase or -ing gerund."
+        },
+        "example": {
+          "en": "Despite the lack of funding, the lab published three papers.",
+          "he": "למרות המחסור במימון (שם עצם), המעבדה פרסמה שלושה מאמרים."
+        }
+      },
+      {
+        "heading": {
+          "he": "המילה Yet כמלכודת קלאסית",
+          "en": "The Classic 'Yet' Trap"
+        },
+        "body": {
+          "he": "באמצע משפט בין שתי פסוקיות, yet משמעותה 'אך / ועם זאת' (ניגוד!), ולא 'עדיין'.",
+          "en": "Between two clauses, 'yet' means 'however / nevertheless' (contrast!), not 'still'."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "____ the experiment's promising early results, the researchers remained cautious about drawing firm conclusions.",
+        "options": [
+          "Because of",
+          "Despite",
+          "Although",
+          "Therefore"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "יש כאן ניגוד ('תוצאות מבטיחות' מול 'נשארו זהירים'), ואחרי הרווח מופיע צירוף שמני ('the experiment's promising early results') ללא פועל — לכן Despite היא התשובה המדויקת.",
+          "en": "There is contrast (promising vs. cautious), and the blank is followed by a noun phrase with no verb, so 'Despite' fits both logic and grammar."
+        }
+      },
+      {
+        "stem": "The new curriculum was designed to reduce anxiety, yet many students reported feeling more ____ than before.",
+        "options": [
+          "relaxed",
+          "confident",
+          "overwhelmed",
+          "indifferent"
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "המילה yet מסמנת ניגוד ל-'להפחית חרדה', ולכן דרושה מילה שלילית של עומס/לחץ: overwhelmed (מוצפים).",
+          "en": "'Yet' signals contrast with 'reduce anxiety', so we need a negative stress word: 'overwhelmed'."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u1_3",
+    "unitId": "unit_1_connectors",
+    "order": 3,
+    "category": "SC",
+    "readMinutes": 2,
+    "title": {
+      "he": "רמזי סיבה, תוצאה ותנאי",
+      "en": "Cause, Effect & Condition Clues"
+    },
+    "summary": {
+      "he": "מילות קישור של סיבה ותוצאה שומרות על אותו כיוון לוגי — כך משתמשים בהן לפתרון מהיר.",
+      "en": "Cause-and-effect connectors preserve logical direction — here is how to use them fast."
+    },
+    "keyTakeaway": {
+      "he": "בסיבה ותוצאה (because, therefore, consequently, due to, thus) שני חלקי המשפט תומכים זה בזה — אין היפוך כיוון.",
+      "en": "In cause-and-effect (because, therefore, consequently, due to, thus), both halves reinforce each other — no direction flip."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "מילות סיבה לעומת מילות תוצאה",
+          "en": "Cause Signals vs. Effect Signals"
+        },
+        "body": {
+          "he": "סיבה: because, since, due to, owing to. תוצאה: therefore, thus, hence, consequently, as a result. בדקי איזה צד גורם לשני!",
+          "en": "Cause: because, since, due to, owing to. Effect: therefore, thus, hence, consequently, as a result. Always check which side causes the other!"
+        },
+        "example": {
+          "en": "Sleep deprivation impairs memory consolidation; consequently, tired students perform worse on recall tests.",
+          "he": "חוסר שינה פוגע בגיבוש זיכרון; כתוצאה מכך, סטודנטים עייפים מצליחים פחות במבחני שליפה."
+        }
+      },
+      {
+        "heading": {
+          "he": "המלכודת של Unless (= אם לא)",
+          "en": "The 'Unless' Trap (= If Not)"
+        },
+        "body": {
+          "he": "Unless כבר מכילה שלילה בתוכה! תרגמי אותה בראש ל-'אלא אם כן' כדי לא להתבלבל בכיוון המשפט.",
+          "en": "'Unless' already contains a negative ('if... not'). Mentally translate it as 'if not' so you don't flip the meaning."
+        },
+        "example": {
+          "en": "The hypothesis cannot be accepted unless independent labs replicate the findings.",
+          "he": "אי אפשר לקבל את ההשערה אלא אם מעבדות עצמאיות ישחזרו את הממצאים."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "The medication caused severe drowsiness; ____, patients were advised not to drive after taking it.",
+        "options": [
+          "nevertheless",
+          "consequently",
+          "whereas",
+          "despite"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "ישנוניות חמורה היא הסיבה, וההמלצה לא לנהוג היא התוצאה — לכן consequently (כתוצאה מכך) מתאימה.",
+          "en": "Severe drowsiness causes the advice not to drive, so the effect connector 'consequently' fits."
+        }
+      },
+      {
+        "stem": "Chronic stress weakens the immune system, making individuals far more ____ to seasonal infections.",
+        "options": [
+          "resistant",
+          "immune",
+          "vulnerable",
+          "accustomed"
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "היחלשות מערכת החיסון גורמת לתוצאה הגיונית של פגיעות גבוהה יותר לזיהומים: vulnerable (פגיעים).",
+          "en": "A weakened immune system logically causes higher susceptibility to infections: 'vulnerable'."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u2_1",
+    "unitId": "unit_2_level1",
+    "order": 4,
+    "category": "SC",
+    "readMinutes": 3,
+    "title": {
+      "he": "השלמת משפטים: לנחש לפני שמציצים בתשובות",
+      "en": "Sentence Completion: Predict Before Peeking"
+    },
+    "summary": {
+      "he": "שיטת 3 השלבים שמונעת ממסיחים 'יפים' לבלבל אותך בהשלמת משפטים.",
+      "en": "The 3-step method that stops attractive distractors from tricking you in Sentence Completion."
+    },
+    "keyTakeaway": {
+      "he": "אל תציבי כל תשובה במשפט אחת-אחת! קראי את המשפט, נסי לנחש מילה משלך (אפילו בעברית), ורק אז חפשי את המקבילה.",
+      "en": "Never plug in all 4 options one by one! Read the sentence, predict your own word (even in Hebrew), and then match."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "שלב 1: אתרי את מילת המפתח ומילת הקישור",
+          "en": "Step 1: Spot the Clue & Connector"
+        },
+        "body": {
+          "he": "בכל משפט באמירנט יש רמז מובנה שמגדיר את הרווח (תיאור, דוגמה, ניגוד או סיבה). מצאי אותו לפני שמסתכלים על 4 האפשרויות.",
+          "en": "Every Amirnet SC sentence has a built-in clue defining the blank (a description, example, contrast, or cause). Find it before looking at the 4 options."
+        }
+      },
+      {
+        "heading": {
+          "he": "שלב 2: נבאי מילה פשוטה + חלק דיבר",
+          "en": "Step 2: Predict a Simple Word + Part of Speech"
+        },
+        "body": {
+          "he": "החליטי אם צריך שם עצם, פועל או תואר, והכניסי מילה פשוטה כמו 'גדול / קטן / להפחית / להוכיח'.",
+          "en": "Decide if the blank needs a noun, verb, or adjective, and drop in a simple placeholder like 'increase / hide / rare'."
+        },
+        "example": {
+          "en": "Because the witness gave two conflicting accounts, the detective began to ____ her reliability.",
+          "he": "רמז: 'שתי גרסאות סותרות' -> ניחוש: 'להטיל ספק' -> doubt / question."
+        }
+      },
+      {
+        "heading": {
+          "he": "שלב 3: פסילה אקטיבית של מסיחים",
+          "en": "Step 3: Active Elimination"
+        },
+        "body": {
+          "he": "מסיחים רבים הם מילים מאותו תחום נושא (למשל משפטים/מדע) שלא מתאימות ללוגיקה. פסלי אותן בביטחון.",
+          "en": "Many distractors belong to the same topic (e.g., law/science) but violate the sentence logic. Cross them out decisively."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "Known for her ____ lifestyle, the billionaire lived in a modest two-room apartment and drove a ten-year-old car.",
+        "options": [
+          "lavish",
+          "frugal",
+          "chaotic",
+          "ambitious"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "הרמז הוא 'דירת שני חדרים צנועה ורכב בן עשר' -> הניחוש הוא 'חסכני/צנוע' = frugal. המילה lavish (בזבזני) היא ההפך המדויק.",
+          "en": "The clue 'modest apartment + ten-year-old car' predicts 'thrifty/simple' = frugal. 'Lavish' is the exact opposite trap."
+        }
+      },
+      {
+        "stem": "To prevent bias, the reviewers were kept unaware of the authors' identities, ensuring a completely ____ evaluation.",
+        "options": [
+          "subjective",
+          "impartial",
+          "lengthy",
+          "hasty"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "הרמז הוא 'למנוע הטיה / ללא ידיעת זהות הכותבים' -> ניחוש: 'אובייקטיבי / חסר פניות' = impartial.",
+          "en": "'Prevent bias' + 'unaware of identities' predicts 'unbiased/fair' = impartial."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u2_2",
+    "unitId": "unit_2_level1",
+    "order": 5,
+    "category": "RS",
+    "readMinutes": 3,
+    "title": {
+      "he": "ניסוח מחדש: משמעות ליבה מול מילות מלכודת",
+      "en": "Restatements: Core Meaning vs. Trap Words"
+    },
+    "summary": {
+      "he": "איך לפתור ניסוח מחדש בדיוק גבוה בלי ליפול במלכודת של מילים זהות שמשנות את המשמעות.",
+      "en": "How to solve Restatements accurately without falling for recycled words that twist the meaning."
+    },
+    "keyTakeaway": {
+      "he": "תשובה נכונה בניסוח מחדש כמעט תמיד משנה את המילים — אבל שומרת ב-100% על מי עשה מה, למי, ובאיזה קשר לוגי.",
+      "en": "The right Restatement usually changes the vocabulary — while preserving 100% of who did what, to whom, and the logical link."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "פרקי את המשפט ל-3 רכיבים",
+          "en": "Break the Sentence into 3 Parts"
+        },
+        "body": {
+          "he": "זהי: (1) נושא/עושה הפעולה, (2) הפעולה או הטענה, (3) קשר לוגי (סיבה, ניגוד, תנאי, השוואה). מסיח נפוץ הופך בין הסיבה לתוצאה!",
+          "en": "Identify: (1) Subject, (2) Action/Claim, (3) Logical link (cause, contrast, comparison). A common trap swaps cause and effect!"
+        },
+        "example": {
+          "en": "Original: 'Rarely has a psychological theory sparked as much debate as Freud's.' -> Core: Freud's theory sparked unusually intense debate.",
+          "he": "מקור: 'לעיתים נדירות תיאוריה עוררה ויכוח רב כמו זו של פרויד' -> ליבה: התיאוריה של פרויד עוררה ויכוח עז במיוחד."
+        }
+      },
+      {
+        "heading": {
+          "he": "חשדי ב'העתק-הדבק'",
+          "en": "Be Suspicious of Copy-Paste Options"
+        },
+        "body": {
+          "he": "תשובה שממחזרת בדיוק את אותן מילים מהמקור היא לרוב מלכודת ששינתה מילת יחס אחת או שלילה (not / only / more).",
+          "en": "An option recycling the exact same words is often a trap that quietly flipped one preposition or quantifier (not / only / more)."
+        }
+      },
+      {
+        "heading": {
+          "he": "שימי לב לכמתים (Most / Few / Only)",
+          "en": "Check Quantifiers (Most / Few / Only)"
+        },
+        "body": {
+          "he": "אם המקור אומר 'few studies' (מעט מחקרים — כמעט אף אחד), תשובה שאומרת 'several' או 'some' מעוותת את הטענה.",
+          "en": "If the original says 'few studies' (almost none), an option saying 'several' or 'many' distorts the meaning."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "Original: 'Not until the 1960s did cognitive psychologists begin to challenge the dominance of behaviorism.' Which sentence best restates this?",
+        "options": [
+          "Behaviorism became dominant in psychology only after the 1960s.",
+          "Cognitive psychologists stopped challenging behaviorism in the 1960s.",
+          "Cognitive psychologists did not start questioning behaviorism's dominance before the 1960s.",
+          "By the 1960s, behaviorism had completely replaced cognitive psychology."
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "'Not until X did Y happen' פירושו ש-Y לא קרה לפני X. רק תשובה 3 שומרת על מי מאתגר את מי ומתי.",
+          "en": "'Not until X did Y' means Y did not happen before X. Only option 3 keeps the exact actor, action, and timeline."
+        }
+      },
+      {
+        "stem": "Original: 'Much as Dr. Levi admired the museum's architecture, she found its lighting poorly suited to the paintings.' Which sentence best restates this?",
+        "options": [
+          "Dr. Levi liked both the museum's architecture and its lighting.",
+          "Although Dr. Levi praised the building's design, she felt the lighting did not fit the artwork well.",
+          "Because the lighting was poor, Dr. Levi could not admire the museum's architecture.",
+          "Dr. Levi believed the paintings were more impressive than the museum's architecture."
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "הביטוי 'Much as' משמעותו 'למרות ש...' (ניגוד). תשובה 2 שומרת בדיוק על הניגוד בין התפעלות מהעיצוב לביקורת על התאורה.",
+          "en": "'Much as' means 'Although' (contrast). Option 2 preserves the exact contrast between admiring the design and criticizing the lighting."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u2_3",
+    "unitId": "unit_2_level1",
+    "order": 6,
+    "category": "vocab",
+    "readMinutes": 2,
+    "title": {
+      "he": "מילים אקדמיות בעלות משמעות כפולה",
+      "en": "Double-Meaning Academic Words"
+    },
+    "summary": {
+      "he": "מילים מוכרות מהיומיום שבאנגלית אקדמית משנות משמעות לגמרי.",
+      "en": "Everyday words that take on completely different meanings in academic English."
+    },
+    "keyTakeaway": {
+      "he": "באמירנט אוהבים לבדוק את המשמעות האקדמית הפחות-מוכרת של מילים קצרות: address, account, state, subject, critical.",
+      "en": "Amirnet loves testing the secondary academic meaning of short words: address, account, state, subject, critical."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "6 מילים שחוזרות שוב ושוב",
+          "en": "6 Repeat Offenders"
+        },
+        "body": {
+          "he": "address = לטפל בבעיה (לא רק כתובת) · account for = להסביר / להוות אחוז · state = לציין / מצב · subject = נבדק במחקר / כפוף ל · critical = מכריע (ולא רק ביקורתי) · while = בעוד ש (ניגוד).",
+          "en": "address = deal with an issue · account for = explain / make up a % · state = declare / condition · subject = research participant / exposed to · critical = crucial (not just judgmental) · while = whereas."
+        },
+        "example": {
+          "en": "Genetic factors account for roughly half of the variance observed in the subjects.",
+          "he": "גורמים גנטיים מסבירים כמחצית מהשונות שנצפתה אצל הנבדקים."
+        }
+      },
+      {
+        "heading": {
+          "he": "תמיד בדקי חלק דיבר במשפט",
+          "en": "Always Check Part of Speech"
+        },
+        "body": {
+          "he": "אם address מופיעה אחרי to ('to address the issue'), היא פועל ('לטפל'), לא שם עצם ('כתובת'). ההקשר התחבירי מגלה הכול.",
+          "en": "If 'address' comes after 'to' ('to address the issue'), it's a verb ('tackle'), not a noun ('street address'). Syntax gives it away."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "In the sentence 'The committee met to address the rising dropout rates', what does 'address' mean?",
+        "options": [
+          "Write a mailing location on",
+          "Deal with or try to solve",
+          "Ignore deliberately",
+          "Postpone until next year"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "כפועל אקדמי, to address a problem פירושו להתמודד עם בעיה או לטפל בה.",
+          "en": "As an academic verb, 'to address a problem' means to deal with or tackle it."
+        }
+      },
+      {
+        "stem": "In 'Early childhood nutrition plays a critical role in brain development', 'critical' most nearly means:",
+        "options": [
+          "Harshly disapproving",
+          "Crucial and essential",
+          "Optional and minor",
+          "Historically outdated"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "בצירוף 'critical role' משמעות המילה critical היא מכריע / חיוני (crucial), ולא ביקורתי.",
+          "en": "In 'critical role', 'critical' means vital/crucial, not fault-finding."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u3_1",
+    "unitId": "unit_3_level2",
+    "order": 7,
+    "category": "RC",
+    "readMinutes": 3,
+    "title": {
+      "he": "הבנת הנקרא: קוראים את השאלות קודם!",
+      "en": "Reading Comprehension: Questions First!"
+    },
+    "summary": {
+      "he": "איך לסיים פרק הבנת הנקרא ב-15 דקות בלי ללכת לאיבוד בטקסט ארוך.",
+      "en": "How to finish Reading Comprehension in 15 minutes without getting lost in a dense passage."
+    },
+    "keyTakeaway": {
+      "he": "השאלות באמירנט מסודרות כמעט תמיד לפי סדר הפסקאות! קראי את השאלה הראשונה, קפצי לפסקה המתאימה, ורק אז המשיכי.",
+      "en": "Amirnet RC questions almost always follow paragraph order! Read Q1 first, jump to Paragraph 1, answer, and move on."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "שלב 1: סריקה של 20 שניות לכותרת ולמשפט הראשון",
+          "en": "Step 1: 20-Second Title & First-Sentence Scan"
+        },
+        "body": {
+          "he": "קראי רק את הכותרת והמשפט הראשון של פסקה 1 כדי להבין את הנושא הכללי (למשל: זיכרון עבודה / פסיכולוגיה חברתית).",
+          "en": "Read only the title and first sentence of Paragraph 1 to grasp the broad topic (e.g., working memory / social psychology)."
+        }
+      },
+      {
+        "heading": {
+          "he": "שלב 2: עבודה ממוקדת לפי מספר פסקה",
+          "en": "Step 2: Work Paragraph by Paragraph"
+        },
+        "body": {
+          "he": "קראי את שאלה 1 (לרוב מתייחסת לפסקה 1 או 2). אתרי מילות עוגן (שמות, שנים, מונחים) בתוך הפסקה, קראי את המשפט שלפני ואחרי, ועני.",
+          "en": "Read Question 1 (usually Paragraph 1–2). Locate anchor words (names, dates, terms) in that paragraph, read one sentence before and after, and answer."
+        }
+      },
+      {
+        "heading": {
+          "he": "שלב 3: שמרי שאלות 'כותרת / רעיון מרכזי' לסוף",
+          "en": "Step 3: Save 'Best Title / Main Idea' for Last"
+        },
+        "body": {
+          "he": "אם השאלה הראשונה שואלת על כל הטקסט ('What is the main purpose of the passage?'), דלגי עליה וחזרי אליה אחרי שענית על שאר 4 השאלות — אז כבר תכירי את כל המאמר!",
+          "en": "If Q1 asks about the whole passage ('Best title' / 'Main purpose'), skip it and answer it last — after answering the other 4 questions, you'll know the whole text!"
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "When starting an Amirnet Reading Comprehension passage, which approach saves the most time and reduces confusion?",
+        "options": [
+          "Translate every single sentence into Hebrew before looking at the questions",
+          "Skim the topic briefly, read Question 1, and locate the exact paragraph it refers to",
+          "Read the passage three times from start to finish before checking Question 1",
+          "Answer the 'Best Title' question before reading any of the paragraphs"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "סריקה קצרה של הנושא ואז עבודה שאלה-אחר-שאלה מול הפסקה הרלוונטית חוסכת דקות יקרות ומונעת עומס קוגניטיבי.",
+          "en": "A quick topic skim followed by question-by-question paragraph targeting saves precious minutes and prevents overload."
+        }
+      },
+      {
+        "stem": "Question 1 asks: 'Which of the following would be the most appropriate title for the passage?' What is the smartest move?",
+        "options": [
+          "Guess immediately without reading",
+          "Answer the specific paragraph questions first, then come back to this question last",
+          "Read only the last word of the passage",
+          "Pick the option with the most difficult vocabulary"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "אחרי שעונים על שאלות הפסקאות הספציפיות, התמונה המלאה של המאמר כבר ברורה — ואז שאלת הכותרת הופכת לקלה ומהירה.",
+          "en": "After answering the specific paragraph questions, you already have the full picture, making the title question easy and accurate."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u3_2",
+    "unitId": "unit_3_level2",
+    "order": 8,
+    "category": "RC",
+    "readMinutes": 2,
+    "title": {
+      "he": "רעיון מרכזי וטון הכותב",
+      "en": "Main Idea & Author's Tone"
+    },
+    "summary": {
+      "he": "איך לזהות את הכוונה המרכזית של מאמר אקדמי ולפסול אפשרויות צרות או רגשניות מדי.",
+      "en": "How to nail Main Idea & Tone questions and eliminate overly narrow or emotional choices."
+    },
+    "keyTakeaway": {
+      "he": "כותבים אקדמיים באמירנט כמעט תמיד כותבים בטון מאוזן וזהיר (informative, objective, cautiously optimistic) — לא כועס או קיצוני.",
+      "en": "Academic authors on Amirnet almost always use a measured tone (informative, objective, cautiously optimistic) — rarely furious or extreme."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "נוסחת הרעיון המרכזי",
+          "en": "The Main Idea Formula"
+        },
+        "body": {
+          "he": "רעיון מרכזי טוב חייב לכסות את כל הפסקאות — לא להיות רק פרט שולי מפסקה 2 (צר מדי) ולא נושא ענק שלא נדון בכלל (רחב מדי).",
+          "en": "A valid main idea covers the whole passage — not a tiny detail from Paragraph 2 (too narrow) and not a huge topic never discussed (too broad)."
+        }
+      },
+      {
+        "heading": {
+          "he": "מילות טון שחשוב להכיר",
+          "en": "High-Frequency Tone Words"
+        },
+        "body": {
+          "he": "neutral / objective (אובייקטיבי), skeptical (ספקני), critical (ביקורתי), enthusiastic (נלהב), ambivalent (אמביוולנטי/מעורב). חפשי שמות תואר בטקסט כדי לזהות את הטון.",
+          "en": "neutral / objective, skeptical, critical, enthusiastic, ambivalent. Look at the author's adjectives (e.g., 'promising yet limited' -> cautiously optimistic / ambivalent)."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "A passage describes a new memory technique, praises its speed in two studies, but warns that long-term benefits remain unproven. What is the author's tone?",
+        "options": [
+          "Hostile and dismissive",
+          "Blindly enthusiastic",
+          "Cautiously optimistic",
+          "Comically sarcastic"
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "שילוב של שבח לממצאים ראשוניים לצד אזהרה שהתועלת ארוכת הטווח טרם הוכחה הוא בדיוק טון 'אופטימי בזהירות' (cautiously optimistic).",
+          "en": "Praising early results while warning that long-term effects are unproven is textbook 'cautiously optimistic'."
+        }
+      },
+      {
+        "stem": "Which option is typically a TRAP on a 'Best Title' question?",
+        "options": [
+          "A title that summarizes the central debate across all paragraphs",
+          "A title that mentions only one minor example from paragraph 3",
+          "A title matching the thesis introduced in paragraph 1 and concluded in the final paragraph",
+          "A neutral academic phrase covering the passage's topic"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "מלכודת קלאסית בשאלות כותרת היא אפשרות נכונה עובדתית שמתארת רק דוגמה אחת קטנה מתוך פסקה בודדת (צרה מדי).",
+          "en": "A classic trap is a factually true option that only covers one small example from a single paragraph (too narrow)."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u3_3",
+    "unitId": "unit_3_level2",
+    "order": 9,
+    "category": "RC",
+    "readMinutes": 2,
+    "title": {
+      "he": "מלכודות קיצוניות והכללה (Always / Never / Only)",
+      "en": "Extreme Words & Scope Traps"
+    },
+    "summary": {
+      "he": "איך לזהות בשניות תשובות מסיחות בהבנת הנקרא ובניסוח מחדש בזכות מילים קיצוניות.",
+      "en": "How to spot wrong options in seconds in RC and Restatements by flagging extreme language."
+    },
+    "keyTakeaway": {
+      "he": "במאמרים מדעיים נדיר שמשהו הוא 'תמיד', 'לעולם לא', 'היחיד' או 'מוכח לחלוטין'. העדיפי תשובות מדודות כמו may, often, tends to, suggests.",
+      "en": "In academic passages, claims are rarely 'always', 'never', 'only', or 'completely proven'. Prefer hedged wording like may, often, tends to, suggests."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "דגלים אדומים לפסילה מהירה",
+          "en": "Red-Flag Words for Fast Elimination"
+        },
+        "body": {
+          "he": "כשאת רואה בתשובה את המילים always, never, all, none, only, impossible, completely, solely — בדקי בזכוכית מגדלת אם הטקסט באמת אמר משהו כל כך מוחלט.",
+          "en": "Whenever an option contains always, never, all, none, only, impossible, completely, or solely — verify strictly whether the text actually made such an absolute claim."
+        }
+      },
+      {
+        "heading": {
+          "he": "מילים מדודות = סימן ירוק",
+          "en": "Hedged Words = Green Signal"
+        },
+        "body": {
+          "he": "תשובות נכונות באמירנט משתמשות לעיתים קרובות ב-some, may, can, frequently, partly, likely — כי הן נאמנות לשפה המדעית של המאמר.",
+          "en": "Correct Amirnet answers often use some, may, can, frequently, partly, or likely — matching cautious scientific writing."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "A passage states: 'Regular aerobic exercise can reduce symptoms of mild anxiety in many adults.' Which statement is best supported?",
+        "options": [
+          "Aerobic exercise completely cures all anxiety disorders.",
+          "Only adults who exercise daily can avoid anxiety.",
+          "Aerobic exercise may help ease mild anxiety for a significant number of adults.",
+          "Medication is never effective for mild anxiety."
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "תשובות 1, 2 ו-4 משתמשות במילות קיצון (completely, all, only, never) שאין להן בסיס בטקסט. רק תשובה 3 מדודה ומדויקת.",
+          "en": "Options 1, 2, and 4 use extreme words (completely, all, only, never) unsupported by the text. Only option 3 matches the hedged claim."
+        }
+      },
+      {
+        "stem": "Why are options containing 'solely' or 'never' frequently wrong in academic Reading Comprehension?",
+        "options": [
+          "Because English grammar forbids using them in questions",
+          "Because scientific passages rarely make absolute claims without exceptions",
+          "Because they are always longer than the other options",
+          "Because they only appear in Sentence Completion"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "כתיבה אקדמית ומדעית מציגה הסתייגויות וגורמים מרובים, ולכן טענות מוחלטות כמו solely (בלבד) או never לרוב חורגות ממה שנכתב.",
+          "en": "Scientific writing acknowledges nuance and multiple factors, so absolute words like 'solely' or 'never' usually overstate the passage."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u4_1",
+    "unitId": "unit_4_level3",
+    "order": 10,
+    "category": "vocab",
+    "readMinutes": 3,
+    "title": {
+      "he": "פענוח מילים לא מוכרות בעזרת שורשים ותחיליות",
+      "en": "Decoding Unknown Words with Roots & Prefixes"
+    },
+    "summary": {
+      "he": "גם ברמת פטור 134+ תפגשי מילים חדשות — כך תפצחי אותן לפי חלקי המילה וההקשר.",
+      "en": "Even at 134+ level you will meet unfamiliar words — here is how to crack them with morphology."
+    },
+    "keyTakeaway": {
+      "he": "60% מהמילים האקדמיות באנגלית בנויות משורשים לטיניים ויווניים חוזרים. פירוק לתחילית + שורש + סיומת נותן לך כיוון גם בלי להכיר את המילה.",
+      "en": "60% of academic English words are built from recurring Latin/Greek roots. Splitting prefix + root + suffix reveals the meaning."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "תחיליות שחייבים להכיר",
+          "en": "Must-Know Prefixes"
+        },
+        "body": {
+          "he": "un- / in- / im- / ir- / dis- = שלילה · re- = שוב/חזרה · pre- = לפני · sub- = מתחת · trans- = מעבר · bene- = טוב · mal- = רע · contra- = נגד.",
+          "en": "un-/in-/im-/ir-/dis- = not · re- = again/back · pre- = before · sub- = under · trans- = across · bene- = good · mal- = bad · contra- = against."
+        },
+        "example": {
+          "en": "benevolent (bene = good -> kind) vs. malevolent (mal = bad -> wishing harm).",
+          "he": "benevolent (טוב-לב) מול malevolent (זדוני) — רק מהתחילית יודעים מיד (+) מול (−)!"
+        }
+      },
+      {
+        "heading": {
+          "he": "שורשים אקדמיים נפוצים באמירנט",
+          "en": "High-Value Amirnet Roots"
+        },
+        "body": {
+          "he": "cred = אמונה (credible, incredulous) · dict = לומר (contradict, predict) · spect = להביט (retrospect, perspective) · chron = זמן (chronic, synchronize) · path = רגש/סבל (empathy, apathy).",
+          "en": "cred = believe (credible) · dict = speak (contradict) · spect = look (retrospect) · chron = time (chronic) · path = feeling (empathy, apathy)."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "Using the prefix 'mal-' (bad) and root 'funct' (work), what does 'malfunction' mean?",
+        "options": [
+          "To work faster than usual",
+          "To fail to work properly",
+          "To repair an old machine",
+          "To work together as a team"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "mal = רע/לקוי + function = תפקוד -> malfunction = תקלה / כשל בתפקוד.",
+          "en": "mal- (bad) + function (operate) = fail to operate properly."
+        }
+      },
+      {
+        "stem": "Knowing that 'chron' means 'time', what does 'anachronism' most likely relate to?",
+        "options": [
+          "Something placed in the wrong historical time period",
+          "A loud sound in a laboratory",
+          "A type of chemical reaction",
+          "A disagreement between two authors"
+        ],
+        "answer": 0,
+        "explanation": {
+          "he": "השורש chron קשור לזמן (כמו chronic, chronology), ולכן anachronism הוא דבר שאינו שייך לתקופת הזמן שלו.",
+          "en": "The root 'chron' means time, so an anachronism is something out of its proper historical time."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u4_2",
+    "unitId": "unit_4_level3",
+    "order": 11,
+    "category": "RC",
+    "readMinutes": 3,
+    "title": {
+      "he": "שאלות הסקה והפניה (Reference & Inference)",
+      "en": "Inference & Pronoun Reference Questions"
+    },
+    "summary": {
+      "he": "איך לפתור את השאלות המאתגרות ביותר בהבנת הנקרא בלי לנחש 'מעבר לטקסט'.",
+      "en": "How to ace the toughest RC questions without over-extrapolating beyond the text."
+    },
+    "keyTakeaway": {
+      "he": "הסקה (Inference) באמירנט היא צעד לוגי קטנטן ובטוח מתוך הטקסט — לעולם לא השערה פראית או ידע כללי מהבית.",
+      "en": "An Amirnet inference is a tiny, airtight logical step from the text — never a wild leap or outside knowledge."
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "שאלות הפניה: 'What does it / this / they refer to?'",
+          "en": "Reference: 'What does it / this / they refer to?'"
+        },
+        "body": {
+          "he": "התשובה כמעט תמיד נמצאת באותו משפט או במשפט אחד קודם! בדקי התאמה ביחיד/רבים (it = יחיד, they = רבים) והציבי את התשובה במקום הכינוי כדי לבדוק היגיון.",
+          "en": "The referent is almost always in the same sentence or the sentence right before! Check singular/plural agreement and plug the candidate noun right into the pronoun's slot."
+        },
+        "example": {
+          "en": "Researchers tested two memory drugs on mice, though neither proved effective. 'Neither' -> the two memory drugs.",
+          "he": "החוקרים בדקו שתי תרופות זיכרון על עכברים, אך אף אחת מהן (neither) לא הוכחה כיעילה -> שתי התרופות."
+        }
+      },
+      {
+        "heading": {
+          "he": "שאלות הסקה: 'It can be inferred that...'",
+          "en": "Inference: 'It can be inferred that...'"
+        },
+        "body": {
+          "he": "שאלי את עצמך: 'איזו תשובה חייבת להיות נכונה אם מה שכתוב בפסקה נכון?' פסלי כל אפשרות שמוסיפה עובדות שלא הוזכרו.",
+          "en": "Ask yourself: 'Which choice MUST be true if the paragraph is true?' Eliminate any option that adds outside facts."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "Passage snippet: 'Unlike traditional textbooks, interactive simulations allow students to manipulate variables directly, a feature that teachers credit with boosting retention.' What does 'a feature' refer to?",
+        "options": [
+          "Traditional textbooks",
+          "Allowing students to manipulate variables directly",
+          "Teachers' salaries",
+          "Boosting retention"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "הצירוף 'a feature' חוזר ישירות על התכונה שצוינה מיד לפניו: האפשרות של סטודנטים לשנות משתנים ישירות.",
+          "en": "'A feature' points directly back to the capability just described: allowing students to manipulate variables directly."
+        }
+      },
+      {
+        "stem": "Passage snippet: 'Until 2018, the clinic relied exclusively on paper questionnaires.' What can be safely inferred?",
+        "options": [
+          "The clinic closed permanently in 2018.",
+          "Paper questionnaires are superior to digital ones.",
+          "In or after 2018, the clinic began using at least one method other than paper questionnaires.",
+          "Patients refused to fill out paper questionnaires before 2018."
+        ],
+        "answer": 2,
+        "explanation": {
+          "he": "המילה 'Until 2018' מרמזת בבטחה שמ-2018 והלאה המרפאה כבר לא הסתמכה אך ורק על שאלוני נייר. שאר האפשרויות ממציאות מידע.",
+          "en": "'Until 2018' safely implies that in or after 2018 the clinic stopped relying solely on paper. All other choices invent unsupported facts."
+        }
+      }
+    ]
+  },
+  {
+    "id": "strat_u4_3",
+    "unitId": "unit_4_level3",
+    "order": 12,
+    "category": "exam",
+    "readMinutes": 2,
+    "title": {
+      "he": "סגירת הפער ל-134+ — תוכנית יום הבחינה",
+      "en": "Closing the Gap to 134+ (Exam-Day Playbook)"
+    },
+    "summary": {
+      "he": "הרגלים מנטליים וטקטיקות ליום הבחינה שמוציאים ממך את המקסימום — כולל פרקי פיילוט.",
+      "en": "Exam-day tactics and mental habits to peak under pressure — including pilot sections."
+    },
+    "keyTakeaway": {
+      "he": "המבחן האדפטיבי מתאים את הרמה אלייך: אם השאלות נהיות קשות יותר — זה סימן מעולה שאת בדרך ל-134+!",
+      "en": "Adaptive testing adjusts to you: if the questions feel harder, that is a GREAT sign you are climbing toward 134+!"
+    },
+    "steps": [
+      {
+        "heading": {
+          "he": "אל תיבהלי משאלות קשות",
+          "en": "Don't Panic When Questions Get Harder"
+        },
+        "body": {
+          "he": "במבחן אדפטיבי, תשובות נכונות מעלות אותך לרמת קושי גבוהה יותר ששווה יותר נקודות. שאלה קשה היא חדשות טובות — לא סימן לכישלון.",
+          "en": "In an adaptive exam, right answers push you into higher-difficulty tiers worth more points. Hard questions are good news, not a sign of failing."
+        }
+      },
+      {
+        "heading": {
+          "he": "התייחסי לכל פרק כאילו הוא פרק אמת",
+          "en": "Treat Every Section as Real"
+        },
+        "body": {
+          "he": "אי אפשר לדעת בוודאות איזה פרק הוא פיילוט (למשל הבנת הנשמע או דקדוק בהקשר). שמרי על ריכוז מלא, ואם פרק חדש מרגיש מוזר — נשמי עמוק והמשיכי הלאה.",
+          "en": "You can't tell for sure which section is a pilot (such as listening or grammar-in-context). Stay focused, and if an unfamiliar section feels tough, shake it off before the next one."
+        }
+      },
+      {
+        "heading": {
+          "he": "זכרי: הציון הגבוה ביותר קובע",
+          "en": "Remember: Your Highest Score Counts"
+        },
+        "body": {
+          "he": "אפשר להיבחן שוב אחרי 35 ימים, והאוניברסיטה לוקחת את הציון הגבוה ביותר. הידיעה הזו מורידה לחץ ומשפרת ביצועים בזמן אמת.",
+          "en": "You can retake Amirnet after 35 days, and the Open University counts your highest score. Knowing that lowers anxiety and boosts real-time performance."
+        }
+      }
+    ],
+    "checks": [
+      {
+        "stem": "Midway through your adaptive Amirnet exam, you notice the vocabulary and sentences getting noticeably harder. What does this usually mean?",
+        "options": [
+          "You have answered too many questions wrong",
+          "You are performing well and the algorithm moved you into a higher-scoring tier",
+          "The test software has a technical bug",
+          "You should stop answering and wait for the next section"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "באמירנט האדפטיבי, מעבר לשאלות קשות יותר הוא אינדיקציה חיובית לכך שענית נכון והאלגוריתם מכוון אותך לטווח ציונים גבוה יותר.",
+          "en": "On an adaptive test, harder questions indicate you've been answering accurately and moved into a higher-scoring tier."
+        }
+      },
+      {
+        "stem": "If you encounter a pilot-style section (e.g., short listening or word formation) that feels unfamiliar, what should you do?",
+        "options": [
+          "Click randomly without reading because it might be a pilot",
+          "Give it your best calm effort, then reset mentally for the next section",
+          "Spend extra energy worrying about it during the Reading section",
+          "Ask the proctor to skip the section"
+        ],
+        "answer": 1,
+        "explanation": {
+          "he": "מכיוון שלא ניתן לדעת בוודאות איזה פרק הוא פיילוט, תמיד נותנים את המיטב ברוגע ואז מאפסים את הראש לפרק הבא.",
+          "en": "Since you cannot be certain which section is unscored, always give a calm best effort and mentally reset for the next section."
+        }
+      }
+    ]
+  }
+]

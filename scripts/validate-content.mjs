@@ -125,7 +125,50 @@ if (fs.existsSync(QUESTIONS_DIR)) {
   }
 }
 
-console.log(`Validated ${totalWords} words and ${totalQuestions} questions.`);
+// 3. Validate bilingual strategy lessons (if present)
+let totalStrategies = 0;
+const STRATEGIES_FILE = path.resolve(process.cwd(), 'content/strategies/lessons.json');
+if (fs.existsSync(STRATEGIES_FILE)) {
+  const VALID_CATS = new Set(['exam', 'SC', 'RS', 'RC', 'vocab']);
+  const seenStratIds = new Set();
+  try {
+    const strategies = JSON.parse(fs.readFileSync(STRATEGIES_FILE, 'utf8'));
+    if (!Array.isArray(strategies)) {
+      errors.push('strategies/lessons.json: root must be an array');
+    } else {
+      for (let i = 0; i < strategies.length; i++) {
+        const s = strategies[i];
+        const loc = `strategies/lessons.json[${i}] (${s?.id || 'no-id'})`;
+        totalStrategies++;
+        if (!s.id || typeof s.id !== 'string') errors.push(`${loc}: missing id`);
+        else if (seenStratIds.has(s.id)) errors.push(`${loc}: duplicate id ${s.id}`);
+        else seenStratIds.add(s.id);
+        if (!VALID_CATS.has(s.category)) errors.push(`${loc}: invalid category "${s.category}"`);
+        if (!s.title?.he || !s.title?.en) errors.push(`${loc}: missing bilingual title`);
+        if (!s.summary?.he || !s.summary?.en) errors.push(`${loc}: missing bilingual summary`);
+        if (!s.keyTakeaway?.he || !s.keyTakeaway?.en) errors.push(`${loc}: missing bilingual keyTakeaway`);
+        if (!Array.isArray(s.steps) || s.steps.length < 2) errors.push(`${loc}: needs at least 2 steps`);
+        if (!Array.isArray(s.checks) || s.checks.length < 2) {
+          errors.push(`${loc}: needs at least 2 mini-checks`);
+        } else {
+          for (let j = 0; j < s.checks.length; j++) {
+            const c = s.checks[j];
+            if (!c.stem || !Array.isArray(c.options) || c.options.length !== 4 || ![0, 1, 2, 3].includes(c.answer)) {
+              errors.push(`${loc}.checks[${j}]: invalid check question`);
+            }
+            if (!c.explanation?.he || !c.explanation?.en) {
+              errors.push(`${loc}.checks[${j}]: missing bilingual explanation`);
+            }
+          }
+        }
+      }
+    }
+  } catch (err) {
+    errors.push(`strategies/lessons.json: invalid JSON (${err.message})`);
+  }
+}
+
+console.log(`Validated ${totalWords} words, ${totalQuestions} questions, and ${totalStrategies} strategy lessons.`);
 if (errors.length > 0) {
   console.error(`Found ${errors.length} errors (showing first 30):`);
   for (const e of errors.slice(0, 30)) console.error(' -', e);

@@ -1,13 +1,14 @@
 import { cardStatus } from './srs';
 import type { LessonRecord, SrsCard, UnitProgress, Word } from '../types';
 
-export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'game' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam';
+export type MilestoneKind = 'pretest' | 'lesson' | 'midtest' | 'game' | 'strategy' | 'sc_practice' | 'rs_practice' | 'rc_practice' | 'unlock_exam';
 
 export interface Milestone {
   id: string;
   unitId: string;
   kind: MilestoneKind;
   gameId?: 'match' | 'synonym' | 'connector' | 'root';
+  strategyId?: string;
   index: number;
   titleHe: string;
   titleEn: string;
@@ -133,6 +134,26 @@ function wrapUnitWithTests(
     }
   });
 
+  // 2.5 Strategy Lesson before Sentence Completion (Units 1, 2, 4)
+  const scStratMeta: Record<string, { id: string; he: string; en: string }> = {
+    unit_1_connectors: { id: 'strat_u1_2', he: 'אסטרטגיה · מלכודות ניגוד וויתור', en: 'Strategy · Contrast & Concession Traps' },
+    unit_2_level1: { id: 'strat_u2_1', he: 'אסטרטגיה · לנחש לפני שמציצים בתשובות', en: 'Strategy · Predict Before Peeking' },
+    unit_4_level3: { id: 'strat_u4_1', he: 'אסטרטגיה · פענוח מילים בעזרת שורשים', en: 'Strategy · Decoding Words with Roots' },
+  };
+  if (scStratMeta[unitId]) {
+    const sm = scStratMeta[unitId];
+    result.push({
+      id: `${unitId}_strat_sc`,
+      unitId,
+      kind: 'strategy',
+      strategyId: sm.id,
+      index: idx++,
+      titleHe: sm.he,
+      titleEn: sm.en,
+      wordIds: [],
+    });
+  }
+
   // 3. Amirnet Sentence Completion Practice for this unit
   result.push({
     id: `${unitId}_sc`,
@@ -146,6 +167,18 @@ function wrapUnitWithTests(
 
   // 4. Amirnet Restatements Practice (Units 2-4)
   if (includeRs) {
+    if (unitId === 'unit_2_level1') {
+      result.push({
+        id: `${unitId}_strat_rs`,
+        unitId,
+        kind: 'strategy',
+        strategyId: 'strat_u2_2',
+        index: idx++,
+        titleHe: 'אסטרטגיה · ניסוח מחדש ללא מלכודות',
+        titleEn: 'Strategy · Restatements Core Meaning',
+        wordIds: [],
+      });
+    }
     result.push({
       id: `${unitId}_rs`,
       unitId,
@@ -159,6 +192,18 @@ function wrapUnitWithTests(
 
   // 5. Amirnet Reading Comprehension Practice (Units 3-4)
   if (includeRc) {
+    if (unitId === 'unit_3_level2') {
+      result.push({
+        id: `${unitId}_strat_rc`,
+        unitId,
+        kind: 'strategy',
+        strategyId: 'strat_u3_1',
+        index: idx++,
+        titleHe: 'אסטרטגיה · הבנת הנקרא — השאלות קודם!',
+        titleEn: 'Strategy · Reading Comp: Questions First!',
+        wordIds: [],
+      });
+    }
     result.push({
       id: `${unitId}_rc`,
       unitId,
@@ -386,6 +431,20 @@ export function getMilestoneProgress(
       completed: score !== null,
       score,
       goldCrown: score === 100,
+    };
+  }
+
+  if (milestone.kind === 'strategy') {
+    const lr = lessonProgress[milestone.id];
+    const completed = Boolean(lr?.completed) || hasCrown;
+    return {
+      seen: completed ? 2 : 0,
+      mastered: 0,
+      total: 2,
+      pct: completed ? 100 : 0,
+      completed,
+      score: lr?.score ?? null,
+      goldCrown: Boolean(lr?.crowned) || hasCrown,
     };
   }
 

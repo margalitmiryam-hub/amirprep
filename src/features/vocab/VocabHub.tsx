@@ -1,5 +1,6 @@
 import { BookOpen, ListChecks } from 'lucide-react';
 import { getUnitRcPassage, getUnitRsQuestions, getUnitScQuestions } from '../../data/questionBank';
+import { getStrategyById } from '../../data/strategyBank';
 import type { Milestone } from '../../engines/roadmap';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
@@ -8,6 +9,7 @@ import { MatchRushGame } from '../games/MatchRushGame';
 import { RootBuilderGame } from '../games/RootBuilderGame';
 import { SynonymSprintGame } from '../games/SynonymSprintGame';
 import { PracticeSession } from '../practice/PracticeSession';
+import { StrategyLessonSession } from '../strategies/StrategyLessonSession';
 import { BlendedLessonSession } from './BlendedLessonSession';
 import { FlashcardSession, type FlashcardMode } from './FlashcardSession';
 import { PlacementQuiz } from './PlacementQuiz';
@@ -144,6 +146,25 @@ export function VocabHub({
             }}
           />
         );
+      }
+
+      if (m.kind === 'strategy') {
+        const lesson = m.strategyId ? getStrategyById(m.strategyId) : undefined;
+        if (lesson) {
+          return (
+            <StrategyLessonSession
+              key={`strat-${m.id}`}
+              lesson={lesson}
+              onComplete={(scorePct) => {
+                void useAppStore.getState().recordLessonCompletion(m.id, scorePct, scorePct === 100);
+              }}
+              onExit={() => {
+                onClearTask();
+                onBackHome();
+              }}
+            />
+          );
+        }
       }
 
       if (m.kind === 'game') {

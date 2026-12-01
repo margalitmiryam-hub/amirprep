@@ -8,6 +8,7 @@ import {
   Compass,
   Crown,
   Gamepad2,
+  Lightbulb,
   Lock,
   Repeat2,
   Sparkles,
@@ -71,6 +72,7 @@ export function RoadmapSection({ onLaunchMilestone }: RoadmapSectionProps) {
     if (m.kind === 'pretest') return <Compass size={20} />;
     if (m.kind === 'midtest') return <TrendingUp size={20} />;
     if (m.kind === 'game') return <Gamepad2 size={20} />;
+    if (m.kind === 'strategy') return <Lightbulb size={20} />;
     if (m.kind === 'sc_practice') return <ClipboardCheck size={20} />;
     if (m.kind === 'rs_practice') return <Repeat2 size={20} />;
     if (m.kind === 'rc_practice') return <BookOpen size={20} />;

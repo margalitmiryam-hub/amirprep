@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BookOpen, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
+import { BookOpen, Lightbulb, RefreshCw, Repeat2, Sparkles, Timer } from 'lucide-react';
 import {
   ALL_QUESTIONS,
   getPassageQuestions,
@@ -7,10 +7,12 @@ import {
   RS_QUESTIONS,
   SC_QUESTIONS,
 } from '../../data/questionBank';
+import { STRATEGY_LESSONS } from '../../data/strategyBank';
 import { db } from '../../db/schema';
 import { t } from '../../i18n/translations';
 import { useAppStore } from '../../store/useAppStore';
 import type { Question, ReadingPassage } from '../../types';
+import { StrategyLibrary } from '../strategies/StrategyLibrary';
 import { PracticeSession, type PracticeRunMode } from './PracticeSession';
 
 interface ActiveDrill {
@@ -44,8 +46,10 @@ function pickFreshQuestions(pool: Question[], count: number, seenIds: Set<string
 }
 
 export function PracticeHub() {
-  const lang = useAppStore((s) => s.profile.lang);
+  const profile = useAppStore((s) => s.profile);
+  const lang = profile.lang;
   const [activeDrill, setActiveDrill] = useState<ActiveDrill | null>(null);
+  const [showStrategies, setShowStrategies] = useState(false);
   const [mistakeIds, setMistakeIds] = useState<string[]>([]);
   const [seenQIds, setSeenQIds] = useState<Set<string>>(new Set());
   const [solvedCount, setSolvedCount] = useState(0);
@@ -53,6 +57,11 @@ export function PracticeHub() {
   const startDrill = (drill: ActiveDrill) => {
     window.history.pushState({ amirprep: 'practice-drill' }, '');
     setActiveDrill(drill);
+  };
+
+  const openStrategies = () => {
+    window.history.pushState({ amirprep: 'strategy-guide' }, '');
+    setShowStrategies(true);
   };
 
   const exitDrill = () => {
@@ -63,11 +72,13 @@ export function PracticeHub() {
     const onPop = () => {
       if (activeDrill) {
         setActiveDrill(null);
+      } else if (showStrategies) {
+        setShowStrategies(false);
       }
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, [activeDrill]);
+  }, [activeDrill, showStrategies]);
 
   const loadStats = async () => {
     const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.toArray()]);
@@ -79,6 +90,10 @@ export function PracticeHub() {
   useEffect(() => {
     void loadStats();
   }, [activeDrill]);
+
+  if (showStrategies) {
+    return <StrategyLibrary onExit={() => setShowStrategies(false)} />;
+  }
 
   if (activeDrill) {
     return (
@@ -124,6 +139,27 @@ export function PracticeHub() {
       </section>
 
       <section className="action-stack">
+        <button
+          id="btn-strategy-guide"
+          type="button"
+          className="action-card"
+          style={{ borderColor: 'var(--amber)' }}
+          onClick={openStrategies}
+        >
+          <div className="action-left">
+            <div className="action-icon" style={{ background: 'var(--amber-soft)', color: 'var(--amber)' }}>
+              <Lightbulb size={21} />
+            </div>
+            <div>
+              <div className="action-title">{t(lang, 'strategyGuideTitle')}</div>
+              <div className="muted" style={{ fontSize: '0.82rem' }}>{t(lang, 'strategyGuideDesc')}</div>
+            </div>
+          </div>
+          <span className="pill en-text">
+            {(profile.completedStrategies ?? []).length}/{STRATEGY_LESSONS.length}
+          </span>
+        </button>
+
         <button
           id="btn-sc-timed"
           type="button"

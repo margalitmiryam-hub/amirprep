@@ -64,6 +64,7 @@ interface AppState {
   }) => Promise<void>;
   awardMilestoneCrown: (milestoneId: string) => Promise<void>;
   recordLessonCompletion: (milestoneId: string, scorePct: number, perfectNoReturns: boolean) => Promise<void>;
+  markStrategyCompleted: (strategyId: string) => Promise<void>;
   resetUnitProgress: (unitId: string, milestoneIds: string[]) => Promise<void>;
   signIn: () => Promise<void>;
   signOut: () => Promise<void>;
@@ -396,6 +397,13 @@ export const useAppStore = create<AppState>((set, get) => ({
       lessonProgress: lp,
       crownedMilestones: Array.from(crowned),
     });
+  },
+
+  markStrategyCompleted: async (strategyId) => {
+    const prev = get().profile;
+    const existing = prev.completedStrategies ?? [];
+    if (existing.includes(strategyId)) return;
+    await get().updateProfile({ completedStrategies: [...existing, strategyId] });
   },
 
   resetUnitProgress: async (unitId, milestoneIds) => {

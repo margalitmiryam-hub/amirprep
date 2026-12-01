@@ -85,6 +85,7 @@ export interface UserProfile {
   unitProgress?: Record<string, UnitProgress>;
   lessonProgress?: Record<string, LessonRecord>;
   crownedMilestones?: string[];
+  completedStrategies?: string[];
   updatedAt: number;
 }
 
@@ -139,4 +140,33 @@ export interface ReadingPassage {
   difficulty: number;
   paragraphs: string[];
 }
+
+export type StrategyCategory = 'exam' | 'SC' | 'RS' | 'RC' | 'vocab';
+
+export interface StrategyStep {
+  heading: { he: string; en: string };
+  body: { he: string; en: string };
+  example?: { en: string; he: string };
+}
+
+export interface StrategyCheck {
+  stem: string;
+  options: [string, string, string, string];
+  answer: 0 | 1 | 2 | 3;
+  explanation: { he: string; en: string };
+}
+
+export interface StrategyLesson {
+  id: string;
+  unitId: string;
+  order: number;
+  category: StrategyCategory;
+  readMinutes: number;
+  title: { he: string; en: string };
+  summary: { he: string; en: string };
+  keyTakeaway: { he: string; en: string };
+  steps: StrategyStep[];
+  checks: StrategyCheck[];
+}
+
 
