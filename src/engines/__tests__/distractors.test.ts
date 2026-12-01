@@ -46,4 +46,17 @@ describe('buildWordOptions (Amirnet-balanced distractors)', () => {
     const { options } = buildWordOptions(target, pool, 1);
     expect(options).not.toContain('ובלבד ש-');
   });
+
+  it('prevents two options from sharing overlapping Hebrew glosses (e.g. בגלל / מחמת + בגלל / בשל)', () => {
+    const causePool: Word[] = [
+      mk('h1', 'hence', 'מכאן ש- / לפיכך', 'conn', 2, ['connector', 'effect']),
+      mk('h2', 'owing to', 'בגלל / מחמת', 'conn', 2, ['connector', 'cause']),
+      mk('h3', 'due to', 'בגלל / בשל', 'conn', 2, ['connector', 'cause']),
+      mk('h4', 'although', 'למרות ש-', 'conn', 1, ['connector', 'contrast']),
+      mk('h5', 'meanwhile', 'בינתיים', 'conn', 1, ['connector', 'time']),
+    ];
+    const { options } = buildWordOptions(causePool[0], causePool, 1);
+    const hasBoth = options.includes('בגלל / מחמת') && options.includes('בגלל / בשל');
+    expect(hasBoth).toBe(false);
+  });
 });
