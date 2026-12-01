@@ -14,22 +14,35 @@ export function GamesHub() {
   const [activeGame, setActiveGame] = useState<MiniGameId | null>(null);
 
   const launchGame = (id: MiniGameId) => {
-    window.history.pushState({ amirprep: `game-${id}` }, '');
+    const prevState = (window.history.state && typeof window.history.state === 'object' ? window.history.state : {}) as Record<string, unknown>;
+    window.history.pushState({ ...prevState, amirprepSub: `game-${id}` }, '');
     setActiveGame(id);
   };
 
+  const exitGame = () => {
+    const sub = (window.history.state as { amirprepSub?: string } | null)?.amirprepSub;
+    if (sub?.startsWith('game-')) {
+      window.history.back();
+    } else {
+      setActiveGame(null);
+    }
+  };
+
   useEffect(() => {
-    const onPop = () => {
-      if (activeGame) setActiveGame(null);
+    const onPop = (e: PopStateEvent) => {
+      const sub = (e.state as { amirprepSub?: string } | null)?.amirprepSub;
+      if (!sub?.startsWith('game-')) {
+        setActiveGame(null);
+      }
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, [activeGame]);
+  }, []);
 
-  if (activeGame === 'match') return <MatchRushGame onExit={() => setActiveGame(null)} />;
-  if (activeGame === 'synonym') return <SynonymSprintGame onExit={() => setActiveGame(null)} />;
-  if (activeGame === 'connector') return <ConnectorLogicGame onExit={() => setActiveGame(null)} />;
-  if (activeGame === 'root') return <RootBuilderGame onExit={() => setActiveGame(null)} />;
+  if (activeGame === 'match') return <MatchRushGame onExit={exitGame} />;
+  if (activeGame === 'synonym') return <SynonymSprintGame onExit={exitGame} />;
+  if (activeGame === 'connector') return <ConnectorLogicGame onExit={exitGame} />;
+  if (activeGame === 'root') return <RootBuilderGame onExit={exitGame} />;
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>

@@ -56,38 +56,62 @@ export function PracticeHub() {
   const [seenQIds, setSeenQIds] = useState<Set<string>>(new Set());
   const [solvedCount, setSolvedCount] = useState(0);
 
+  const pushSubState = (sub: string) => {
+    const prevState = (window.history.state && typeof window.history.state === 'object' ? window.history.state : {}) as Record<string, unknown>;
+    window.history.pushState({ ...prevState, amirprepSub: sub }, '');
+  };
+
   const startDrill = (drill: ActiveDrill) => {
-    window.history.pushState({ amirprep: 'practice-drill' }, '');
+    pushSubState('practice-drill');
     setActiveDrill(drill);
   };
 
   const openStrategies = () => {
-    window.history.pushState({ amirprep: 'strategy-guide' }, '');
+    pushSubState('strategy-guide');
     setShowStrategies(true);
   };
 
   const startMock = (variant: 'full' | 'mini') => {
-    window.history.pushState({ amirprep: `mock-${variant}` }, '');
+    pushSubState(`mock-${variant}`);
     setActiveMock(variant);
   };
 
-  const exitDrill = () => {
-    setActiveDrill(null);
+  const exitSubView = (fallback: () => void) => {
+    const sub = (window.history.state as { amirprepSub?: string } | null)?.amirprepSub;
+    if (sub) {
+      window.history.back();
+    } else {
+      fallback();
+    }
   };
 
   useEffect(() => {
-    const onPop = () => {
-      if (activeMock) {
-        setActiveMock(null);
-      } else if (activeDrill) {
+    const onPop = (e: PopStateEvent) => {
+      const sub = (e.state as { amirprepSub?: string } | null)?.amirprepSub;
+      if (sub === 'strategy-guide' || sub === 'strategy-lesson') {
+        setShowStrategies(true);
         setActiveDrill(null);
-      } else if (showStrategies) {
-        setShowStrategies(false);
+        setActiveMock(null);
+        return;
       }
+      if (sub === 'practice-drill') {
+        setShowStrategies(false);
+        setActiveMock(null);
+        return;
+      }
+      if (sub === 'mock-full' || sub === 'mock-mini') {
+        setShowStrategies(false);
+        setActiveDrill(null);
+        return;
+      }
+      // Back to main Practice tab
+      setActiveMock(null);
+      setActiveDrill(null);
+      setShowStrategies(false);
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
-  }, [activeMock, activeDrill, showStrategies]);
+  }, []);
 
   const loadStats = async () => {
     const [mistakes, attempts] = await Promise.all([db.mistakes.toArray(), db.attempts.toArray()]);
@@ -101,11 +125,11 @@ export function PracticeHub() {
   }, [activeDrill, activeMock]);
 
   if (activeMock) {
-    return <MockExamSession variant={activeMock} onExit={() => setActiveMock(null)} />;
+    return <MockExamSession variant={activeMock} onExit={() => exitSubView(() => setActiveMock(null))} />;
   }
 
   if (showStrategies) {
-    return <StrategyLibrary onExit={() => setShowStrategies(false)} />;
+    return <StrategyLibrary onExit={() => exitSubView(() => setShowStrategies(false))} />;
   }
 
   if (activeDrill) {
@@ -116,7 +140,7 @@ export function PracticeHub() {
         mode={activeDrill.mode}
         title={activeDrill.title}
         timeLimitSec={activeDrill.timeLimitSec}
-        onExit={exitDrill}
+        onExit={() => exitSubView(() => setActiveDrill(null))}
       />
     );
   }

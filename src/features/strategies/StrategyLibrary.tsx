@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { CheckCircle2, Lightbulb } from 'lucide-react';
 import { STRATEGY_LESSONS } from '../../data/strategyBank';
 import { t } from '../../i18n/translations';
@@ -18,12 +18,36 @@ export function StrategyLibrary({ onExit }: StrategyLibraryProps) {
   const [filter, setFilter] = useState<'all' | StrategyCategory>('all');
   const [activeLesson, setActiveLesson] = useState<StrategyLesson | null>(null);
 
+  const openLesson = (lesson: StrategyLesson) => {
+    const prevState = (window.history.state && typeof window.history.state === 'object' ? window.history.state : {}) as Record<string, unknown>;
+    window.history.pushState({ ...prevState, amirprepSub: 'strategy-lesson' }, '');
+    setActiveLesson(lesson);
+  };
+
+  useEffect(() => {
+    const onPop = (e: PopStateEvent) => {
+      const sub = (e.state as { amirprepSub?: string } | null)?.amirprepSub;
+      if (sub !== 'strategy-lesson') {
+        setActiveLesson(null);
+      }
+    };
+    window.addEventListener('popstate', onPop);
+    return () => window.removeEventListener('popstate', onPop);
+  }, []);
+
   if (activeLesson) {
     return (
       <StrategyLessonSession
         key={activeLesson.id}
         lesson={activeLesson}
-        onExit={() => setActiveLesson(null)}
+        onExit={() => {
+          const sub = (window.history.state as { amirprepSub?: string } | null)?.amirprepSub;
+          if (sub === 'strategy-lesson') {
+            window.history.back();
+          } else {
+            setActiveLesson(null);
+          }
+        }}
       />
     );
   }
@@ -78,7 +102,7 @@ export function StrategyLibrary({ onExit }: StrategyLibraryProps) {
               key={s.id}
               type="button"
               className="action-card"
-              onClick={() => setActiveLesson(s)}
+              onClick={() => openLesson(s)}
             >
               <div className="action-left">
                 <div
