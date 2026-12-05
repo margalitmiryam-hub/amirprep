@@ -13,19 +13,20 @@ jobs:
   digest:
     runs-on: ubuntu-latest
     steps:
-      - name: Post digest if PRs or issues are waiting
+      - name: Post digest only if open bugs, requests, or PRs are waiting
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
         run: |
-          PRS=$(gh pr list --state open --json number,title,url,labels)
-          ISSUES=$(gh issue list --state open --json number,title,url,labels)
+          export PRS=$(gh pr list --repo "$REPO" --state open --json number,title,url,labels)
+          export ISSUES=$(gh issue list --repo "$REPO" --state open --json number,title,url,labels)
           python3 - <<'PY' > /tmp/digest.md
           import json, os, sys
           owner = os.environ["OWNER"]
-          prs = json.loads(os.environ["PRS"])
+          prs = json.loads(os.environ.get("PRS") or "[]")
           issues = [
-              i for i in json.loads(os.environ["ISSUES"])
+              i for i in json.loads(os.environ.get("ISSUES") or "[]")
               if any(l["name"] in ("bug", "enhancement", "content") for l in i.get("labels", []))
           ]
           if not prs and not issues:
@@ -48,10 +49,10 @@ jobs:
             exit 0
           fi
 
-          gh label create "digest" --color "0e8a16" --description "Twice-daily summary thread" 2>/dev/null || true
-          DIGEST_NUM=$(gh issue list --label "digest" --state open --json number --jq '.[0].number // empty')
+          gh label create "digest" --repo "$REPO" --color "0e8a16" --description "Twice-daily summary thread" 2>/dev/null || true
+          DIGEST_NUM=$(gh issue list --repo "$REPO" --label "digest" --state open --json number --jq '.[0].number // empty')
           if [ -z "$DIGEST_NUM" ]; then
-            gh issue create --title "AmirPrep — Twice-Daily Digest" --label "digest" --body-file /tmp/digest.md
+            gh issue create --repo "$REPO" --title "AmirPrep — Twice-Daily Digest" --label "digest" --body-file /tmp/digest.md
           else
-            gh issue comment "$DIGEST_NUM" --body-file /tmp/digest.md
+            gh issue comment "$DIGEST_NUM" --repo "$REPO" --body-file /tmp/digest.md
           fi
